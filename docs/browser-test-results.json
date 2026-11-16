@@ -18,7 +18,11 @@
         "passed": true
       },
       {
-        "name": "Multiple countries and subjects are retained",
+        "name": "Only master level is selectable",
+        "passed": true
+      },
+      {
+        "name": "Institution tier is recorded",
         "passed": true
       },
       {
@@ -26,11 +30,15 @@
         "passed": true
       },
       {
+        "name": "Multiple countries and subjects are retained",
+        "passed": true
+      },
+      {
         "name": "IELTS invalid increments are rejected",
         "passed": true
       },
       {
-        "name": "IELTS component may exceed overall",
+        "name": "Experience counts are recorded",
         "passed": true
       },
       {
@@ -1062,11 +1070,15 @@
         "passed": true
       },
       {
-        "name": "Home displays latest verification date",
+        "name": "Simplified home exposes two entry points",
         "passed": true
       },
       {
-        "name": "Unsupported degree has an honest empty state",
+        "name": "Bachelor and doctoral levels are visibly unavailable",
+        "passed": true
+      },
+      {
+        "name": "Master level keeps a populated result set",
         "passed": true
       },
       {
@@ -1107,7 +1119,7 @@
         "passed": true
       },
       {
-        "page": "direction",
+        "page": "level",
         "passed": true
       },
       {
@@ -1116,6 +1128,18 @@
       },
       {
         "page": "grade-error",
+        "passed": true
+      },
+      {
+        "page": "subject",
+        "passed": true
+      },
+      {
+        "page": "language",
+        "passed": true
+      },
+      {
+        "page": "experience",
         "passed": true
       },
       {
@@ -1732,7 +1756,11 @@
         "passed": true
       },
       {
-        "name": "Multiple countries and subjects are retained",
+        "name": "Only master level is selectable",
+        "passed": true
+      },
+      {
+        "name": "Institution tier is recorded",
         "passed": true
       },
       {
@@ -1740,11 +1768,15 @@
         "passed": true
       },
       {
+        "name": "Multiple countries and subjects are retained",
+        "passed": true
+      },
+      {
         "name": "IELTS invalid increments are rejected",
         "passed": true
       },
       {
-        "name": "IELTS component may exceed overall",
+        "name": "Experience counts are recorded",
         "passed": true
       },
       {
@@ -2776,11 +2808,15 @@
         "passed": true
       },
       {
-        "name": "Home displays latest verification date",
+        "name": "Simplified home exposes two entry points",
         "passed": true
       },
       {
-        "name": "Unsupported degree has an honest empty state",
+        "name": "Bachelor and doctoral levels are visibly unavailable",
+        "passed": true
+      },
+      {
+        "name": "Master level keeps a populated result set",
         "passed": true
       },
       {
@@ -2821,7 +2857,7 @@
         "passed": true
       },
       {
-        "page": "direction",
+        "page": "level",
         "passed": true
       },
       {
@@ -2830,6 +2866,18 @@
       },
       {
         "page": "grade-error",
+        "passed": true
+      },
+      {
+        "page": "subject",
+        "passed": true
+      },
+      {
+        "page": "language",
+        "passed": true
+      },
+      {
+        "page": "experience",
         "passed": true
       },
       {

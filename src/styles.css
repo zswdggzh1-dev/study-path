@@ -17,3 +17,114 @@ html[lang=en] .brand small{display:none}html[lang=en] .header nav{gap:16px}html[
 .quick-filters{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:end;margin:22px 0}.pagination{display:flex;justify-content:center;align-items:center;gap:15px;padding:20px}.pagination span{font-size:12px;color:var(--muted)}button:disabled{opacity:.4;cursor:default}.preview-stats .date-stat{font-size:16px;letter-spacing:-.4px;min-height:42px;display:flex;align-items:center}.program-top .program-facts{max-width:100%}@media(max-width:560px){.quick-filters{grid-template-columns:1fr;gap:12px}.pagination{padding:18px 0;gap:8px}.pagination button{font-size:11px;padding:8px}.pagination span{font-size:10px}.preview-stats .date-stat{font-size:13px}}
 
 .coverage-fields{margin:20px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}.coverage-fields>div{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px}.coverage-fields>div:last-child{border:0}.coverage-fields strong{white-space:nowrap;color:var(--blue)}
+
+
+/* SIMPLE_WIZARD_V1 */
+.simple-home {
+  min-height: 65vh;
+  display: grid;
+  place-items: center;
+}
+.simple-home .actions {
+  justify-content: center;
+  gap: 16px;
+}
+.simple-home .button {
+  padding: 16px 32px;
+  min-width: 160px;
+  text-align: center;
+}
+.is-simple-home #coverage-banner {
+  display: none;
+}
+.simple-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0 28px;
+}
+.simple-choice {
+  position: relative;
+  cursor: pointer;
+}
+.simple-choice input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.simple-choice span {
+  display: block;
+  padding: 12px 20px;
+  border: 1px solid #d5dae2;
+  border-radius: 10px;
+  background: #fff;
+  color: #263244;
+  overflow-wrap: anywhere;
+}
+.simple-choice input:checked + span,
+.degree-options .selected {
+  border-color: #245bd8;
+  background: #edf3ff;
+  color: #1745ac;
+}
+.simple-choice input:focus-visible + span {
+  outline: 3px solid #9dbbff;
+  outline-offset: 3px;
+}
+.degree-options button {
+  min-width: 130px;
+  padding: 20px;
+}
+.degree-options button small {
+  display: block;
+  margin-top: 8px;
+}
+.degree-options button:disabled {
+  background: #f1f2f4;
+  color: #9299a5;
+  border-color: #e0e3e8;
+  opacity: 1;
+  cursor: not-allowed;
+}
+.simple-wizard {
+  margin-top: 32px;
+}
+.simple-wizard .wizard-title h1 {
+  font-size: clamp(24px, 4vw, 34px);
+  overflow-wrap: anywhere;
+}
+.simple-wizard fieldset {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .simple-home .actions {
+    width: 100%;
+    flex-direction: column;
+  }
+  .simple-home .button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .simple-options {
+    gap: 8px;
+  }
+  .simple-choice {
+    flex: 1 1 120px;
+    text-align: center;
+  }
+  .degree-options button {
+    min-width: 0;
+    flex: 1;
+    padding: 16px 8px;
+  }
+  .simple-wizard .steps {
+    display: flex;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 8px;
+  }
+  .simple-wizard .steps button {
+    flex: 0 0 auto;
+  }
+}
