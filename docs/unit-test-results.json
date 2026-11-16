@@ -1,0 +1,262 @@
+[
+  {
+    "name": "At least 100 reviewed real programs; no demo IDs",
+    "passed": true
+  },
+  {
+    "name": "Every reviewed record has official HTTPS sources and a check date",
+    "passed": true
+  },
+  {
+    "name": "Melbourne intake year stays unknown",
+    "passed": true
+  },
+  {
+    "name": "Unverified tuition remains null",
+    "passed": true
+  },
+  {
+    "name": "Pending degree stays unverified",
+    "passed": true
+  },
+  {
+    "name": "No bachelor-equivalent is an explicit gap",
+    "passed": true
+  },
+  {
+    "name": "UK 2:1 meets recorded UK threshold",
+    "passed": true
+  },
+  {
+    "name": "Chinese percentage is never treated as a UK mark",
+    "passed": true
+  },
+  {
+    "name": "GPA is not automatically converted",
+    "passed": true
+  },
+  {
+    "name": "Below Bath lower bound is an explicit gap",
+    "passed": true
+  },
+  {
+    "name": "Bath boundary still needs institution-specific review",
+    "passed": true
+  },
+  {
+    "name": "Bath above-range score is not claimed fully eligible",
+    "passed": true
+  },
+  {
+    "name": "Empty grade is not a zero",
+    "passed": true
+  },
+  {
+    "name": "Glasgow below 50% computing is permitted",
+    "passed": true
+  },
+  {
+    "name": "Glasgow 50% computing fails the strict boundary",
+    "passed": true
+  },
+  {
+    "name": "Glasgow UK 2:2 preserves experience exception",
+    "passed": true
+  },
+  {
+    "name": "Unlisted related subject is not rejected by name alone",
+    "passed": true
+  },
+  {
+    "name": "IELTS total exact threshold meets total check",
+    "passed": true
+  },
+  {
+    "name": "IELTS total below threshold is a gap",
+    "passed": true
+  },
+  {
+    "name": "Missing subscores stay unknown",
+    "passed": true
+  },
+  {
+    "name": "Glasgow first IELTS alternative works",
+    "passed": true
+  },
+  {
+    "name": "Glasgow second IELTS alternative works",
+    "passed": true
+  },
+  {
+    "name": "Glasgow no complete IELTS alternative is a gap",
+    "passed": true
+  },
+  {
+    "name": "HKUST new TOEFL threshold requires applicable date",
+    "passed": true
+  },
+  {
+    "name": "Wrong new TOEFL date is unknown",
+    "passed": true
+  },
+  {
+    "name": "Legacy TOEFL threshold uses pre-change date",
+    "passed": true
+  },
+  {
+    "name": "Unrecorded TOEFL program stays unknown",
+    "passed": true
+  },
+  {
+    "name": "HKUST home test is an explicit gap",
+    "passed": true
+  },
+  {
+    "name": "Exemption applies only to named program",
+    "passed": true
+  },
+  {
+    "name": "Legacy global exemption cannot bypass checks",
+    "passed": true
+  },
+  {
+    "name": "Explicit missing prerequisite is unmet",
+    "passed": true
+  },
+  {
+    "name": "Unknown prerequisite is unverified",
+    "passed": true
+  },
+  {
+    "name": "Not-applicable prerequisite is distinct from unknown",
+    "passed": true
+  },
+  {
+    "name": "Unknown HKU requirements are not invented",
+    "passed": true
+  },
+  {
+    "name": "No exchange rate means budget unknown",
+    "passed": true
+  },
+  {
+    "name": "Tuition alone over budget flags a hard constraint",
+    "passed": true
+  },
+  {
+    "name": "Costs below budget remain incomplete, never guaranteed",
+    "passed": true
+  },
+  {
+    "name": "Soft budget never changes institutional eligibility",
+    "passed": true
+  },
+  {
+    "name": "Shortened Melbourne entry is not assumed",
+    "passed": true
+  },
+  {
+    "name": "Teaching language is not inferred from website language",
+    "passed": true
+  },
+  {
+    "name": "Multiselect country scope uses OR",
+    "passed": true
+  },
+  {
+    "name": "Multiselect subject scope uses OR",
+    "passed": true
+  },
+  {
+    "name": "Unsupported degree returns an empty list",
+    "passed": true
+  },
+  {
+    "name": "Unknown intake remains flagged but visible",
+    "passed": true
+  },
+  {
+    "name": "Rule evaluation is deterministic and does not mutate profile",
+    "passed": true
+  },
+  {
+    "name": "Locale changes never alter data or rule output",
+    "passed": true
+  },
+  {
+    "name": "Every rule message is present in both catalogs",
+    "passed": true
+  },
+  {
+    "name": "Catalog validates against the import contract",
+    "passed": true
+  },
+  {
+    "name": "Unsafe URLs are rejected",
+    "passed": true
+  },
+  {
+    "name": "Duplicate catalog IDs are rejected",
+    "passed": true
+  },
+  {
+    "name": "Malformed subject rules are rejected",
+    "passed": true
+  },
+  {
+    "name": "Malformed language component rules are rejected",
+    "passed": true
+  },
+  {
+    "name": "Translation interpolation uses the same facts",
+    "passed": true
+  },
+  {
+    "name": "Invalid locale cannot overwrite selected locale",
+    "passed": true
+  },
+  {
+    "name": "Dynamic statistics agree with the stored database",
+    "passed": true
+  },
+  {
+    "name": "Nine destinations all have real records",
+    "passed": true
+  },
+  {
+    "name": "All major subject groups have database results",
+    "passed": true
+  },
+  {
+    "name": "Every database direction has a translated taxonomy entry",
+    "passed": true
+  },
+  {
+    "name": "No duplicate institution/program or official primary URLs",
+    "passed": true
+  },
+  {
+    "name": "Engineering, media, art and social science are not computer-only aliases",
+    "passed": true
+  },
+  {
+    "name": "New source-only records do not invent grades or deadlines",
+    "passed": true
+  },
+  {
+    "name": "Tuition is not mixed across full-program and annual fee bases",
+    "passed": true
+  },
+  {
+    "name": "Recognized EUR user rates are used without assumed exchange rates",
+    "passed": true
+  },
+  {
+    "name": "New computing-credit minimum uses inclusive boundary",
+    "passed": true
+  },
+  {
+    "name": "Recorded work requirement is not replaced by internship descriptions",
+    "passed": true
+  }
+]

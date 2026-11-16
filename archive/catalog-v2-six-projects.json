@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 2,
+  "version": "2.0.0",
+  "checkedAt": "2026-11-13",
+  "programs": [
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "bath-cs-2027",
+      "institution": "University of Bath",
+      "name": "Computer Science MSc",
+      "country": "uk",
+      "city": "Bath",
+      "directions": [
+        "computer-science",
+        "software-engineering"
+      ],
+      "entryYear": 2027,
+      "duration": {
+        "min": 1,
+        "max": 1
+      },
+      "tuition": {
+        "amount": 30900,
+        "currency": "GBP",
+        "scope": "full-program",
+        "feeStatus": "international",
+        "year": "2027/28",
+        "source": "bath-fees"
+      },
+      "deadlines": [
+        {
+          "date": "2027-07-31",
+          "label": {
+            "zh-CN": "海外申请截止；可能提前招满",
+            "en": "Overseas deadline; may close early"
+          },
+          "source": "bath"
+        }
+      ],
+      "requirements": {
+        "degree": "bachelor",
+        "grade": {
+          "kind": "china-range",
+          "minimum": 62,
+          "upper": 67,
+          "source": "bath"
+        },
+        "subject": {
+          "kind": "any",
+          "note": {
+            "zh-CN": "允许跨专业；计算机本科如课程重叠过多需另行确认。",
+            "en": "Conversion route; prior computing overlap requires individual review."
+          },
+          "source": "bath"
+        },
+        "courses": [
+          {
+            "id": "quantitative",
+            "required": true,
+            "source": "bath"
+          }
+        ],
+        "ielts": {
+          "overall": 6.5,
+          "alternatives": [
+            {
+              "listening": 6,
+              "reading": 6,
+              "writing": 6,
+              "speaking": 6
+            }
+          ],
+          "source": "bath"
+        },
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "跨专业计算机路线，需要证明代数、微积分等定量能力。",
+        "en": "A conversion route requiring evidence of quantitative preparation."
+      },
+      "curriculum": {
+        "zh-CN": "涵盖编程、算法、软件开发与人工智能。",
+        "en": "Study areas include programming, algorithms, software development and AI."
+      },
+      "notes": {
+        "zh-CN": "中国四年制本科成绩要求因院校为62%–67%；区间内需确认所属门槛。语言成绩有效期及豁免另核。",
+        "en": "Chinese four-year degree thresholds vary by institution (62–67%). Confirm the applicable threshold, test validity and exemptions."
+      },
+      "sources": [
+        {
+          "id": "bath",
+          "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/",
+          "fields": [
+            "name",
+            "duration",
+            "entryYear",
+            "degree",
+            "grade",
+            "subject",
+            "courses",
+            "ielts",
+            "deadlines",
+            "curriculum"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        },
+        {
+          "id": "bath-fees",
+          "url": "https://www.bath.ac.uk/corporate-information/faculty-of-science-taught-postgraduate-tuition-fees-2027-28/",
+          "fields": [
+            "tuition"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        }
+      ]
+    },
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "glasgow-sd-2027",
+      "institution": "University of Glasgow",
+      "name": "Software Development (Conversion) MSc",
+      "country": "uk",
+      "city": "Glasgow",
+      "directions": [
+        "software-engineering",
+        "computer-science"
+      ],
+      "entryYear": 2027,
+      "duration": {
+        "min": 1,
+        "max": 1
+      },
+      "tuition": {
+        "amount": 34815,
+        "currency": "GBP",
+        "scope": "full-program",
+        "feeStatus": "international",
+        "year": "2027/28",
+        "source": "glasgow"
+      },
+      "deadlines": [
+        {
+          "date": "2026-12-17",
+          "label": {
+            "zh-CN": "国际生第2轮；不是最终截止",
+            "en": "International round 2; not final deadline"
+          },
+          "source": "glasgow"
+        },
+        {
+          "date": "2027-07-08",
+          "label": {
+            "zh-CN": "国际生第6轮结束",
+            "en": "End of international round 6"
+          },
+          "source": "glasgow"
+        }
+      ],
+      "requirements": {
+        "degree": "bachelor",
+        "grade": {
+          "kind": "uk-class",
+          "minimum": "2:1",
+          "source": "glasgow"
+        },
+        "subject": {
+          "kind": "computing-share-below",
+          "maxExclusive": 50,
+          "source": "glasgow"
+        },
+        "courses": [],
+        "ielts": {
+          "overall": 6.5,
+          "alternatives": [
+            {
+              "writing": 6.5,
+              "listening": 6,
+              "reading": 6,
+              "speaking": 6
+            },
+            {
+              "writing": 6,
+              "listening": 6.5,
+              "reading": 6.5,
+              "speaking": 6.5
+            }
+          ],
+          "source": "glasgow"
+        },
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "面向计算机学分占比较低的申请者；计算机学分须少于50%。",
+        "en": "Conversion study for applicants whose computing credits account for less than half of their degree."
+      },
+      "curriculum": {
+        "zh-CN": "涵盖编程、数据库、软件工程与独立项目。",
+        "en": "Study areas include programming, databases, software engineering and an independent project."
+      },
+      "notes": {
+        "zh-CN": "常规要求英国2:1或同等学历；2:2加八年以上经验可个案考虑，不自动拒绝该例外。",
+        "en": "The standard route uses a UK 2:1 or equivalent. A 2:2 with over eight years of experience may be considered individually."
+      },
+      "sources": [
+        {
+          "id": "glasgow",
+          "url": "https://www.gla.ac.uk/postgraduate/taught/softwaredevelopmentconversion/",
+          "fields": [
+            "name",
+            "duration",
+            "entryYear",
+            "tuition",
+            "degree",
+            "grade",
+            "subject",
+            "ielts",
+            "deadlines",
+            "curriculum"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        }
+      ]
+    },
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "southampton-ds-2027",
+      "institution": "University of Southampton",
+      "name": "Data Science (MSc)",
+      "country": "uk",
+      "city": "Southampton",
+      "directions": [
+        "data-science"
+      ],
+      "entryYear": 2027,
+      "duration": {
+        "min": 1,
+        "max": 1
+      },
+      "tuition": null,
+      "deadlines": [],
+      "requirements": {
+        "degree": "bachelor",
+        "grade": {
+          "kind": "uk-class",
+          "minimum": "2:1",
+          "source": "soton"
+        },
+        "subject": {
+          "kind": "related",
+          "accepted": [
+            "computer-science",
+            "computer-engineering",
+            "software-engineering",
+            "mathematics",
+            "physics"
+          ],
+          "source": "soton"
+        },
+        "courses": [
+          {
+            "id": "programming",
+            "required": true,
+            "source": "soton"
+          },
+          {
+            "id": "advanced-math",
+            "required": true,
+            "source": "soton"
+          }
+        ],
+        "ielts": {
+          "overall": 6.5,
+          "alternatives": [
+            {
+              "listening": 6,
+              "reading": 6,
+              "writing": 6,
+              "speaking": 6
+            }
+          ],
+          "source": "soton"
+        },
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "计算机或相关学科路线，需编程及高等数学课程背景。",
+        "en": "A computing-related route requiring programming and advanced mathematics coursework."
+      },
+      "curriculum": {
+        "zh-CN": "方向包括数据可视化、机器学习及研究项目。",
+        "en": "Study areas include visualization, machine learning and a research project."
+      },
+      "notes": {
+        "zh-CN": "中国院校需属于校方A/B/C档；具体院校与成绩换算未录入。课程成绩也需达到校方2:1等值要求。学费及截止未核实。",
+        "en": "Chinese institutions must meet the university’s A/B/C tier policy. Institution mapping and grade equivalence remain unrecorded. Required module grades need review; tuition and deadlines are unverified."
+      },
+      "sources": [
+        {
+          "id": "soton",
+          "url": "https://www.southampton.ac.uk/courses/data-science-masters-msc",
+          "fields": [
+            "name",
+            "duration",
+            "entryYear",
+            "degree",
+            "grade",
+            "subject",
+            "courses",
+            "ielts",
+            "curriculum"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        }
+      ]
+    },
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "hku-cs-2027",
+      "institution": "The University of Hong Kong",
+      "name": "Master of Science in Computer Science",
+      "country": "hk",
+      "city": "Hong Kong",
+      "directions": [
+        "computer-science"
+      ],
+      "entryYear": 2027,
+      "duration": {
+        "min": 1,
+        "max": 1
+      },
+      "tuition": {
+        "amount": 375000,
+        "currency": "HKD",
+        "scope": "full-program",
+        "feeStatus": "non-local",
+        "year": "2027/28",
+        "provisional": true,
+        "source": "hku"
+      },
+      "deadlines": [
+        {
+          "date": "2026-12-01T12:00:00+08:00",
+          "label": {
+            "zh-CN": "主轮，香港时间中午12点",
+            "en": "Main round, noon Hong Kong time"
+          },
+          "source": "hku"
+        },
+        {
+          "date": "2027-04-30T12:00:00+08:00",
+          "label": {
+            "zh-CN": "补录轮，香港时间中午12点",
+            "en": "Clearing round, noon Hong Kong time"
+          },
+          "source": "hku"
+        }
+      ],
+      "requirements": {
+        "degree": null,
+        "grade": null,
+        "subject": null,
+        "courses": null,
+        "ielts": null,
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "涵盖多个计算机方向；申请路径及奖学金安排需分别核对。",
+        "en": "Multiple computing streams, with separate application pathways and fellowship arrangements."
+      },
+      "curriculum": null,
+      "notes": {
+        "zh-CN": "已核实2027/28申请安排、期限和非本地学费；学费尚待大学批准。当前页将入学及语言条件链接至另一页面，具体门槛保留待确认。",
+        "en": "2027/28 application arrangements, dates and non-local tuition were checked. Fees remain subject to approval. Detailed admission and language thresholds are linked elsewhere and remain unverified here."
+      },
+      "sources": [
+        {
+          "id": "hku",
+          "url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+          "fields": [
+            "name",
+            "duration",
+            "entryYear",
+            "tuition",
+            "deadlines"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        }
+      ]
+    },
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "hkust-it-2027",
+      "institution": "The Hong Kong University of Science and Technology",
+      "name": "Master of Science in Information Technology",
+      "country": "hk",
+      "city": "Hong Kong",
+      "directions": [
+        "information-systems",
+        "computer-science"
+      ],
+      "entryYear": 2027,
+      "duration": {
+        "min": 1,
+        "max": 1
+      },
+      "tuition": {
+        "amount": 320000,
+        "currency": "HKD",
+        "scope": "full-program",
+        "feeStatus": "non-local",
+        "year": "2027/28",
+        "source": "ust"
+      },
+      "deadlines": [
+        {
+          "date": "2026-12-01",
+          "label": {
+            "zh-CN": "非本地第1轮；滚动录取",
+            "en": "Non-local round 1; rolling admissions"
+          },
+          "source": "ust"
+        },
+        {
+          "date": "2027-03-01",
+          "label": {
+            "zh-CN": "非本地第2轮",
+            "en": "Non-local round 2"
+          },
+          "source": "ust"
+        }
+      ],
+      "requirements": {
+        "degree": "bachelor",
+        "grade": null,
+        "subject": {
+          "kind": "related",
+          "accepted": [
+            "computer-science",
+            "computer-engineering"
+          ],
+          "source": "ust"
+        },
+        "courses": [],
+        "ielts": {
+          "overall": 6.5,
+          "alternatives": [
+            {
+              "listening": 5.5,
+              "reading": 5.5,
+              "writing": 5.5,
+              "speaking": 5.5
+            }
+          ],
+          "source": "ust"
+        },
+        "toeflNew": {
+          "overall": 4.5,
+          "source": "ust"
+        },
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "计算机工程、计算机科学或相关专业；可探索网络安全方向。",
+        "en": "For computing-related graduates, with an optional cybersecurity concentration."
+      },
+      "curriculum": {
+        "zh-CN": "至少30学分，提供网络安全方向。",
+        "en": "At least 30 credits, with a cybersecurity concentration available."
+      },
+      "notes": {
+        "zh-CN": "需同一次考试成绩，不接受居家考试；英语教学背景可申请豁免，须人工核验。新版托福要求适用于2026年1月21日起的考试。",
+        "en": "A single test attempt is required; home tests are not accepted. English-medium exemptions require review. The new TOEFL threshold applies from 21 January 2026."
+      },
+      "sources": [
+        {
+          "id": "ust",
+          "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+          "fields": [
+            "name",
+            "duration",
+            "entryYear",
+            "tuition",
+            "degree",
+            "subject",
+            "ielts",
+            "toeflNew",
+            "deadlines",
+            "curriculum"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-official-page",
+          "language": "en",
+          "directHttpStatus": 200
+        }
+      ]
+    },
+    {
+      "degree": "master",
+      "mode": "full-time",
+      "verification": "reviewed",
+      "checkedAt": "2026-11-13",
+      "livingCost": null,
+      "scholarship": null,
+      "teachingLanguage": null,
+      "id": "melbourne-it-current",
+      "institution": "The University of Melbourne",
+      "name": "Master of Information Technology",
+      "country": "au",
+      "city": "Melbourne",
+      "directions": [
+        "information-systems",
+        "computer-science"
+      ],
+      "entryYear": null,
+      "duration": {
+        "min": 1,
+        "max": 2,
+        "requiresAssessment": true
+      },
+      "tuition": null,
+      "deadlines": [],
+      "requirements": {
+        "degree": null,
+        "grade": null,
+        "subject": null,
+        "courses": null,
+        "ielts": {
+          "overall": 6.5,
+          "alternatives": [
+            {
+              "listening": 6,
+              "reading": 6,
+              "writing": 6,
+              "speaking": 6
+            }
+          ],
+          "source": "melbourne"
+        },
+        "otherTests": "manual",
+        "institutionReview": true,
+        "manualReview": true
+      },
+      "summary": {
+        "zh-CN": "官网列有1、1.5及2年入口；实际入口取决于既往学习及经验评估。",
+        "en": "The official page lists 1, 1.5 and 2-year entry points, subject to prior-study and experience assessment."
+      },
+      "curriculum": null,
+      "notes": {
+        "zh-CN": "官网当前页可读，但具体招生年份及国际生入口条件未完整展开；学费、学术门槛和可获学分减免均待确认。不能默认获得一年制入口。",
+        "en": "The current page is readable, but intake-year and international entry-point details are incomplete. Tuition, academic thresholds and advanced standing remain unverified. Do not assume eligibility for the one-year route."
+      },
+      "sources": [
+        {
+          "id": "melbourne",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements",
+          "fields": [
+            "name",
+            "duration",
+            "ielts"
+          ],
+          "checkedAt": "2026-11-13",
+          "access": "readable-via-web;direct-http-403",
+          "language": "en",
+          "directHttpStatus": 403
+        }
+      ]
+    }
+  ],
+  "countries": [
+    {
+      "id": "uk",
+      "name": {
+        "zh-CN": "英国",
+        "en": "United Kingdom"
+      },
+      "region": "europe",
+      "summary": {
+        "zh-CN": "先核对课程与学校担保资格，再按政府说明准备资金及英语证明。",
+        "en": "Check course and sponsor eligibility, then review official financial and English evidence requirements."
+      },
+      "source": "https://www.gov.uk/student-visa",
+      "checkedAt": "2026-11-13"
+    },
+    {
+      "id": "hk",
+      "name": {
+        "zh-CN": "中国香港",
+        "en": "Hong Kong SAR, China"
+      },
+      "region": "asia",
+      "summary": {
+        "zh-CN": "非本地生需按适用类别核对入境许可、录取证明及资金材料。",
+        "en": "Non-local students should check the applicable entry-permit route, admission evidence and funding documents."
+      },
+      "source": "https://www.immd.gov.hk/eng/services/visas/study.html",
+      "checkedAt": "2026-11-13"
+    },
+    {
+      "id": "au",
+      "name": {
+        "zh-CN": "澳大利亚",
+        "en": "Australia"
+      },
+      "region": "oceania",
+      "summary": {
+        "zh-CN": "通过官方留学网站了解课程选择、学习地点及生活成本工具。",
+        "en": "Use the official study portal to explore courses, study locations and living-cost resources."
+      },
+      "source": "https://www.studyaustralia.gov.au/en/plan-your-studies",
+      "checkedAt": "2026-11-13"
+    }
+  ]
+}

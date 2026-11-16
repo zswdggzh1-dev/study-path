@@ -1,0 +1,3431 @@
+{
+  "desktop": {
+    "tests": [
+      {
+        "name": "Default language is Chinese",
+        "passed": true
+      },
+      {
+        "name": "External stylesheet is applied",
+        "passed": true
+      },
+      {
+        "name": "No default blue navigation",
+        "passed": true
+      },
+      {
+        "name": "Catalog contains at least 100 reviewed real programs",
+        "passed": true
+      },
+      {
+        "name": "Multiple countries and subjects are retained",
+        "passed": true
+      },
+      {
+        "name": "Out-of-range grade is rejected",
+        "passed": true
+      },
+      {
+        "name": "IELTS invalid increments are rejected",
+        "passed": true
+      },
+      {
+        "name": "IELTS component may exceed overall",
+        "passed": true
+      },
+      {
+        "name": "Wizard reaches real recommendations",
+        "passed": true
+      },
+      {
+        "name": "Changing scope changes recommendations",
+        "passed": true
+      },
+      {
+        "name": "Search filters real names",
+        "passed": true
+      },
+      {
+        "name": "Comparison cap is three",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hku-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hku-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-it-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-it-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: melbourne-it-current",
+        "passed": true
+      },
+      {
+        "name": "Official source present: melbourne-it-current",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-public-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-public-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-computingscience",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-computingscience",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-sociology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-sociology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-economic-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-economic-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-home",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-home",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-project-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-project-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-bioethics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-bioethics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sports-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sports-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-technology-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-technology-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-managementmsc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-managementmsc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "name": "Language exemptions are program-specific",
+        "passed": true
+      },
+      {
+        "name": "Notes are retained literally",
+        "passed": true
+      },
+      {
+        "name": "Comparison has three programs",
+        "passed": true
+      },
+      {
+        "name": "Comparison removal works",
+        "passed": true
+      },
+      {
+        "name": "English retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Profile retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Save and note retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Unsave removes a saved program",
+        "passed": true
+      },
+      {
+        "name": "Personal backup export includes profile and saved IDs",
+        "passed": true
+      },
+      {
+        "name": "Invalid personal import leaves data intact",
+        "passed": true
+      },
+      {
+        "name": "Import errors are localized",
+        "passed": true
+      },
+      {
+        "name": "Personal backup import restores data",
+        "passed": true
+      },
+      {
+        "name": "Catalog import is stored and explicitly unverified",
+        "passed": true
+      },
+      {
+        "name": "Imported catalog can be removed",
+        "passed": true
+      },
+      {
+        "name": "CSS failure activates localized warning",
+        "passed": true
+      },
+      {
+        "name": "Script failure is reported instead of endless loading",
+        "passed": true
+      },
+      {
+        "name": "Result cards are paginated",
+        "passed": true
+      },
+      {
+        "name": "Pagination changes rendered database records",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter uk",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter hk",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter au",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter sg",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter us",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter ca",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter de",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter nl",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter fr",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter computing",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter business",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter engineering",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter media",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter arts",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter social",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter science",
+        "passed": true
+      },
+      {
+        "name": "Home statistics derive from database",
+        "passed": true
+      },
+      {
+        "name": "Home displays latest verification date",
+        "passed": true
+      },
+      {
+        "name": "Unsupported degree has an honest empty state",
+        "passed": true
+      },
+      {
+        "name": "No missing translation keys",
+        "passed": true
+      },
+      {
+        "name": "All scanned English text is localized",
+        "passed": true
+      },
+      {
+        "name": "Every route survives Chinese/English roundtrip",
+        "passed": true
+      },
+      {
+        "name": "No page-wide horizontal overflow",
+        "passed": true
+      },
+      {
+        "name": "No captured page runtime errors",
+        "passed": true
+      }
+    ],
+    "translationGaps": [],
+    "overflow": [],
+    "runtimeErrors": [],
+    "roundtrips": [
+      {
+        "page": "home",
+        "passed": true
+      },
+      {
+        "page": "saved-empty",
+        "passed": true
+      },
+      {
+        "page": "compare-empty",
+        "passed": true
+      },
+      {
+        "page": "direction",
+        "passed": true
+      },
+      {
+        "page": "background",
+        "passed": true
+      },
+      {
+        "page": "grade-error",
+        "passed": true
+      },
+      {
+        "page": "budget",
+        "passed": true
+      },
+      {
+        "page": "review",
+        "passed": true
+      },
+      {
+        "page": "results",
+        "passed": true
+      },
+      {
+        "page": "all-results",
+        "passed": true
+      },
+      {
+        "page": "search-results",
+        "passed": true
+      },
+      {
+        "page": "detail-bath-cs-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-hku-cs-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-it-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-melbourne-it-current",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-public-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-computingscience",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-sociology",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-business-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-economic-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-home",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-project-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-bioethics",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sports-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-technology-management",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-managementmsc",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "page": "saved",
+        "passed": true
+      },
+      {
+        "page": "compare",
+        "passed": true
+      },
+      {
+        "page": "explore",
+        "passed": true
+      },
+      {
+        "page": "destination-uk",
+        "passed": true
+      },
+      {
+        "page": "destination-hk",
+        "passed": true
+      },
+      {
+        "page": "destination-au",
+        "passed": true
+      },
+      {
+        "page": "destination-sg",
+        "passed": true
+      },
+      {
+        "page": "destination-us",
+        "passed": true
+      },
+      {
+        "page": "destination-ca",
+        "passed": true
+      },
+      {
+        "page": "destination-de",
+        "passed": true
+      },
+      {
+        "page": "destination-nl",
+        "passed": true
+      },
+      {
+        "page": "destination-fr",
+        "passed": true
+      },
+      {
+        "page": "data",
+        "passed": true
+      },
+      {
+        "page": "not-found",
+        "passed": true
+      },
+      {
+        "page": "catalog-import",
+        "passed": true
+      },
+      {
+        "page": "pagination",
+        "passed": true
+      },
+      {
+        "page": "filter-uk",
+        "passed": true
+      },
+      {
+        "page": "filter-hk",
+        "passed": true
+      },
+      {
+        "page": "filter-au",
+        "passed": true
+      },
+      {
+        "page": "filter-sg",
+        "passed": true
+      },
+      {
+        "page": "filter-us",
+        "passed": true
+      },
+      {
+        "page": "filter-ca",
+        "passed": true
+      },
+      {
+        "page": "filter-de",
+        "passed": true
+      },
+      {
+        "page": "filter-nl",
+        "passed": true
+      },
+      {
+        "page": "filter-fr",
+        "passed": true
+      },
+      {
+        "page": "subject-computing",
+        "passed": true
+      },
+      {
+        "page": "subject-business",
+        "passed": true
+      },
+      {
+        "page": "subject-engineering",
+        "passed": true
+      },
+      {
+        "page": "subject-media",
+        "passed": true
+      },
+      {
+        "page": "subject-arts",
+        "passed": true
+      },
+      {
+        "page": "subject-social",
+        "passed": true
+      },
+      {
+        "page": "subject-science",
+        "passed": true
+      },
+      {
+        "page": "dynamic-home",
+        "passed": true
+      },
+      {
+        "page": "unsupported-degree",
+        "passed": true
+      }
+    ],
+    "viewport": 1440
+  },
+  "mobile": {
+    "tests": [
+      {
+        "name": "Default language is Chinese",
+        "passed": true
+      },
+      {
+        "name": "External stylesheet is applied",
+        "passed": true
+      },
+      {
+        "name": "No default blue navigation",
+        "passed": true
+      },
+      {
+        "name": "Catalog contains at least 100 reviewed real programs",
+        "passed": true
+      },
+      {
+        "name": "Multiple countries and subjects are retained",
+        "passed": true
+      },
+      {
+        "name": "Out-of-range grade is rejected",
+        "passed": true
+      },
+      {
+        "name": "IELTS invalid increments are rejected",
+        "passed": true
+      },
+      {
+        "name": "IELTS component may exceed overall",
+        "passed": true
+      },
+      {
+        "name": "Wizard reaches real recommendations",
+        "passed": true
+      },
+      {
+        "name": "Changing scope changes recommendations",
+        "passed": true
+      },
+      {
+        "name": "Search filters real names",
+        "passed": true
+      },
+      {
+        "name": "Comparison cap is three",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hku-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hku-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-it-2027",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-it-2027",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: melbourne-it-current",
+        "passed": true
+      },
+      {
+        "name": "Official source present: melbourne-it-current",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-public-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-public-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-computingscience",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-computingscience",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-sociology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-sociology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-economic-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-economic-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "name": "Official source present: uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-home",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-home",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-project-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-project-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-bioethics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-bioethics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sports-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sports-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-technology-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-technology-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-managementmsc",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-managementmsc",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "name": "Official source present: unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "name": "Official source present: gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "name": "Official source present: hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official source present: columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official source present: ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "name": "Official name preserved: sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "name": "Official source present: sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "name": "Language exemptions are program-specific",
+        "passed": true
+      },
+      {
+        "name": "Notes are retained literally",
+        "passed": true
+      },
+      {
+        "name": "Comparison has three programs",
+        "passed": true
+      },
+      {
+        "name": "Comparison removal works",
+        "passed": true
+      },
+      {
+        "name": "English retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Profile retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Save and note retained after refresh",
+        "passed": true
+      },
+      {
+        "name": "Unsave removes a saved program",
+        "passed": true
+      },
+      {
+        "name": "Personal backup export includes profile and saved IDs",
+        "passed": true
+      },
+      {
+        "name": "Invalid personal import leaves data intact",
+        "passed": true
+      },
+      {
+        "name": "Import errors are localized",
+        "passed": true
+      },
+      {
+        "name": "Personal backup import restores data",
+        "passed": true
+      },
+      {
+        "name": "Catalog import is stored and explicitly unverified",
+        "passed": true
+      },
+      {
+        "name": "Imported catalog can be removed",
+        "passed": true
+      },
+      {
+        "name": "CSS failure activates localized warning",
+        "passed": true
+      },
+      {
+        "name": "Script failure is reported instead of endless loading",
+        "passed": true
+      },
+      {
+        "name": "Result cards are paginated",
+        "passed": true
+      },
+      {
+        "name": "Pagination changes rendered database records",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter uk",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter hk",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter au",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter sg",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter us",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter ca",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter de",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter nl",
+        "passed": true
+      },
+      {
+        "name": "Quick destination filter fr",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter computing",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter business",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter engineering",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter media",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter arts",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter social",
+        "passed": true
+      },
+      {
+        "name": "Quick subject filter science",
+        "passed": true
+      },
+      {
+        "name": "Home statistics derive from database",
+        "passed": true
+      },
+      {
+        "name": "Home displays latest verification date",
+        "passed": true
+      },
+      {
+        "name": "Unsupported degree has an honest empty state",
+        "passed": true
+      },
+      {
+        "name": "No missing translation keys",
+        "passed": true
+      },
+      {
+        "name": "All scanned English text is localized",
+        "passed": true
+      },
+      {
+        "name": "Every route survives Chinese/English roundtrip",
+        "passed": true
+      },
+      {
+        "name": "No page-wide horizontal overflow",
+        "passed": true
+      },
+      {
+        "name": "No captured page runtime errors",
+        "passed": true
+      }
+    ],
+    "translationGaps": [],
+    "overflow": [],
+    "runtimeErrors": [],
+    "roundtrips": [
+      {
+        "page": "home",
+        "passed": true
+      },
+      {
+        "page": "saved-empty",
+        "passed": true
+      },
+      {
+        "page": "compare-empty",
+        "passed": true
+      },
+      {
+        "page": "direction",
+        "passed": true
+      },
+      {
+        "page": "background",
+        "passed": true
+      },
+      {
+        "page": "grade-error",
+        "passed": true
+      },
+      {
+        "page": "budget",
+        "passed": true
+      },
+      {
+        "page": "review",
+        "passed": true
+      },
+      {
+        "page": "results",
+        "passed": true
+      },
+      {
+        "page": "all-results",
+        "passed": true
+      },
+      {
+        "page": "search-results",
+        "passed": true
+      },
+      {
+        "page": "detail-bath-cs-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-glasgow-sd-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-southampton-ds-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-hku-cs-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-it-2027",
+        "passed": true
+      },
+      {
+        "page": "detail-melbourne-it-current",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-creative-sound-design-audiovisual-media",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-cybersecurity",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-public-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-corporate-finance-banking",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-creative-industries-cultural-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-computingscience",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-aerospace-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-sociology",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-business-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-civil-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-curatorialpractice",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-sociology-and-social-research",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-artificial-intelligence",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-economic-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-new-media-digital-culture",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-aerospace-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-aerospace-engineering-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agrifood-economics-policy-and-regulation",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-applied-data-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-arts-in-digital-humanities",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-business-administration",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-ai-in-biomedicine-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-ai-in-society",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agrosystem-sciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-tum-agricultural-biosciences-master-of-science-msc",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-banking-and-finance",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-business-development-and-entrepreneurship",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-dataanalytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-economics",
+        "passed": true
+      },
+      {
+        "page": "detail-uu-arts-and-society",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-data-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-engineering-civil-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-science-computer-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-business-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-architecture",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-sustainability-and-environmental-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-home",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-engineering-management-programme",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-media-and-communication",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-in-museums-studies-and-curatorial-practices",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-applied-materials-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-ai-in-medicine-",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-project-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-robotics-and-intelligent-systems-",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-enterprise-artificial-intelligence-programme",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-design",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-information-technology",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-nonprofit-management",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-engineering-science",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-of-science-in-nanotechnology-and-nanoscience",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-msc-in-game-design-art-and-technology",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-bioethics",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-information-knowledge-strategy-ikns",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-negotiation-and-conflict-resolution",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-commerce",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-insurance-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-applied-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-biodiversity-data-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ntu-master-by-coursework",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sports-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-enterprise-risk-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-narrative-medicine",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-human-capital-management",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-construction-administration",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-actuarial-science",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-finance",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-professional-accounting",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-technology-management",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-architecture",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-meng-disc",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-ic",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-humanrightsinternationalpolitics",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-managementmsc",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-mediamanagement",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-mechanicalengineering",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-development-studies",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-drap",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-pgd-msc-ciem",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-filmtelevisionstudies",
+        "passed": true
+      },
+      {
+        "page": "detail-unsw-master-of-international-relations",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-bdt",
+        "passed": true
+      },
+      {
+        "page": "detail-gla-internationalrelations",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-tle",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-phys",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-cee",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-behi",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sustainability-science",
+        "passed": true
+      },
+      {
+        "page": "detail-hkust-msc-gcs",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-strategic-communication",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-sustainability-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-engineering-electrical-computer-engineering",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-cinema-media-studies",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-management",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-digital-media",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-fine-arts-creative-writing",
+        "passed": true
+      },
+      {
+        "page": "detail-columbia-political-analytics",
+        "passed": true
+      },
+      {
+        "page": "detail-ubc-master-of-arts-art-history",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-environmental-policy",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-international-development",
+        "passed": true
+      },
+      {
+        "page": "detail-sciencespo-international-security",
+        "passed": true
+      },
+      {
+        "page": "saved",
+        "passed": true
+      },
+      {
+        "page": "compare",
+        "passed": true
+      },
+      {
+        "page": "explore",
+        "passed": true
+      },
+      {
+        "page": "destination-uk",
+        "passed": true
+      },
+      {
+        "page": "destination-hk",
+        "passed": true
+      },
+      {
+        "page": "destination-au",
+        "passed": true
+      },
+      {
+        "page": "destination-sg",
+        "passed": true
+      },
+      {
+        "page": "destination-us",
+        "passed": true
+      },
+      {
+        "page": "destination-ca",
+        "passed": true
+      },
+      {
+        "page": "destination-de",
+        "passed": true
+      },
+      {
+        "page": "destination-nl",
+        "passed": true
+      },
+      {
+        "page": "destination-fr",
+        "passed": true
+      },
+      {
+        "page": "data",
+        "passed": true
+      },
+      {
+        "page": "not-found",
+        "passed": true
+      },
+      {
+        "page": "catalog-import",
+        "passed": true
+      },
+      {
+        "page": "pagination",
+        "passed": true
+      },
+      {
+        "page": "filter-uk",
+        "passed": true
+      },
+      {
+        "page": "filter-hk",
+        "passed": true
+      },
+      {
+        "page": "filter-au",
+        "passed": true
+      },
+      {
+        "page": "filter-sg",
+        "passed": true
+      },
+      {
+        "page": "filter-us",
+        "passed": true
+      },
+      {
+        "page": "filter-ca",
+        "passed": true
+      },
+      {
+        "page": "filter-de",
+        "passed": true
+      },
+      {
+        "page": "filter-nl",
+        "passed": true
+      },
+      {
+        "page": "filter-fr",
+        "passed": true
+      },
+      {
+        "page": "subject-computing",
+        "passed": true
+      },
+      {
+        "page": "subject-business",
+        "passed": true
+      },
+      {
+        "page": "subject-engineering",
+        "passed": true
+      },
+      {
+        "page": "subject-media",
+        "passed": true
+      },
+      {
+        "page": "subject-arts",
+        "passed": true
+      },
+      {
+        "page": "subject-social",
+        "passed": true
+      },
+      {
+        "page": "subject-science",
+        "passed": true
+      },
+      {
+        "page": "dynamic-home",
+        "passed": true
+      },
+      {
+        "page": "unsupported-degree",
+        "passed": true
+      }
+    ],
+    "viewport": 390
+  },
+  "execution": "Chrome CDP pipe; real-time polling, no virtual-time acceleration"
+}

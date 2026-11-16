@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-11-16",
+  "acceptedNewPrograms": 103,
+  "rejectedAttempts": [
+    {
+      "id": "ubc-master-of-engineering-electrical-computer-engineering",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-arts-anthropology",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-anthropology",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-arts-cinema-media-studies",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-cinema-media-studies",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-fine-arts-creative-writing",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-fine-arts-creative-writing",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-digital-media",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-digital-media",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-management",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-management",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-arts-art-history",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-art-history",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "excluded": true
+    },
+    {
+      "id": "unsw-master-of-public-relations-advertising",
+      "url": "https://www.unsw.edu.au/study/postgraduate/master-of-public-relations-advertising",
+      "status": 404,
+      "error": "404 - Page not found",
+      "excluded": true
+    },
+    {
+      "id": "columbia-political-analytics",
+      "url": "https://sps.columbia.edu/academics/masters/political-analytics",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "unsw-master-of-journalism-communication",
+      "url": "https://www.unsw.edu.au/study/postgraduate/master-of-journalism-communication",
+      "status": 404,
+      "error": "404 - Page not found",
+      "excluded": true
+    },
+    {
+      "id": "unsw-master-of-art",
+      "url": "https://www.unsw.edu.au/study/postgraduate/master-of-art",
+      "status": 404,
+      "error": "404 - Page not found",
+      "excluded": true
+    },
+    {
+      "id": "sciencespo-international-governance-and-diplomacy",
+      "url": "https://www.sciencespo.fr/psia/academics/masters/international-governance-and-diplomacy/",
+      "status": 200,
+      "error": "Error : 404 - File Not Found | Paris School of International Affairs",
+      "excluded": true
+    },
+    {
+      "id": "sciencespo-international-security",
+      "url": "https://www.sciencespo.fr/psia/academics/masters/international-security/",
+      "status": 200,
+      "error": "Error : 404 - File Not Found | Paris School of International Affairs",
+      "excluded": true
+    },
+    {
+      "id": "sciencespo-international-development",
+      "url": "https://www.sciencespo.fr/psia/academics/masters/international-development/",
+      "status": 200,
+      "error": "Error : 404 - File Not Found | Paris School of International Affairs",
+      "excluded": true
+    },
+    {
+      "id": "sciencespo-environmental-policy",
+      "url": "https://www.sciencespo.fr/psia/academics/masters/environmental-policy/",
+      "status": 200,
+      "error": "Error : 404 - File Not Found | Paris School of International Affairs",
+      "excluded": true
+    },
+    {
+      "id": "columbia-wealth-management",
+      "url": "https://sps.columbia.edu/academics/masters/wealth-management",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    },
+    {
+      "id": "ubc-master-of-arts-anthropology",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-anthropology",
+      "status": null,
+      "error": "The operation was aborted due to timeout",
+      "excluded": true
+    },
+    {
+      "id": "columbia-wealth-management",
+      "url": "https://sps.columbia.edu/academics/masters/wealth-management",
+      "status": null,
+      "error": "fetch failed",
+      "excluded": true
+    }
+  ],
+  "note": "Retry failures are excluded from the catalog unless a later successful official-page read verified the same record."
+}

@@ -1,0 +1,22 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+# Dependencies, build output and local browser profiles
+node_modules/
+dist/
+coverage/
+.cache/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Personal exports must not enter source control
+exports/
+private/
+*.zip

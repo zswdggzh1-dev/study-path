@@ -1,0 +1,5 @@
+/* Check links without falsely updating academic verification dates. Node 18+. */
+const fs=require('node:fs/promises'),path=require('node:path');
+(async()=>{const root=path.resolve(__dirname,'..'),catalog=JSON.parse(await fs.readFile(path.join(root,'data/catalog.json'),'utf8')),urls=[...new Set(catalog.programs.flatMap(p=>p.sources.map(s=>s.url)))],results=[];let cursor=0;
+async function worker(){while(cursor<urls.length){const url=urls[cursor++];try{const response=await fetch(url,{signal:AbortSignal.timeout(12000)});await response.arrayBuffer();results.push({url,status:response.status,checkedAt:new Date().toISOString(),kind:'link-access-only'});}catch(error){results.push({url,status:null,error:error.message,checkedAt:new Date().toISOString(),kind:'link-access-only'});}}}
+await Promise.all(Array.from({length:4},worker));await fs.writeFile(path.join(root,'docs/latest-link-access-check.json'),JSON.stringify(results,null,2));console.log(results.filter(r=>r.status===200).length+'/'+results.length+' HTTP 200; content/eligibility verification dates unchanged.');})();

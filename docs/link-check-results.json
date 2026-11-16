@@ -1,0 +1,886 @@
+[
+  {
+    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/",
+    "status": 200,
+    "finalUrl": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-computer-science/",
+    "mime": "text/html",
+    "bytes": 595008,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://www.bath.ac.uk/corporate-information/faculty-of-science-taught-postgraduate-tuition-fees-2027-28/",
+    "status": 200,
+    "finalUrl": "https://www.bath.ac.uk/corporate-information/faculty-of-science-taught-postgraduate-tuition-fees-2027-28/",
+    "mime": "text/html",
+    "bytes": 48763,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/softwaredevelopmentconversion/",
+    "status": 200,
+    "finalUrl": "https://www.gla.ac.uk/postgraduate/taught/softwaredevelopmentconversion/",
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 73462,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://www.southampton.ac.uk/courses/data-science-masters-msc",
+    "status": 200,
+    "finalUrl": "https://www.southampton.ac.uk/courses/data-science-masters-msc",
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 368297,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "status": 200,
+    "finalUrl": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 170297,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "status": 200,
+    "finalUrl": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 39201,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements",
+    "status": 403,
+    "finalUrl": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements",
+    "mime": "text/html; charset=UTF-8",
+    "bytes": 5832,
+    "checkedAt": "2026-11-13"
+  },
+  {
+    "url": "https://www.gov.uk/student-visa",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.immd.gov.hk/eng/services/visas/study.html",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.studyaustralia.gov.au/en/plan-your-studies",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/creative-sound-design-audiovisual-media/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/cybersecurity/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/public-policy/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/corporate-finance-banking/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/creative-industries-cultural-policy/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/computingscience/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/aerospace-engineering/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/sociology/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/business-analytics/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/civil-engineering/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/curatorialpractice/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/art-history/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/sociology-and-social-research",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/artificial-intelligence",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/economic-policy",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/new-media-digital-culture",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-master-of-science-msc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-engineering-master-of-science-msc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/agrifood-economics-policy-and-regulation",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/applied-data-science",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/hass/master-of-arts-in-digital-humanities",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-administration",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/art-history",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-biomedicine-master-of-science-msc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/ai-in-society",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/agrosystem-sciences-master-of-science-msc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs/detail/agricultural-biosciences-master-of-science-msc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/banking-and-finance",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/business-development-and-entrepreneurship",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/dataanalytics/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-economics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/arts-and-society",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-data-science",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-civil-engineering",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-business-analytics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-architecture",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-sustainability-and-environmental-engineering",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/master-in-management/home",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-biobusiness-and-bioentrepreneurship-msbbb",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-in-Engineering-Management-Programme",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-media-and-communication",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-in-museums-studies-and-curatorial-practices",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-applied-materials-analytics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-(ai-in-medicine)",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/project-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-(robotics-and-intelligent-systems)",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-In-Enterprise-Artificial-Intelligence-Programme",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-design",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2Ephp/academics/masters/nonprofit-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-in-Nanotechnology-and-Nanoscience",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/adm/programmes/graduate-admissions/msc-in-game-design-art-and-technology",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/bioethics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/information-knowledge-strategy-ikns",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/negotiation-and-conflict-resolution",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/insurance-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/applied-analytics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/biodiversity-data-analytics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/ase/admissions/graduate-programmes/master-by-coursework",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2Ephp/academics/masters/sports-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/enterprise-risk-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/narrative-medicine",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/human-capital-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/construction-administration",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/actuarial-science",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-finance",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-professional-accounting",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/technology-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-architecture",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-meng-disc",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ic",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/humanrightsinternationalpolitics/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/managementmsc/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/mediamanagement/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/mechanicalengineering/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-development-studies",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-drap",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/pgd-msc-ciem",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/filmtelevisionstudies/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-international-relations",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.gla.ac.uk/postgraduate/taught/internationalrelations/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-tle",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-phys",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-cee",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-behi",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://science.sps.columbia.edu/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-gcs",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/strategic-communication",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sustainability.sps.columbia.edu/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-cinema-media-studies",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-management",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-digital-media",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-fine-arts-creative-writing",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/political-analytics",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-arts-art-history",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.sciencespo.fr/psia/academics/masters/master-environmental-policy/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.sciencespo.fr/psia/academics/masters/master-international-development/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://www.sciencespo.fr/psia/academics/masters/master-international-security/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-program"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/technology-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/enterprise-risk-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/political-analytics/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/negotiation-and-conflict-resolution/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/applied-data-science/application-and-admission/degree-from-a-non-dutch-research-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2Ephp/academics/masters/sports-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/human-capital-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/admissions/masters-degree-applicants",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/actuarial-science/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/project-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/biodiversity-data-analytics/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2ephp/academics/masters/insurance-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/bioethics/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/strategic-communication/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/applied-analytics/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.sciencespo.fr/psia/admissions/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters/narrative-medicine/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://sps.columbia.edu/index%2Ephp/academics/masters/nonprofit-management/admissions",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/artificial-intelligence/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/new-media-digital-culture/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/banking-and-finance/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/arts-and-society/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/art-history/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/sociology-and-social-research/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/business-development-and-entrepreneurship/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/economic-policy/application-and-admission/degree-from-a-non-dutch-university",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-admissions"
+  },
+  {
+    "url": "https://www.ntu.edu.sg/admissions/graduate/coursework",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://sps.columbia.edu/academics/masters",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
+    "status": null,
+    "error": "fetch failed",
+    "checkedAt": "2026-11-16"
+  },
+  {
+    "url": "https://www.tum.de/en/studies/degree-programs",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.uu.nl/en/masters/masters-programmes",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  },
+  {
+    "url": "https://www.sciencespo.fr/psia/academics/masters/",
+    "status": 200,
+    "checkedAt": "2026-11-16",
+    "kind": "official-destination-reference"
+  }
+]

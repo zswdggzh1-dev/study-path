@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Study Path browser tests</title><style>body{margin:0;font:14px sans-serif}iframe{border:0;width:100%;height:900px}pre{white-space:pre-wrap;padding:20px}</style><h1>Browser integration tests</h1><p>Uses a temporary test profile and restores this browser’s saved site state on completion. Do not edit the embedded app while tests run.</p><pre id="report">Running…</pre><iframe id="app" title="Application under test"></iframe><script>
+(async()=>{
+const report={tests:[],untranslated:[],overflow:[],runtimeErrors:[],switchChecks:[]}, frame=document.querySelector('#app');
+const requestedWidth=new URL(location.href).searchParams.get('width');if(requestedWidth)frame.style.width=Number(requestedWidth)+'px';
+const backup={profile:localStorage.getItem('study-path.v1'),locale:localStorage.getItem('study-path.locale')};
+const wait=(ms=30)=>new Promise(r=>setTimeout(r,ms));
+const test=(name,value)=>report.tests.push({name,passed:!!value});
+const load=()=>new Promise(r=>{frame.onload=r;frame.src='../index.html?qa='+Date.now();});
+const w=()=>frame.contentWindow,d=()=>frame.contentDocument;
+const click=s=>{const el=d().querySelector(s);if(!el)throw Error('Missing '+s);el.click();};
+const input=(name,value)=>{const el=d().querySelector(`[name="${name}"]`);el.value=value;el.dispatchEvent(new (w().Event)('input',{bubbles:true}));el.dispatchEvent(new (w().Event)('change',{bubbles:true}));};
+const route=async hash=>{w().location.hash=hash;await wait();};
+function scan(label){
+ const business=()=>{const s=JSON.parse(localStorage.getItem('study-path.v1')||'{}');return JSON.stringify({profile:s.profile,saved:s.saved,compare:s.compare,notes:s.notes,step:s.step});};const before=business(),catalog=JSON.stringify(w().Catalog);click('[data-locale="zh-CN"]');const isChinese=d().documentElement.lang==='zh-CN';click('[data-locale="en"]');report.switchChecks.push({page:label,passed:isChinese&&d().documentElement.lang==='en'&&business()===before&&JSON.stringify(w().Catalog)===catalog});
+ const walker=d().createTreeWalker(d().body,NodeFilter.SHOW_TEXT);
+ while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('script,style,textarea,[data-no-i18n]'))continue;if(/[\u3400-\u9fff]/.test(n.nodeValue))report.untranslated.push({page:label,text:n.nodeValue.trim()});}
+ for(const el of d().querySelectorAll('[placeholder],[aria-label],[title]'))for(const attr of ['placeholder','aria-label','title'])if(/[\u3400-\u9fff]/.test(el.getAttribute(attr)||''))report.untranslated.push({page:label,text:attr+': '+el.getAttribute(attr)});
+ if(d().documentElement.scrollWidth>w().innerWidth+2)report.overflow.push({page:label,width:d().documentElement.scrollWidth,viewport:w().innerWidth});
+}
+try{
+ localStorage.removeItem('study-path.v1');localStorage.removeItem('study-path.locale');await load();
+ w().addEventListener('error',e=>report.runtimeErrors.push(e.message));
+ test('Chinese is the default',d().documentElement.lang==='zh-CN');
+ click('[data-locale="en"]');test('English switches document language',d().documentElement.lang==='en');scan('home');
+ await route('/saved');scan('empty-saved');await route('/compare');scan('empty-compare');
+ await route('/wizard');scan('direction');
+ click('input[name="countries"][value="uk"]');click('input[name="directions"][value="计算机科学"]');
+ click('[data-action="step"][data-step="1"]');input('school','保留原文大学');input('major','Information Systems');input('grade','80');input('languageType','ielts');input('languageScore','7');input('course:编程基础','yes');
+ scan('background');click('[data-locale="zh-CN"]');test('Form value survives Chinese switch',d().querySelector('[name="school"]').value==='保留原文大学');click('[data-locale="en"]');test('Form value survives English switch',d().querySelector('[name="grade"]').value==='80');
+ input('grade','101');d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));test('Validation is English',d().querySelector('#form-error').textContent.startsWith('Check your academic score'));scan('validation');input('grade','80');
+ click('[data-action="step"][data-step="2"]');input('budget','40');input('city','Cape City');scan('preferences');click('[data-action="step"][data-step="3"]');scan('review');
+ d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));await wait();scan('results');
+ const before=JSON.parse(localStorage.getItem('study-path.v1')).profile;
+ click('[data-action="save"]');click('[data-action="compare"]');
+ click('[data-locale="zh-CN"]');click('[data-locale="en"]');test('Profile retained across language switch',JSON.stringify(before)===JSON.stringify(JSON.parse(localStorage.getItem('study-path.v1')).profile));
+ await route('/wizard');click('[data-action="step"][data-step="0"]');click('input[name="countries"][value="unknown"]');click('[data-action="clear-directions"]');await route('/results');
+ const filter=d().querySelector('#result-filter');filter.value='unmet';filter.dispatchEvent(new (w().Event)('change',{bubbles:true}));click('[data-locale="zh-CN"]');click('[data-locale="en"]');test('Results filter retained on language switch',d().querySelector('#result-filter').value==='unmet');
+ const allFilter=d().querySelector('#result-filter');allFilter.value='all';allFilter.dispatchEvent(new (w().Event)('change',{bubbles:true}));scan('all-results');
+ await route('/project/demo-01');scan('detail');const note=d().querySelector('[data-note]');note.value='原始备注 — keep exactly';note.dispatchEvent(new (w().Event)('input',{bubbles:true}));
+ for(const id of ['demo-02','demo-03','demo-04','demo-05','demo-06','demo-07','demo-08']){await route('/project/'+id);scan('detail-'+id);}
+ await route('/wizard');click('[data-action="step"][data-step="1"]');input('gradeScale','4');input('grade','3.5');input('languageType','unknown');input('languageScore','');await route('/results');scan('unknown-results');
+ await route('/saved');scan('saved');await route('/compare');scan('compare');test('User note is never translated',d().body.textContent.includes('原始备注 — keep exactly'));
+ await route('/explore');scan('explore');for(const c of ['uk','hk','au','sg']){await route('/country/'+c);scan('country-'+c);}
+ const record=w().Catalog.programs[0],original=JSON.stringify(w().Catalog);record.officialNames.institution.en='Example Original University';record.officialNames.title.en='MSc Original Computing';record.officialSources=[{url:'https://example.edu/program?x=1&lang=en',title:'Official source (English only)',language:'en'}];const fixed=JSON.stringify(record);await route('/project/demo-01');test('Official names shown verbatim in English',d().querySelector('h1').textContent==='MSc Original Computing');click('[data-locale="zh-CN"]');test('Official English name preserved in Chinese UI',d().querySelector('h1').textContent==='MSc Original Computing');test('Official source link preserved',d().querySelector('a[href^="https://example.edu"]').getAttribute('href')===record.officialSources[0].url);click('[data-locale="en"]');test('Locale switch does not mutate source data',JSON.stringify(record)===fixed);
+ await route('/rules');scan('rules');await route('/not-found');scan('not-found');
+ await load();test('Locale retained after page reload',d().documentElement.lang==='en');test('Profile retained after page reload',d().body.textContent.includes('Edit my profile'));
+ await route('/saved');test('Saved programs and notes retained after reload',d().querySelector('[data-note]')?.value==='原始备注 — keep exactly');
+ click('[data-locale="zh-CN"]');test('Switch back to Chinese works',d().querySelector('h1').textContent==='个人清单');
+ report.untranslated=report.untranslated.filter(x=>!x.text.includes('原始备注'));
+ test('Every scanned page survives a Chinese/English roundtrip',report.switchChecks.every(c=>c.passed));
+ test('All tested English UI text and attributes translated',report.untranslated.length===0);
+ test('No viewport overflow',report.overflow.length===0);test('No captured runtime errors',report.runtimeErrors.length===0);
+}catch(e){report.error=e.stack;}finally{
+ for(const [key,val] of [['study-path.v1',backup.profile],['study-path.locale',backup.locale]]){if(val===null)localStorage.removeItem(key);else localStorage.setItem(key,val);}
+}
+report.viewport=frame.contentWindow.innerWidth;
+document.querySelector('#report').textContent=JSON.stringify(report,null,2);document.body.dataset.done='true';
+})();
+</script></html>

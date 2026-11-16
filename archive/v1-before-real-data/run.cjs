@@ -1,0 +1,17 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const vm=require('node:vm');
+const context=vm.createContext({});
+for(const file of ['src/data.js','src/rules.js','tests/rules.test.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'..',file),'utf8'),context,{filename:file});
+const tests=context.runRuleTests();
+for(const test of tests)console.log(`${test.passed?'PASS':'FAIL'} ${test.name}${test.error?' — '+test.error:''}`);
+console.log(`${tests.filter(t=>t.passed).length}/${tests.length} passed`);
+process.exitCode=tests.some(t=>!t.passed)?1:0;
+const integration=require('./app.test.cjs').runAppTests();
+for(const test of integration)console.log(`${test.passed?'PASS':'FAIL'} ${test.name}${test.error?' — '+test.error:''}`);
+console.log(`${integration.filter(t=>t.passed).length}/${integration.length} integration tests passed`);
+if(integration.some(t=>!t.passed))process.exitCode=1;
+const i18n=require('./i18n.test.cjs').runI18nTests();
+for(const test of i18n)console.log(`${test.passed?'PASS':'FAIL'} ${test.name}${test.error?' — '+test.error:''}`);
+console.log(`${i18n.filter(t=>t.passed).length}/${i18n.length} i18n tests passed`);
+if(i18n.some(t=>!t.passed))process.exitCode=1;

@@ -1,0 +1,16 @@
+{
+  "name": "study-path",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Source-reviewed multilingual postgraduate program finder",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serve.cjs",
+    "test": "node tests/run.cjs",
+    "test:browser": "node scripts/browser-test.cjs",
+    "data:sync": "node scripts/sync-catalog.cjs",
+    "data:check-links": "node scripts/check-sources.cjs"
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Study Path v2 browser regression</title><style>body{font:13px system-ui;margin:0}iframe{border:0;width:100%;height:1000px}pre{white-space:pre-wrap;padding:20px}</style><h1>Browser regression · isolated test data</h1><pre id="report">Running…</pre><iframe id="app" title="App under test"></iframe><script>
+(async()=>{
+const report={tests:[],translationGaps:[],overflow:[],runtimeErrors:[],roundtrips:[]};
+const frame=document.querySelector('iframe'),query=new URL(location.href).searchParams,width=Number(query.get('width')||1440);frame.style.width=width+'px';
+const keys=['study-path.v1','study-path.locale','study-path.catalog.v2'],backup=Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)]));
+const wait=()=>new Promise(r=>setTimeout(r,40)),w=()=>frame.contentWindow,d=()=>frame.contentDocument;
+const until=async condition=>{for(let i=0;i<100;i++){if(condition())return;await wait();}throw Error('Timed out waiting for application state');};
+const test=(name,pass)=>report.tests.push({name,passed:!!pass});
+const click=selector=>{const el=d().querySelector(selector);if(!el)throw Error('Missing: '+selector);el.click();};
+const load=()=>new Promise(resolve=>{frame.onload=()=>{w().addEventListener('error',event=>report.runtimeErrors.push(event.message));resolve();};frame.src='../index.html?test='+Date.now();});
+const route=async hash=>{w().location.hash=hash;await wait();};
+const input=(name,value)=>{const el=d().querySelector('[name="'+name+'"]');if(!el)throw Error('Missing input '+name);el.value=value;el.dispatchEvent(new (w().Event)('input',{bubbles:true}));el.dispatchEvent(new (w().Event)('change',{bubbles:true}));};
+const stored=()=>JSON.parse(localStorage.getItem('study-path.v1')||'{}');
+function scan(label){
+ const before=JSON.stringify(stored()),facts=JSON.stringify(w().Repository.exportCatalog());
+ click('[data-locale="zh-CN"]');const chinese=d().documentElement.lang==='zh-CN';click('[data-locale="en"]');
+ report.roundtrips.push({page:label,passed:chinese&&d().documentElement.lang==='en'&&JSON.stringify(stored())===before&&JSON.stringify(w().Repository.exportCatalog())===facts});
+ const walker=d().createTreeWalker(d().body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('script,style,noscript,textarea,[data-user-content],[data-locale="zh-CN"]'))continue;if(/[\u3400-\u9fff]/.test(n.nodeValue))report.translationGaps.push({page:label,text:n.nodeValue.trim()});}
+ for(const el of d().querySelectorAll('[placeholder],[aria-label],[title]'))for(const attr of ['placeholder','aria-label','title'])if(/[\u3400-\u9fff]/.test(el.getAttribute(attr)||''))report.translationGaps.push({page:label,text:attr+': '+el.getAttribute(attr)});
+ if(d().documentElement.scrollWidth>w().innerWidth+2)report.overflow.push({page:label,width:d().documentElement.scrollWidth,viewport:w().innerWidth});
+}
+try{
+ keys.forEach(k=>localStorage.removeItem(k));await load();
+ test('Default language is Chinese',d().documentElement.lang==='zh-CN');
+ test('External stylesheet is applied',w().getComputedStyle(d().documentElement).getPropertyValue('--app-css-ready').trim()==='1');
+ test('No default blue navigation',w().getComputedStyle(d().querySelector('nav a')).color!=='rgb(0, 0, 238)');
+ test('Catalog contains at least 100 reviewed real programs',w().Repository.programs().length>=100&&w().Repository.programs().every(p=>p.verification==='reviewed'&&p.sources.length));
+ // Persist an initial state before comparing language-only changes.
+ click('[data-locale="en"]');scan('home');await route('/saved');scan('saved-empty');await route('/compare');scan('compare-empty');
+ await route('/wizard');scan('direction');click('[name="countries"][value="uk"]');click('[name="countries"][value="hk"]');click('[name="directions"][value="computer-science"]');click('[name="directions"][value="information-systems"]');
+ test('Multiple countries and subjects are retained',stored().profile.countries.length===2&&stored().profile.directions.length===2);
+ click('[data-action="step"][data-step="1"]');input('school','Example Undergraduate Institution');input('major','Information Management');input('hasBachelor','yes');input('qualificationSystem','china');input('grade','80');input('majorCategory','information-systems');input('computingShare','30');input('languageType','ielts');input('languageScore','6.5');input('testMode','centre');input('testDate','2026-11-01');for(const [name,value]of [['listening','6'],['reading','7'],['writing','6'],['speaking','6']])input('sub:'+name,value);for(const id of ['programming','quantitative','advanced-math'])input('course:'+id,'yes');input('research','Local research notes');input('internship','Local internship notes');input('work','Local work notes');scan('background');
+ input('grade','101');d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));test('Out-of-range grade is rejected',d().querySelector('#form-error').textContent.length>0);scan('grade-error');input('grade','80');
+ input('languageScore','6.2');d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));test('IELTS invalid increments are rejected',d().querySelector('#form-error').textContent.length>0);input('languageScore','6.5');
+ click('[data-action="step"][data-step="2"]');test('IELTS component may exceed overall',stored().step===2);input('budget','40');input('budgetMode','hard');input('duration','1');input('city','Bath');input('teachingLanguage','en');input('goal','employment');input('fx:GBP','9');input('fx:HKD','0.9');input('livingBudget','10');scan('budget');
+ click('[data-action="step"][data-step="3"]');scan('review');d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));await wait();scan('results');
+ test('Wizard reaches real recommendations',w().location.hash==='#/results'&&w().AppDebug.results().length>0&&d().querySelectorAll('.program-card').length<=12);
+ const beforeIds=w().AppDebug.results().map(r=>r.program.id).join(',');
+ await route('/wizard');click('[data-action="step"][data-step="0"]');click('[data-action="clear-countries"]');click('[data-action="clear-directions"]');await route('/results');test('Changing scope changes recommendations',w().AppDebug.results().length===109&&beforeIds!==w().AppDebug.results().map(r=>r.program.id).join(','));scan('all-results');
+ const search=d().querySelector('#result-search');search.value='Bath';search.dispatchEvent(new (w().Event)('input',{bubbles:true}));test('Search filters real names',d().querySelectorAll('.program-card').length===1);scan('search-results');
+ d().querySelector('#result-search').value='';d().querySelector('#result-search').dispatchEvent(new (w().Event)('input',{bubbles:true}));
+ await route('/project/bath-cs-2027');click('[data-action="save"][data-id="bath-cs-2027"]');for(const id of ['bath-cs-2027','glasgow-sd-2027','hkust-it-2027']){await route('/project/'+id);click('[data-action="compare"][data-id="'+id+'"]');}await route('/project/hku-cs-2027');click('[data-action="compare"][data-id="hku-cs-2027"]');test('Comparison cap is three',stored().compare.length===3);
+ for(const p of w().Repository.programs()){await route('/project/'+p.id);scan('detail-'+p.id);test('Official name preserved: '+p.id,d().querySelector('h1').textContent===p.name);test('Official source present: '+p.id,!!d().querySelector('a[href="'+p.sources[0].url+'"]'));}
+ await route('/project/bath-cs-2027');const note=d().querySelector('[data-note]');note.value='Original note <script>never execute<\/script>';note.dispatchEvent(new (w().Event)('input',{bubbles:true}));
+ const exempt=d().querySelector('[data-exemption]');exempt.click();test('Language exemptions are program-specific',w().MatchEngine.evaluate(w().Repository.find('bath-cs-2027'),stored().profile).checks.find(c=>c.key==='language').status==='na'&&w().MatchEngine.evaluate(w().Repository.find('hkust-it-2027'),stored().profile).checks.find(c=>c.key==='language').status!=='na');
+ await route('/saved');scan('saved');test('Notes are retained literally',d().querySelector('[data-note]').value.includes('<script>'));
+ await route('/compare');scan('compare');test('Comparison has three programs',d().querySelectorAll('thead th').length===4);click('[data-action="compare"][data-id="glasgow-sd-2027"]');test('Comparison removal works',stored().compare.length===2);
+ await route('/explore');scan('explore');for(const id of w().Repository.countries.map(c=>c.id)){await route('/country/'+id);scan('destination-'+id);}
+ await route('/data');scan('data');await route('/missing');scan('not-found');
+ await load();test('English retained after refresh',d().documentElement.lang==='en');test('Profile retained after refresh',w().AppDebug.state.profile.school==='Example Undergraduate Institution');await route('/saved');test('Save and note retained after refresh',d().querySelector('[data-note]')?.value==='Original note <script>never execute<\/script>');
+ click('[data-action="save"][data-id="bath-cs-2027"]');test('Unsave removes a saved program',!stored().saved.includes('bath-cs-2027'));await route('/project/bath-cs-2027');click('[data-action="save"][data-id="bath-cs-2027"]');
+
+ // Exercise actual file input import and JSON export, without uploading anything.
+ await route('/saved');let capturedBlob=null,downloadName=null;const realCreate=w().URL.createObjectURL.bind(w().URL),realClick=w().HTMLAnchorElement.prototype.click;
+ w().URL.createObjectURL=blob=>{capturedBlob=blob;return realCreate(blob);};w().HTMLAnchorElement.prototype.click=function(){if(this.download){downloadName=this.download;return;}return realClick.call(this);};
+ click('[data-action="export-user"]');const exported=JSON.parse(await capturedBlob.text());test('Personal backup export includes profile and saved IDs',downloadName==='study-path-personal-backup.json'&&exported.state.profile.school==='Example Undergraduate Institution'&&exported.state.saved.includes('bath-cs-2027'));
+ const setFile=(selector,data)=>{const transfer=new (w().DataTransfer)();transfer.items.add(new (w().File)([JSON.stringify(data)],'test.json',{type:'application/json'}));const el=d().querySelector(selector);el.files=transfer.files;el.dispatchEvent(new (w().Event)('change',{bubbles:true}));};
+ const intact=JSON.stringify(stored());setFile('#import-user',{format:'bad'});await until(()=>d().querySelector('#toast').textContent.startsWith('Import failed'));test('Invalid personal import leaves data intact',JSON.stringify(stored())===intact);test('Import errors are localized',d().querySelector('#toast').textContent.startsWith('Import failed'));
+ setFile('#import-user',exported);await until(()=>d().querySelector('#toast').textContent==='Personal backup imported');test('Personal backup import restores data',stored().saved.includes('bath-cs-2027')&&stored().profile.school==='Example Undergraduate Institution');
+ await route('/data');const imported=JSON.parse(JSON.stringify(w().Repository.find('bath-cs-2027')));imported.id='bath-import-test';setFile('#import-catalog',{schemaVersion:2,programs:[imported]});await until(()=>!!w().Repository.find('bath-import-test'));test('Catalog import is stored and explicitly unverified',w().Repository.find('bath-import-test')?.verification==='unreviewed'&&w().Repository.find('bath-import-test')?.checkedAt===null);scan('catalog-import');click('[data-action="clear-catalog"]');test('Imported catalog can be removed',!w().Repository.find('bath-import-test'));
+ // Exercise actual loading diagnostics and CSS fallback in the browser.
+ const sheet=d().querySelector('#app-style').sheet;sheet.disabled=true;w().dispatchEvent(new (w().Event)('load'));test('CSS failure activates localized warning',!d().querySelector('#load-warning').hidden&&d().querySelector('#load-warning').textContent.startsWith('The stylesheet failed'));sheet.disabled=false;w().dispatchEvent(new (w().Event)('load'));
+ const debug=w().AppDebug;w().AppDebug=null;w().dispatchEvent(new (w().Event)('load'));test('Script failure is reported instead of endless loading',d().querySelector('#load-warning').textContent.startsWith('The page did not load completely'));w().AppDebug=debug;w().dispatchEvent(new (w().Event)('load'));
+
+
+ await route('/results');click('[data-action="reset-filters"]');test('Result cards are paginated',d().querySelectorAll('.program-card').length===12);const firstPage=d().querySelector('.program-card h2').textContent;click('[data-action="page-next"]');test('Pagination changes rendered database records',d().querySelector('.program-card h2').textContent!==firstPage);scan('pagination');
+ const setFilter=(id,value)=>{const el=d().querySelector('#'+id);el.value=value;el.dispatchEvent(new (w().Event)('change',{bubbles:true}));};
+ for(const country of w().Repository.countries){setFilter('result-country',country.id);test('Quick destination filter '+country.id,[...d().querySelectorAll('.program-card')].length>0&&d().querySelector('.stat strong').textContent===String(w().Repository.programs().filter(p=>p.country===country.id).length));scan('filter-'+country.id);}
+ setFilter('result-country','all');for(const group of w().Repository.taxonomy){setFilter('result-subject',group.id);test('Quick subject filter '+group.id,d().querySelectorAll('.program-card').length>0);scan('subject-'+group.id);}
+ click('[data-action="reset-filters"]');test('Home statistics derive from database',w().Repository.stats().count===109&&w().Repository.stats().countries===9);await route('/');test('Home displays latest verification date',d().querySelector('.date-stat').textContent==='2026-11-16');scan('dynamic-home');
+
+ await route('/wizard');click('[data-action="step"][data-step="0"]');click('[name="degree"][value="phd"]');await route('/results');scan('unsupported-degree');test('Unsupported degree has an honest empty state',d().querySelectorAll('.program-card').length===0);
+ test('No missing translation keys',w().I18n.missing.length===0);test('All scanned English text is localized',report.translationGaps.length===0);test('Every route survives Chinese/English roundtrip',report.roundtrips.every(x=>x.passed));test('No page-wide horizontal overflow',report.overflow.length===0);test('No captured page runtime errors',report.runtimeErrors.length===0);
+}catch(error){report.error=error.stack;}finally{for(const key of keys){if(backup[key]===null)localStorage.removeItem(key);else localStorage.setItem(key,backup[key]);}}
+report.viewport=frame.contentWindow.innerWidth;document.querySelector('#report').textContent=JSON.stringify(report,null,2);document.body.dataset.done='true';
+})();</script></html>

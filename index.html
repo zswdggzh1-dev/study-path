@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="依据官方来源，逐项核对海外硕士项目。">
+ <title>择校指南 · 海外硕士定位</title>
+ <style>:root{--app-css-ready:0}*{box-sizing:border-box}body{margin:0;font:15px/1.7 system-ui,sans-serif;color:#18212f;background:#f6f8fb}a{color:inherit;text-decoration:none}button,.button{border:1px solid #cdd5e0;border-radius:8px;background:#fff;color:#18212f;padding:10px 16px;font:inherit;cursor:pointer}input,select,textarea{font:inherit;border:1px solid #cdd5e0;border-radius:8px;padding:10px;max-width:100%}.header,main,.footer{max-width:1200px;margin:auto;padding:24px}.header{display:flex;flex-wrap:wrap;align-items:center;gap:20px}.header nav{display:flex;flex-wrap:wrap;gap:15px}.language-switch{margin-left:auto}.panel{background:white;border:1px solid #dce2ec;border-radius:14px;padding:24px;margin:20px 0}.load-warning{background:#fff3d6;padding:16px;margin:0}.loading{min-height:40vh;padding:50px}main:focus{outline:none}.skip{position:absolute;top:-100px}.skip:focus{top:10px;z-index:20;background:white}</style>
+ <link id="app-style" rel="stylesheet" href="./src/styles.css?v=3.0.0">
+ <script defer src="./src/locales/messages.js?v=3.0.0"></script>
+ <script defer src="./src/i18n.js?v=3.0.0"></script>
+ <script defer src="./src/data.js?v=3.0.0"></script>
+ <script defer src="./src/repository.js?v=3.0.0"></script>
+ <script defer src="./src/rules.js?v=3.0.0"></script>
+ <script defer src="./src/app.js?v=3.0.0"></script>
+ <script defer src="./src/boot.js?v=3.0.0"></script>
+</head>
+<body>
+ <a class="skip" href="#main" data-i18n="skip">跳至正文</a>
+ <div class="header-shell"><header class="header"><a class="brand" href="#/"><span class="brand-mark">S</span><span data-i18n="brand">择校指南</span><small>STUDY PATH</small></a><nav aria-label="网站导航"><a href="#/" data-i18n="nav.home">首页</a><a href="#/wizard" data-i18n="nav.find">开始择校</a><a href="#/results" data-i18n="nav.results">项目库</a><a href="#/explore" data-i18n="nav.explore">国家探索</a><a href="#/saved"><span data-i18n="nav.saved">个人清单</span> <span id="saved-count" class="nav-count">0</span></a><a href="#/compare"><span data-i18n="nav.compare">项目比较</span> <span id="compare-count" class="nav-count">0</span></a></nav><div class="language-switch" role="group" aria-label="语言切换"><button type="button" data-action="locale" data-locale="zh-CN" lang="zh-CN">中文</button><span aria-hidden="true">/</span><button type="button" data-action="locale" data-locale="en" lang="en">EN</button></div></header></div>
+ <p id="load-warning" class="load-warning" role="alert" hidden></p>
+ <div id="coverage-banner" class="coverage-banner"></div>
+ <main id="main" tabindex="-1"><div class="loading" data-i18n="common.loading">正在加载网站…</div></main>
+ <footer class="footer"><a class="brand" href="#/">STUDY PATH</a><span data-i18n="footer">不预测录取概率 · 个人资料仅保存在当前浏览器</span><a href="#/data" data-i18n="nav.data">数据与规则</a></footer>
+ <div id="toast" class="toast" role="status" aria-live="polite"></div>
+ <noscript>请启用浏览器JavaScript以使用择校功能。 / Please enable JavaScript.</noscript>
+</body>
+</html>

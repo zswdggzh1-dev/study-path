@@ -1,0 +1,36 @@
+{
+  "originalCssIncident": "Original incident not reproduced; no claim of a confirmed historical root cause.",
+  "perlSyntax": "passed",
+  "perlResponses": [
+    {
+      "resource": "/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "starts": "<!doctype html>\n<html lang=\"zh-CN\">"
+    },
+    {
+      "resource": "/src/styles.css?v=2",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "starts": "/* Shared SaaS design system: appli"
+    },
+    {
+      "resource": "/src/app.js?v=2",
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8",
+      "starts": "/* View/controller layer. All UI co"
+    },
+    {
+      "resource": "/data/catalog.json",
+      "status": 200,
+      "mime": "application/json; charset=utf-8",
+      "starts": "{\n  \"schemaVersion\": 2,\n  \"version\""
+    },
+    {
+      "resource": "/missing.css",
+      "status": 404,
+      "mime": "text/plain; charset=utf-8",
+      "starts": "Not found"
+    }
+  ]
+}
