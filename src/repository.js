@@ -17,7 +17,7 @@
     p.directions=Array.isArray(p.directions)?p.directions.map(x=>oldDirections[x]||x):[];
     p.courses=p.courses&&typeof p.courses==='object'?p.courses:{};for(const [key,id] of Object.entries(oldCourses))if(p.courses[key])p.courses[id]=p.courses[key];
     p.subscores={...defaults().subscores,...p.subscores};p.fx={...defaults().fx,...p.fx};
-    return {version:2,profile:p,saved:Array.isArray(raw.saved)?raw.saved.filter(x=>typeof x==='string'):[],compare:Array.isArray(raw.compare)?raw.compare.filter(x=>typeof x==='string').slice(0,3):[],notes:raw.notes&&typeof raw.notes==='object'?raw.notes:{},step:Math.max(0,Math.min(3,Number(raw.step)||0)),completed:!!raw.completed,ui:raw.ui||{}};
+    return {version:2,profile:p,saved:Array.isArray(raw.saved)?raw.saved.filter(x=>typeof x==='string'):[],compare:Array.isArray(raw.compare)?raw.compare.filter(x=>typeof x==='string').slice(0,3):[],notes:raw.notes&&typeof raw.notes==='object'?raw.notes:{},step:Math.max(0,Math.min(6,Number(raw.step)||0)),completed:!!raw.completed,ui:raw.ui||{}};
   }
   const safeUrl=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
   function validateCatalog(data){
