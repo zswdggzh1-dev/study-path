@@ -1,0 +1,353 @@
+{
+  "desktop": {
+    "width": 1440,
+    "count": 109,
+    "tests": [
+      {
+        "name": "Four exact Chinese keywords",
+        "passed": true
+      },
+      {
+        "name": "Explicit home navigation",
+        "passed": true
+      },
+      {
+        "name": "Three List home entries",
+        "passed": true
+      },
+      {
+        "name": "List route mine",
+        "passed": true
+      },
+      {
+        "name": "List route target",
+        "passed": true
+      },
+      {
+        "name": "List route sources",
+        "passed": true
+      },
+      {
+        "name": "Exact known institution match",
+        "passed": true
+      },
+      {
+        "name": "Equivalent grades displayed",
+        "passed": true
+      },
+      {
+        "name": "No false rejection on missing school",
+        "passed": true
+      },
+      {
+        "name": "User text is escaped",
+        "passed": true
+      },
+      {
+        "name": "Reverse lookup works",
+        "passed": true
+      },
+      {
+        "name": "Unknown target is not rejection",
+        "passed": true
+      },
+      {
+        "name": "English /",
+        "passed": true
+      },
+      {
+        "name": "Layout /",
+        "passed": true
+      },
+      {
+        "name": "English /list/mine",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/mine",
+        "passed": true
+      },
+      {
+        "name": "English /list/target",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/target",
+        "passed": true
+      },
+      {
+        "name": "English /list/sources",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/sources",
+        "passed": true
+      },
+      {
+        "name": "English /results",
+        "passed": true
+      },
+      {
+        "name": "Layout /results",
+        "passed": true
+      },
+      {
+        "name": "English /saved",
+        "passed": true
+      },
+      {
+        "name": "Layout /saved",
+        "passed": true
+      },
+      {
+        "name": "English /project/bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Layout /project/bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "English /compare",
+        "passed": true
+      },
+      {
+        "name": "Layout /compare",
+        "passed": true
+      },
+      {
+        "name": "Full recommendation export button exists",
+        "passed": true
+      },
+      {
+        "name": "Export dialog full count, not page slice",
+        "passed": true
+      },
+      {
+        "name": "DOCX downloaded locally",
+        "passed": true
+      },
+      {
+        "name": "DOCX ZIP signature",
+        "passed": true
+      },
+      {
+        "name": "Backup separated into data management",
+        "passed": true
+      },
+      {
+        "name": "Saved export count correct",
+        "passed": true
+      },
+      {
+        "name": "Return and official page controls",
+        "passed": true
+      },
+      {
+        "name": "Detail language preferences removed",
+        "passed": true
+      },
+      {
+        "name": "Unknown fields use official fallback",
+        "passed": true
+      },
+      {
+        "name": "Back returns to origin",
+        "passed": true
+      },
+      {
+        "name": "List negative lookup has unknown status",
+        "passed": true
+      },
+      {
+        "name": "List partial-name query cannot claim exact match",
+        "passed": true
+      },
+      {
+        "name": "List English name normalized",
+        "passed": true
+      },
+      {
+        "name": "No missing translations",
+        "passed": true
+      }
+    ],
+    "failed": []
+  },
+  "mobile": {
+    "width": 390,
+    "count": 109,
+    "tests": [
+      {
+        "name": "Four exact Chinese keywords",
+        "passed": true
+      },
+      {
+        "name": "Explicit home navigation",
+        "passed": true
+      },
+      {
+        "name": "Three List home entries",
+        "passed": true
+      },
+      {
+        "name": "List route mine",
+        "passed": true
+      },
+      {
+        "name": "List route target",
+        "passed": true
+      },
+      {
+        "name": "List route sources",
+        "passed": true
+      },
+      {
+        "name": "Exact known institution match",
+        "passed": true
+      },
+      {
+        "name": "Equivalent grades displayed",
+        "passed": true
+      },
+      {
+        "name": "No false rejection on missing school",
+        "passed": true
+      },
+      {
+        "name": "User text is escaped",
+        "passed": true
+      },
+      {
+        "name": "Reverse lookup works",
+        "passed": true
+      },
+      {
+        "name": "Unknown target is not rejection",
+        "passed": true
+      },
+      {
+        "name": "English /",
+        "passed": true
+      },
+      {
+        "name": "Layout /",
+        "passed": true
+      },
+      {
+        "name": "English /list/mine",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/mine",
+        "passed": true
+      },
+      {
+        "name": "English /list/target",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/target",
+        "passed": true
+      },
+      {
+        "name": "English /list/sources",
+        "passed": true
+      },
+      {
+        "name": "Layout /list/sources",
+        "passed": true
+      },
+      {
+        "name": "English /results",
+        "passed": true
+      },
+      {
+        "name": "Layout /results",
+        "passed": true
+      },
+      {
+        "name": "English /saved",
+        "passed": true
+      },
+      {
+        "name": "Layout /saved",
+        "passed": true
+      },
+      {
+        "name": "English /project/bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "Layout /project/bath-cs-2027",
+        "passed": true
+      },
+      {
+        "name": "English /compare",
+        "passed": true
+      },
+      {
+        "name": "Layout /compare",
+        "passed": true
+      },
+      {
+        "name": "Full recommendation export button exists",
+        "passed": true
+      },
+      {
+        "name": "Export dialog full count, not page slice",
+        "passed": true
+      },
+      {
+        "name": "DOCX downloaded locally",
+        "passed": true
+      },
+      {
+        "name": "DOCX ZIP signature",
+        "passed": true
+      },
+      {
+        "name": "Backup separated into data management",
+        "passed": true
+      },
+      {
+        "name": "Saved export count correct",
+        "passed": true
+      },
+      {
+        "name": "Return and official page controls",
+        "passed": true
+      },
+      {
+        "name": "Detail language preferences removed",
+        "passed": true
+      },
+      {
+        "name": "Unknown fields use official fallback",
+        "passed": true
+      },
+      {
+        "name": "Back returns to origin",
+        "passed": true
+      },
+      {
+        "name": "List negative lookup has unknown status",
+        "passed": true
+      },
+      {
+        "name": "List partial-name query cannot claim exact match",
+        "passed": true
+      },
+      {
+        "name": "List English name normalized",
+        "passed": true
+      },
+      {
+        "name": "No missing translations",
+        "passed": true
+      }
+    ],
+    "failed": []
+  },
+  "execution": "Chrome CDP pipe; workspace-browser suite; 1440/390 viewports"
+}

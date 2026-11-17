@@ -5,14 +5,19 @@
  <meta name="description" content="依据官方来源，逐项核对海外硕士项目。">
  <title>择校指南 · 海外硕士定位</title>
  <style>:root{--app-css-ready:0}*{box-sizing:border-box}body{margin:0;font:15px/1.7 system-ui,sans-serif;color:#18212f;background:#f6f8fb}a{color:inherit;text-decoration:none}button,.button{border:1px solid #cdd5e0;border-radius:8px;background:#fff;color:#18212f;padding:10px 16px;font:inherit;cursor:pointer}input,select,textarea{font:inherit;border:1px solid #cdd5e0;border-radius:8px;padding:10px;max-width:100%}.header,main,.footer{max-width:1200px;margin:auto;padding:24px}.header{display:flex;flex-wrap:wrap;align-items:center;gap:20px}.header nav{display:flex;flex-wrap:wrap;gap:15px}.language-switch{margin-left:auto}.panel{background:white;border:1px solid #dce2ec;border-radius:14px;padding:24px;margin:20px 0}.load-warning{background:#fff3d6;padding:16px;margin:0}.loading{min-height:40vh;padding:50px}main:focus{outline:none}.skip{position:absolute;top:-100px}.skip:focus{top:10px;z-index:20;background:white}</style>
- <link id="app-style" rel="stylesheet" href="./src/styles.css?v=glass-results-1">
- <script defer src="./src/locales/messages.js?v=glass-results-1"></script>
- <script defer src="./src/i18n.js?v=glass-results-1"></script>
- <script defer src="./src/data.js?v=glass-results-1"></script>
- <script defer src="./src/repository.js?v=glass-results-1"></script>
- <script defer src="./src/rules.js?v=glass-results-1"></script>
- <script defer src="./src/app.js?v=glass-results-1"></script>
- <script defer src="./src/boot.js?v=glass-results-1"></script>
+ <link id="app-style" rel="stylesheet" href="./src/styles.css?v=workspace-4">
+ <script defer src="./src/locales/messages.js?v=workspace-4"></script>
+ <script defer src="./src/i18n.js?v=workspace-4"></script>
+ <script defer src="./src/data.js?v=workspace-4"></script>
+ <script defer src="./src/repository.js?v=workspace-4"></script>
+ <script defer src="./src/rules.js?v=workspace-4"></script>
+ <script defer src="./src/institution-list-data.js?v=workspace-4"></script>
+ <script defer src="./src/institution-list.js?v=workspace-4"></script>
+ <script defer src="./src/list-view.js?v=workspace-4"></script>
+ <script defer src="./src/document-export.js?v=workspace-4"></script>
+ <script defer src="./src/app.js?v=workspace-4"></script>
+ <script defer src="./src/boot.js?v=workspace-4"></script>
+
 </head>
 <body>
  <a class="skip" href="#main" data-i18n="skip">跳至正文</a>
@@ -23,7 +28,7 @@
       <span class="brand-mark" aria-hidden="true">S</span>
       <span data-i18n="brand">择校指南</span>
     </a>
-    <nav aria-label="网站导航">
+    <nav aria-label="网站导航"><a href="#/" data-i18n="nav.home">首页</a>
       <a href="#/wizard" data-i18n="nav.find">开始择校</a>
       <a href="#/results" data-i18n="glass.browse">浏览专业</a>
       <a href="#/saved">
