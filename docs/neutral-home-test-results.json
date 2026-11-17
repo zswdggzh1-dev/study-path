@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "home": true,
+      "en": true,
+      "degree": "rgb(234, 234, 229)",
+      "color": "rgb(234, 234, 229)",
+      "focus": "rgb(138, 138, 125)",
+      "layout": true,
+      "stored": "985"
+    },
+    {
+      "width": 390,
+      "home": true,
+      "en": true,
+      "degree": "rgb(234, 234, 229)",
+      "color": "rgb(234, 234, 229)",
+      "focus": "rgb(138, 138, 125)",
+      "layout": true,
+      "stored": "985"
+    }
+  ],
+  "reload": "985",
+  "unit": {
+    "total": 65,
+    "failed": []
+  }
+}

@@ -241,10 +241,10 @@ const verified=p=>'<span class="badge '+(p.verification==='reviewed'?'source':'u
 function officialLink(p){const url=p.sources?.[0]?.url;return R.safeUrl(url)?'<a class="button secondary" href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+txt('common.official')+' ↗</a>':'';}
 function actions(p){return '<div class="actions card-actions">'+link('common.detail','#/project/'+p.id,'button secondary')+btn(state.saved.includes(p.id)?'common.unsave':'common.save','save',p.id,'aria-pressed="'+state.saved.includes(p.id)+'"')+btn(state.compare.includes(p.id)?'common.uncompare':'common.compare','compare',p.id,'aria-pressed="'+state.compare.includes(p.id)+'"')+'</div>';}
 function home() {
-  return '<section class="minimal-home"><div class="actions">' +
+  return '<section class="minimal-home"><div class="home-content"><p class="home-tagline">' + txt('home.tagline') + '</p><div class="actions">' +
     link('home.start','#/wizard','button primary') +
     link('glass.browse','#/results','button secondary') +
-    '</div></section>';
+    '</div></div></section>';
 }
 function kv(label,value){return '<div class="kv"><dt>'+txt(label)+'</dt><dd>'+value+'</dd></div>';}
 
