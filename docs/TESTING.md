@@ -41,9 +41,30 @@ DOCX 实测：导出 109 条推荐，`word/document.xml` 内 112 段编号记录
 - v4 套件：启动服务后，在应用页上下文执行 tests/workspace-browser.js（需真实 Chrome，1440/390 各跑一次）
 - node scripts/check-sources.cjs 只复查链接访问，不自动修改内容核验日期。
 - 直接打开tests/index.html可以执行纯数据/规则测试。
+- 采集管线：npm run data:discover / data:verify / data:build / data:list / data:report，说明见 docs/COLLECTION.md。
+
+## 目录扩充后的回归（本次实测）
+
+目录规模从 109 条扩到四位数后重跑，确认界面与规则未受影响：
+
+| 验收项 | 结果 |
+| --- | --- |
+| 单元测试 | 66 / 66通过 |
+| Chrome 1440px 全量浏览器回归 | 232 / 232通过 |
+| Chrome 390px 全量浏览器回归 | 232 / 232通过 |
+| 推荐全量评估耗时 | 首次 8ms，之后约 1.5ms（Node 22，本机） |
+| 关键词搜索耗时 | 约 0.2ms |
+
+新增单元测试 `Catalog cap admits large reviewed datasets but still bounds memory`：确认 1201 条、6000 条可以通过校验，6001 条仍被拒绝——上限从 1000 提到 6000 是有边界校验的调整，不是删掉校验。
+
+另修正两条把具体数字写死的旧测试（`Multiselect country scope uses OR` 断言 34 条、`Dynamic statistics agree with the stored database` 断言 109 条 / 9 国 / 固定日期），改为从数据推导后再比较，数据增长不再导致假失败。
+
+目录规模、国家与学科分布、字段完整度、采集覆盖与未达成缺口，全部由 `npm run data:report` 从数据计算写入 `docs/DATA-EXPANSION.md` 与 `docs/collection-report.json`，本文不复制这些数字以免过期。
 
 ## 边界
 
 手机检查为真实Chrome内390px响应式视口，不是实体手机。未完成Safari/Firefox/屏幕阅读器专项。官网防护、页面改版和招生变化仍可能影响访问及内容；HTTP 200不自动证明某字段正确。未公开部署，未接入实时汇率、院校名单映射或完整全球项目库。
+
+扩充后的记录里，除原有 109 条外均为「项目身份已核实、申请条件未逐项复核」（`verificationLevel: identity`），不能与完整复核混为一谈。
 
 结果文件：unit-test-results.json、browser-test-results.json、link-check-results.json。源数据与本次采集审计在data/目录。

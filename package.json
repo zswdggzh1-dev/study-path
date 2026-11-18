@@ -11,6 +11,11 @@
     "test": "node tests/run.cjs",
     "test:browser": "node scripts/browser-test.cjs",
     "data:sync": "node scripts/sync-catalog.cjs",
-    "data:check-links": "node scripts/check-sources.cjs"
+    "data:check-links": "node scripts/check-sources.cjs",
+    "data:discover": "node scripts/collect/discover.cjs",
+    "data:verify": "node scripts/collect/fetch-detail.cjs",
+    "data:list": "node scripts/collect/list-policy.cjs && node scripts/collect/build-institution-list.cjs",
+    "data:build": "node scripts/collect/build-catalog.cjs && node scripts/collect/import-additions.cjs && node scripts/collect/normalise-sources.cjs && node scripts/sync-catalog.cjs",
+    "data:report": "node scripts/collect/report.cjs"
   }
 }

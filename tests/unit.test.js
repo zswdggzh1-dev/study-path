@@ -46,7 +46,7 @@ function runTests(){
  test('Soft budget never changes institutional eligibility',()=>{const u=profile(),before=E.evaluate(p('bath-cs-2027'),u).status;u.budget='1';u.fx.GBP='9';u.budgetMode='soft';const r=E.evaluate(p('bath-cs-2027'),u);assert(r.status===before&&r.hardStatus==='met'&&r.preferences[0].status==='unmet');});
  test('Shortened Melbourne entry is not assumed',()=>{const u=profile();u.duration='1';u.durationMode='hard';assert(E.evaluate(p('melbourne-it-current'),u).hardStatus==='unknown');});
  test('Teaching language is not inferred from website language',()=>{const u=profile();u.teachingLanguage='en';u.teachingMode='hard';assert(E.evaluate(p('bath-cs-2027'),u).hardStatus==='unknown');});
- test('Multiselect country scope uses OR',()=>{const u=profile();u.countries=['uk','hk'];assert(E.recommend(R.programs(),u).length===34);});
+ test('Multiselect country scope uses OR',()=>{const u=profile();u.countries=['uk','hk'];const rs=E.recommend(R.programs(),u),set=new Set(['uk','hk']);assert(rs.length>0&&rs.every(r=>set.has(r.program.country)));assert(rs.some(r=>r.program.country==='uk')&&rs.some(r=>r.program.country==='hk'));});
  test('Multiselect subject scope uses OR',()=>{const u=profile();u.directions=['data-science','information-systems'];const rs=E.recommend(R.programs(),u);assert(rs.length>=3&&rs.every(r=>r.program.directions.some(x=>['data-science','information-systems'].includes(x))));});
  test('Unsupported degree returns an empty list',()=>{const u=profile();u.degree='phd';assert(E.recommend(R.programs(),u).length===0);});
  test('Unknown intake remains flagged but visible',()=>{const u=profile();u.entryYear='2028';const rs=E.recommend(R.programs(),u);assert(rs.some(r=>r.program.id==='melbourne-it-current')&&rs.every(r=>r.program.entryYear===null||r.program.entryYear===2028));});
@@ -54,6 +54,13 @@ function runTests(){
  test('Locale changes never alter data or rule output',()=>{const u=profile(),before=JSON.stringify(E.recommend(R.programs(),u)),catalog=JSON.stringify(R.exportCatalog());I.setLocale('en');I.setLocale('zh-CN');assert(before===JSON.stringify(E.recommend(R.programs(),u))&&catalog===JSON.stringify(R.exportCatalog()));});
  test('Every rule message is present in both catalogs',()=>{for(const p of R.programs())for(const x of [...E.evaluate(p,profile()).checks,...E.evaluate(p,profile()).hard,...E.evaluate(p,profile()).preferences])assert(root.Messages.en[x.message]&&root.Messages['zh-CN'][x.message]);});
  test('Catalog validates against the import contract',()=>assert(R.validateCatalog(R.exportCatalog())));
+ test('Catalog cap admits large reviewed datasets but still bounds memory',()=>{
+   const base=R.exportCatalog(),tpl=base.programs[0];
+   const grow=n=>{const d={...base,programs:Array.from({length:n},(_,i)=>({...tpl,id:'cap-'+i}))};try{R.validateCatalog(d);return true;}catch{return false;}};
+   assert(grow(1201),'1201 records must be accepted now that the catalog is larger');
+   assert(grow(6000),'6000 records must be accepted');
+   assert(!grow(6001),'above the cap must still be rejected');
+ });
  test('Unsafe URLs are rejected',()=>assert(!R.safeUrl('javascript:alert(1)')&&!R.safeUrl('https://user:pass@example.org/')&&!R.safeUrl('http://example.org/')));
  test('Duplicate catalog IDs are rejected',()=>{const d=R.exportCatalog();d.programs.push(d.programs[0]);let rejected=false;try{R.validateCatalog(d);}catch{rejected=true;}assert(rejected);});
  test('Malformed subject rules are rejected',()=>{const d=R.exportCatalog();d.programs[0].requirements.subject={kind:'related',accepted:'not-an-array'};let rejected=false;try{R.validateCatalog(d);}catch{rejected=true;}assert(rejected);});
@@ -61,7 +68,7 @@ function runTests(){
  test('Translation interpolation uses the same facts',()=>{I.setLocale('en');assert(I.t('rule.ieltsTotal',{score:6.5,min:6.5}).includes('6.5'));I.setLocale('zh-CN');});
  test('Invalid locale cannot overwrite selected locale',()=>{I.setLocale('en');I.setLocale('invalid');assert(I.locale==='en');I.setLocale('zh-CN');});
 
- test('Dynamic statistics agree with the stored database',()=>{const s=R.stats();assert(s.count===109&&s.countries===9&&s.latest==='2026-11-16');});
+ test('Dynamic statistics agree with the stored database',()=>{const s=R.stats(),reviewed=R.programs().filter(p=>p.verification==='reviewed');assert(s.count===reviewed.length&&s.countries===new Set(reviewed.map(p=>p.country)).size&&s.latest===reviewed.map(p=>p.checkedAt).filter(Boolean).sort().at(-1));});
  test('Nine destinations all have real records',()=>{for(const c of R.countries)assert(R.programs().some(p=>p.country===c.id));});
  test('All major subject groups have database results',()=>{assert(R.taxonomy.length>=6);for(const g of R.taxonomy)assert(R.programs().some(p=>p.directions.some(id=>g.directions.includes(id))));});
  test('Every database direction has a translated taxonomy entry',()=>{for(const p of R.programs())for(const id of p.directions)assert(R.taxonomy.some(g=>g.directions.includes(id))&&root.Messages.en['dir.'+id]&&root.Messages['zh-CN']['dir.'+id]);});

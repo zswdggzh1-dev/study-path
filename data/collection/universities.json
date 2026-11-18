@@ -1,0 +1,1334 @@
+[
+ {
+  "id": "oxford",
+  "country": "uk",
+  "name": "University of Oxford",
+  "homepage": "https://www.ox.ac.uk"
+ },
+ {
+  "id": "cambridge",
+  "country": "uk",
+  "name": "University of Cambridge",
+  "homepage": "https://www.cam.ac.uk"
+ },
+ {
+  "id": "imperial-college-london",
+  "country": "uk",
+  "name": "Imperial College London",
+  "homepage": "https://www.imperial.ac.uk"
+ },
+ {
+  "id": "university-college-london",
+  "country": "uk",
+  "name": "University College London",
+  "homepage": "https://www.ucl.ac.uk"
+ },
+ {
+  "id": "london-school-of-economics",
+  "country": "uk",
+  "name": "London School of Economics",
+  "homepage": "https://www.lse.ac.uk"
+ },
+ {
+  "id": "edinburgh",
+  "country": "uk",
+  "name": "University of Edinburgh",
+  "homepage": "https://www.ed.ac.uk"
+ },
+ {
+  "id": "manchester",
+  "country": "uk",
+  "name": "University of Manchester",
+  "homepage": "https://www.manchester.ac.uk"
+ },
+ {
+  "id": "king-s-college-london",
+  "country": "uk",
+  "name": "King's College London",
+  "homepage": "https://www.kcl.ac.uk"
+ },
+ {
+  "id": "warwick",
+  "country": "uk",
+  "name": "University of Warwick",
+  "homepage": "https://warwick.ac.uk"
+ },
+ {
+  "id": "bristol",
+  "country": "uk",
+  "name": "University of Bristol",
+  "homepage": "https://www.bristol.ac.uk"
+ },
+ {
+  "id": "glasgow",
+  "country": "uk",
+  "name": "University of Glasgow",
+  "homepage": "https://www.gla.ac.uk"
+ },
+ {
+  "id": "southampton",
+  "country": "uk",
+  "name": "University of Southampton",
+  "homepage": "https://www.southampton.ac.uk"
+ },
+ {
+  "id": "leeds",
+  "country": "uk",
+  "name": "University of Leeds",
+  "homepage": "https://www.leeds.ac.uk"
+ },
+ {
+  "id": "sheffield",
+  "country": "uk",
+  "name": "University of Sheffield",
+  "homepage": "https://www.sheffield.ac.uk"
+ },
+ {
+  "id": "birmingham",
+  "country": "uk",
+  "name": "University of Birmingham",
+  "homepage": "https://www.birmingham.ac.uk"
+ },
+ {
+  "id": "nottingham",
+  "country": "uk",
+  "name": "University of Nottingham",
+  "homepage": "https://www.nottingham.ac.uk"
+ },
+ {
+  "id": "newcastle-university",
+  "country": "uk",
+  "name": "Newcastle University",
+  "homepage": "https://www.ncl.ac.uk"
+ },
+ {
+  "id": "durham-university",
+  "country": "uk",
+  "name": "Durham University",
+  "homepage": "https://www.durham.ac.uk"
+ },
+ {
+  "id": "st-andrews",
+  "country": "uk",
+  "name": "University of St Andrews",
+  "homepage": "https://www.st-andrews.ac.uk"
+ },
+ {
+  "id": "exeter",
+  "country": "uk",
+  "name": "University of Exeter",
+  "homepage": "https://www.exeter.ac.uk"
+ },
+ {
+  "id": "york",
+  "country": "uk",
+  "name": "University of York",
+  "homepage": "https://www.york.ac.uk"
+ },
+ {
+  "id": "bath",
+  "country": "uk",
+  "name": "University of Bath",
+  "homepage": "https://www.bath.ac.uk"
+ },
+ {
+  "id": "lancaster-university",
+  "country": "uk",
+  "name": "Lancaster University",
+  "homepage": "https://www.lancaster.ac.uk"
+ },
+ {
+  "id": "loughborough-university",
+  "country": "uk",
+  "name": "Loughborough University",
+  "homepage": "https://www.lboro.ac.uk"
+ },
+ {
+  "id": "leicester",
+  "country": "uk",
+  "name": "University of Leicester",
+  "homepage": "https://le.ac.uk"
+ },
+ {
+  "id": "surrey",
+  "country": "uk",
+  "name": "University of Surrey",
+  "homepage": "https://www.surrey.ac.uk"
+ },
+ {
+  "id": "sussex",
+  "country": "uk",
+  "name": "University of Sussex",
+  "homepage": "https://www.sussex.ac.uk"
+ },
+ {
+  "id": "reading",
+  "country": "uk",
+  "name": "University of Reading",
+  "homepage": "https://www.reading.ac.uk"
+ },
+ {
+  "id": "cardiff-university",
+  "country": "uk",
+  "name": "Cardiff University",
+  "homepage": "https://www.cardiff.ac.uk"
+ },
+ {
+  "id": "swansea-university",
+  "country": "uk",
+  "name": "Swansea University",
+  "homepage": "https://www.swansea.ac.uk"
+ },
+ {
+  "id": "queen-s-university-belfast",
+  "country": "uk",
+  "name": "Queen's University Belfast",
+  "homepage": "https://www.qub.ac.uk"
+ },
+ {
+  "id": "aberdeen",
+  "country": "uk",
+  "name": "University of Aberdeen",
+  "homepage": "https://www.abdn.ac.uk"
+ },
+ {
+  "id": "strathclyde",
+  "country": "uk",
+  "name": "University of Strathclyde",
+  "homepage": "https://www.strath.ac.uk"
+ },
+ {
+  "id": "heriot-watt-university",
+  "country": "uk",
+  "name": "Heriot-Watt University",
+  "homepage": "https://www.hw.ac.uk"
+ },
+ {
+  "id": "dundee",
+  "country": "uk",
+  "name": "University of Dundee",
+  "homepage": "https://www.dundee.ac.uk"
+ },
+ {
+  "id": "aston-university",
+  "country": "uk",
+  "name": "Aston University",
+  "homepage": "https://www.aston.ac.uk"
+ },
+ {
+  "id": "brunel-university-london",
+  "country": "uk",
+  "name": "Brunel University London",
+  "homepage": "https://www.brunel.ac.uk"
+ },
+ {
+  "id": "city-university-of-london",
+  "country": "uk",
+  "name": "City, University of London",
+  "homepage": "https://www.citystgeorges.ac.uk"
+ },
+ {
+  "id": "queen-mary-university-of-london",
+  "country": "uk",
+  "name": "Queen Mary University of London",
+  "homepage": "https://www.qmul.ac.uk"
+ },
+ {
+  "id": "royal-holloway-university-of-london",
+  "country": "uk",
+  "name": "Royal Holloway, University of London",
+  "homepage": "https://www.royalholloway.ac.uk"
+ },
+ {
+  "id": "soas-university-of-london",
+  "country": "uk",
+  "name": "SOAS University of London",
+  "homepage": "https://www.soas.ac.uk"
+ },
+ {
+  "id": "birkbeck-university-of-london",
+  "country": "uk",
+  "name": "Birkbeck, University of London",
+  "homepage": "https://www.bbk.ac.uk"
+ },
+ {
+  "id": "essex",
+  "country": "uk",
+  "name": "University of Essex",
+  "homepage": "https://www.essex.ac.uk"
+ },
+ {
+  "id": "kent",
+  "country": "uk",
+  "name": "University of Kent",
+  "homepage": "https://www.kent.ac.uk"
+ },
+ {
+  "id": "hull",
+  "country": "uk",
+  "name": "University of Hull",
+  "homepage": "https://www.hull.ac.uk"
+ },
+ {
+  "id": "portsmouth",
+  "country": "uk",
+  "name": "University of Portsmouth",
+  "homepage": "https://www.portsmouth.ac.uk"
+ },
+ {
+  "id": "plymouth",
+  "country": "uk",
+  "name": "University of Plymouth",
+  "homepage": "https://www.plymouth.ac.uk"
+ },
+ {
+  "id": "brighton",
+  "country": "uk",
+  "name": "University of Brighton",
+  "homepage": "https://www.brighton.ac.uk"
+ },
+ {
+  "id": "oxford-brookes-university",
+  "country": "uk",
+  "name": "Oxford Brookes University",
+  "homepage": "https://www.brookes.ac.uk"
+ },
+ {
+  "id": "nottingham-trent-university",
+  "country": "uk",
+  "name": "Nottingham Trent University",
+  "homepage": "https://www.ntu.ac.uk"
+ },
+ {
+  "id": "manchester-metropolitan-university",
+  "country": "uk",
+  "name": "Manchester Metropolitan University",
+  "homepage": "https://www.mmu.ac.uk"
+ },
+ {
+  "id": "leeds-beckett-university",
+  "country": "uk",
+  "name": "Leeds Beckett University",
+  "homepage": "https://www.leedsbeckett.ac.uk"
+ },
+ {
+  "id": "coventry-university",
+  "country": "uk",
+  "name": "Coventry University",
+  "homepage": "https://www.coventry.ac.uk"
+ },
+ {
+  "id": "de-montfort-university",
+  "country": "uk",
+  "name": "De Montfort University",
+  "homepage": "https://www.dmu.ac.uk"
+ },
+ {
+  "id": "northumbria-university",
+  "country": "uk",
+  "name": "Northumbria University",
+  "homepage": "https://www.northumbria.ac.uk"
+ },
+ {
+  "id": "salford",
+  "country": "uk",
+  "name": "University of Salford",
+  "homepage": "https://www.salford.ac.uk"
+ },
+ {
+  "id": "liverpool",
+  "country": "uk",
+  "name": "University of Liverpool",
+  "homepage": "https://www.liverpool.ac.uk"
+ },
+ {
+  "id": "liverpool-john-moores-university",
+  "country": "uk",
+  "name": "Liverpool John Moores University",
+  "homepage": "https://www.ljmu.ac.uk"
+ },
+ {
+  "id": "bangor-university",
+  "country": "uk",
+  "name": "Bangor University",
+  "homepage": "https://www.bangor.ac.uk"
+ },
+ {
+  "id": "ulster-university",
+  "country": "uk",
+  "name": "Ulster University",
+  "homepage": "https://www.ulster.ac.uk"
+ },
+ {
+  "id": "stirling",
+  "country": "uk",
+  "name": "University of Stirling",
+  "homepage": "https://www.stir.ac.uk"
+ },
+ {
+  "id": "robert-gordon-university",
+  "country": "uk",
+  "name": "Robert Gordon University",
+  "homepage": "https://www.rgu.ac.uk"
+ },
+ {
+  "id": "edinburgh-napier-university",
+  "country": "uk",
+  "name": "Edinburgh Napier University",
+  "homepage": "https://www.napier.ac.uk"
+ },
+ {
+  "id": "goldsmiths-university-of-london",
+  "country": "uk",
+  "name": "Goldsmiths, University of London",
+  "homepage": "https://www.gold.ac.uk"
+ },
+ {
+  "id": "westminster",
+  "country": "uk",
+  "name": "University of Westminster",
+  "homepage": "https://www.westminster.ac.uk"
+ },
+ {
+  "id": "middlesex-university",
+  "country": "uk",
+  "name": "Middlesex University",
+  "homepage": "https://www.mdx.ac.uk"
+ },
+ {
+  "id": "greenwich",
+  "country": "uk",
+  "name": "University of Greenwich",
+  "homepage": "https://www.gre.ac.uk"
+ },
+ {
+  "id": "hertfordshire",
+  "country": "uk",
+  "name": "University of Hertfordshire",
+  "homepage": "https://www.herts.ac.uk"
+ },
+ {
+  "id": "central-lancashire",
+  "country": "uk",
+  "name": "University of Central Lancashire",
+  "homepage": "https://www.uclan.ac.uk"
+ },
+ {
+  "id": "sheffield-hallam-university",
+  "country": "uk",
+  "name": "Sheffield Hallam University",
+  "homepage": "https://www.shu.ac.uk"
+ },
+ {
+  "id": "birmingham-city-university",
+  "country": "uk",
+  "name": "Birmingham City University",
+  "homepage": "https://www.bcu.ac.uk"
+ },
+ {
+  "id": "hong-kong",
+  "country": "hk",
+  "name": "The University of Hong Kong",
+  "homepage": "https://www.hku.hk"
+ },
+ {
+  "id": "chinese-university-of-hong-kong",
+  "country": "hk",
+  "name": "The Chinese University of Hong Kong",
+  "homepage": "https://www.cuhk.edu.hk"
+ },
+ {
+  "id": "hong-kong-university-of-science-and-technology",
+  "country": "hk",
+  "name": "The Hong Kong University of Science and Technology",
+  "homepage": "https://www.ust.hk"
+ },
+ {
+  "id": "hong-kong-polytechnic-university",
+  "country": "hk",
+  "name": "The Hong Kong Polytechnic University",
+  "homepage": "https://www.polyu.edu.hk"
+ },
+ {
+  "id": "city-university-of-hong-kong",
+  "country": "hk",
+  "name": "City University of Hong Kong",
+  "homepage": "https://www.cityu.edu.hk"
+ },
+ {
+  "id": "hong-kong-baptist-university",
+  "country": "hk",
+  "name": "Hong Kong Baptist University",
+  "homepage": "https://www.hkbu.edu.hk"
+ },
+ {
+  "id": "lingnan-university",
+  "country": "hk",
+  "name": "Lingnan University",
+  "homepage": "https://www.ln.edu.hk"
+ },
+ {
+  "id": "education-university-of-hong-kong",
+  "country": "hk",
+  "name": "The Education University of Hong Kong",
+  "homepage": "https://www.eduhk.hk"
+ },
+ {
+  "id": "melbourne",
+  "country": "au",
+  "name": "The University of Melbourne",
+  "homepage": "https://www.unimelb.edu.au"
+ },
+ {
+  "id": "sydney",
+  "country": "au",
+  "name": "The University of Sydney",
+  "homepage": "https://www.sydney.edu.au"
+ },
+ {
+  "id": "unsw-sydney",
+  "country": "au",
+  "name": "UNSW Sydney",
+  "homepage": "https://www.unsw.edu.au"
+ },
+ {
+  "id": "monash-university",
+  "country": "au",
+  "name": "Monash University",
+  "homepage": "https://www.monash.edu"
+ },
+ {
+  "id": "australian-national-university",
+  "country": "au",
+  "name": "The Australian National University",
+  "homepage": "https://www.anu.edu.au"
+ },
+ {
+  "id": "queensland",
+  "country": "au",
+  "name": "The University of Queensland",
+  "homepage": "https://www.uq.edu.au"
+ },
+ {
+  "id": "adelaide",
+  "country": "au",
+  "name": "The University of Adelaide",
+  "homepage": "https://www.adelaide.edu.au"
+ },
+ {
+  "id": "western-australia",
+  "country": "au",
+  "name": "The University of Western Australia",
+  "homepage": "https://www.uwa.edu.au"
+ },
+ {
+  "id": "technology-sydney",
+  "country": "au",
+  "name": "University of Technology Sydney",
+  "homepage": "https://www.uts.edu.au"
+ },
+ {
+  "id": "macquarie-university",
+  "country": "au",
+  "name": "Macquarie University",
+  "homepage": "https://www.mq.edu.au"
+ },
+ {
+  "id": "rmit-university",
+  "country": "au",
+  "name": "RMIT University",
+  "homepage": "https://www.rmit.edu.au"
+ },
+ {
+  "id": "wollongong",
+  "country": "au",
+  "name": "University of Wollongong",
+  "homepage": "https://www.uow.edu.au"
+ },
+ {
+  "id": "newcastle-australia",
+  "country": "au",
+  "name": "University of Newcastle Australia",
+  "homepage": "https://www.newcastle.edu.au"
+ },
+ {
+  "id": "curtin-university",
+  "country": "au",
+  "name": "Curtin University",
+  "homepage": "https://www.curtin.edu.au"
+ },
+ {
+  "id": "deakin-university",
+  "country": "au",
+  "name": "Deakin University",
+  "homepage": "https://www.deakin.edu.au"
+ },
+ {
+  "id": "griffith-university",
+  "country": "au",
+  "name": "Griffith University",
+  "homepage": "https://www.griffith.edu.au"
+ },
+ {
+  "id": "la-trobe-university",
+  "country": "au",
+  "name": "La Trobe University",
+  "homepage": "https://www.latrobe.edu.au"
+ },
+ {
+  "id": "swinburne-university-of-technology",
+  "country": "au",
+  "name": "Swinburne University of Technology",
+  "homepage": "https://www.swinburne.edu.au"
+ },
+ {
+  "id": "queensland-university-of-technology",
+  "country": "au",
+  "name": "Queensland University of Technology",
+  "homepage": "https://www.qut.edu.au"
+ },
+ {
+  "id": "flinders-university",
+  "country": "au",
+  "name": "Flinders University",
+  "homepage": "https://www.flinders.edu.au"
+ },
+ {
+  "id": "tasmania",
+  "country": "au",
+  "name": "University of Tasmania",
+  "homepage": "https://www.utas.edu.au"
+ },
+ {
+  "id": "victoria-university",
+  "country": "au",
+  "name": "Victoria University",
+  "homepage": "https://www.vu.edu.au"
+ },
+ {
+  "id": "bond-university",
+  "country": "au",
+  "name": "Bond University",
+  "homepage": "https://bond.edu.au"
+ },
+ {
+  "id": "national-university-of-singapore",
+  "country": "sg",
+  "name": "National University of Singapore",
+  "homepage": "https://www.nus.edu.sg"
+ },
+ {
+  "id": "nanyang-technological-university",
+  "country": "sg",
+  "name": "Nanyang Technological University",
+  "homepage": "https://www.ntu.edu.sg"
+ },
+ {
+  "id": "singapore-management-university",
+  "country": "sg",
+  "name": "Singapore Management University",
+  "homepage": "https://www.smu.edu.sg"
+ },
+ {
+  "id": "singapore-university-of-technology-and-design",
+  "country": "sg",
+  "name": "Singapore University of Technology and Design",
+  "homepage": "https://www.sutd.edu.sg"
+ },
+ {
+  "id": "singapore-institute-of-technology",
+  "country": "sg",
+  "name": "Singapore Institute of Technology",
+  "homepage": "https://www.singaporetech.edu.sg"
+ },
+ {
+  "id": "singapore-university-of-social-sciences",
+  "country": "sg",
+  "name": "Singapore University of Social Sciences",
+  "homepage": "https://www.suss.edu.sg"
+ },
+ {
+  "id": "columbia-university",
+  "country": "us",
+  "name": "Columbia University",
+  "homepage": "https://www.columbia.edu"
+ },
+ {
+  "id": "new-york-university",
+  "country": "us",
+  "name": "New York University",
+  "homepage": "https://www.nyu.edu"
+ },
+ {
+  "id": "southern-california",
+  "country": "us",
+  "name": "University of Southern California",
+  "homepage": "https://www.usc.edu"
+ },
+ {
+  "id": "california-los-angeles",
+  "country": "us",
+  "name": "University of California, Los Angeles",
+  "homepage": "https://www.ucla.edu"
+ },
+ {
+  "id": "california-berkeley",
+  "country": "us",
+  "name": "University of California, Berkeley",
+  "homepage": "https://www.berkeley.edu"
+ },
+ {
+  "id": "california-san-diego",
+  "country": "us",
+  "name": "University of California, San Diego",
+  "homepage": "https://www.ucsd.edu"
+ },
+ {
+  "id": "chicago",
+  "country": "us",
+  "name": "University of Chicago",
+  "homepage": "https://www.uchicago.edu"
+ },
+ {
+  "id": "johns-hopkins-university",
+  "country": "us",
+  "name": "Johns Hopkins University",
+  "homepage": "https://www.jhu.edu"
+ },
+ {
+  "id": "cornell-university",
+  "country": "us",
+  "name": "Cornell University",
+  "homepage": "https://www.cornell.edu"
+ },
+ {
+  "id": "pennsylvania",
+  "country": "us",
+  "name": "University of Pennsylvania",
+  "homepage": "https://www.upenn.edu"
+ },
+ {
+  "id": "duke-university",
+  "country": "us",
+  "name": "Duke University",
+  "homepage": "https://www.duke.edu"
+ },
+ {
+  "id": "northwestern-university",
+  "country": "us",
+  "name": "Northwestern University",
+  "homepage": "https://www.northwestern.edu"
+ },
+ {
+  "id": "michigan",
+  "country": "us",
+  "name": "University of Michigan",
+  "homepage": "https://www.umich.edu"
+ },
+ {
+  "id": "carnegie-mellon-university",
+  "country": "us",
+  "name": "Carnegie Mellon University",
+  "homepage": "https://www.cmu.edu"
+ },
+ {
+  "id": "georgia-institute-of-technology",
+  "country": "us",
+  "name": "Georgia Institute of Technology",
+  "homepage": "https://www.gatech.edu"
+ },
+ {
+  "id": "texas-at-austin",
+  "country": "us",
+  "name": "The University of Texas at Austin",
+  "homepage": "https://www.utexas.edu"
+ },
+ {
+  "id": "wisconsin-madison",
+  "country": "us",
+  "name": "University of Wisconsin-Madison",
+  "homepage": "https://www.wisc.edu"
+ },
+ {
+  "id": "illinois-urbana-champaign",
+  "country": "us",
+  "name": "University of Illinois Urbana-Champaign",
+  "homepage": "https://illinois.edu"
+ },
+ {
+  "id": "washington",
+  "country": "us",
+  "name": "University of Washington",
+  "homepage": "https://www.washington.edu"
+ },
+ {
+  "id": "boston-university",
+  "country": "us",
+  "name": "Boston University",
+  "homepage": "https://www.bu.edu"
+ },
+ {
+  "id": "northeastern-university",
+  "country": "us",
+  "name": "Northeastern University",
+  "homepage": "https://www.northeastern.edu"
+ },
+ {
+  "id": "georgetown-university",
+  "country": "us",
+  "name": "Georgetown University",
+  "homepage": "https://www.georgetown.edu"
+ },
+ {
+  "id": "tufts-university",
+  "country": "us",
+  "name": "Tufts University",
+  "homepage": "https://www.tufts.edu"
+ },
+ {
+  "id": "rochester",
+  "country": "us",
+  "name": "University of Rochester",
+  "homepage": "https://www.rochester.edu"
+ },
+ {
+  "id": "case-western-reserve-university",
+  "country": "us",
+  "name": "Case Western Reserve University",
+  "homepage": "https://case.edu"
+ },
+ {
+  "id": "arizona-state-university",
+  "country": "us",
+  "name": "Arizona State University",
+  "homepage": "https://www.asu.edu"
+ },
+ {
+  "id": "pennsylvania-state-university",
+  "country": "us",
+  "name": "Pennsylvania State University",
+  "homepage": "https://www.psu.edu"
+ },
+ {
+  "id": "purdue-university",
+  "country": "us",
+  "name": "Purdue University",
+  "homepage": "https://www.purdue.edu"
+ },
+ {
+  "id": "maryland",
+  "country": "us",
+  "name": "University of Maryland",
+  "homepage": "https://www.umd.edu"
+ },
+ {
+  "id": "rutgers-university",
+  "country": "us",
+  "name": "Rutgers University",
+  "homepage": "https://www.rutgers.edu"
+ },
+ {
+  "id": "syracuse-university",
+  "country": "us",
+  "name": "Syracuse University",
+  "homepage": "https://www.syracuse.edu"
+ },
+ {
+  "id": "fordham-university",
+  "country": "us",
+  "name": "Fordham University",
+  "homepage": "https://www.fordham.edu"
+ },
+ {
+  "id": "illinois-institute-of-technology",
+  "country": "us",
+  "name": "Illinois Institute of Technology",
+  "homepage": "https://www.iit.edu"
+ },
+ {
+  "id": "stevens-institute-of-technology",
+  "country": "us",
+  "name": "Stevens Institute of Technology",
+  "homepage": "https://www.stevens.edu"
+ },
+ {
+  "id": "toronto",
+  "country": "ca",
+  "name": "University of Toronto",
+  "homepage": "https://www.utoronto.ca"
+ },
+ {
+  "id": "british-columbia",
+  "country": "ca",
+  "name": "The University of British Columbia",
+  "homepage": "https://www.ubc.ca"
+ },
+ {
+  "id": "mcgill-university",
+  "country": "ca",
+  "name": "McGill University",
+  "homepage": "https://www.mcgill.ca"
+ },
+ {
+  "id": "mcmaster-university",
+  "country": "ca",
+  "name": "McMaster University",
+  "homepage": "https://www.mcmaster.ca"
+ },
+ {
+  "id": "waterloo",
+  "country": "ca",
+  "name": "University of Waterloo",
+  "homepage": "https://uwaterloo.ca"
+ },
+ {
+  "id": "alberta",
+  "country": "ca",
+  "name": "University of Alberta",
+  "homepage": "https://www.ualberta.ca"
+ },
+ {
+  "id": "queen-s-university",
+  "country": "ca",
+  "name": "Queen's University",
+  "homepage": "https://www.queensu.ca"
+ },
+ {
+  "id": "western-university",
+  "country": "ca",
+  "name": "Western University",
+  "homepage": "https://www.uwo.ca"
+ },
+ {
+  "id": "simon-fraser-university",
+  "country": "ca",
+  "name": "Simon Fraser University",
+  "homepage": "https://www.sfu.ca"
+ },
+ {
+  "id": "victoria",
+  "country": "ca",
+  "name": "University of Victoria",
+  "homepage": "https://www.uvic.ca"
+ },
+ {
+  "id": "ottawa",
+  "country": "ca",
+  "name": "University of Ottawa",
+  "homepage": "https://www.uottawa.ca"
+ },
+ {
+  "id": "calgary",
+  "country": "ca",
+  "name": "University of Calgary",
+  "homepage": "https://www.ucalgary.ca"
+ },
+ {
+  "id": "dalhousie-university",
+  "country": "ca",
+  "name": "Dalhousie University",
+  "homepage": "https://www.dal.ca"
+ },
+ {
+  "id": "york-university",
+  "country": "ca",
+  "name": "York University",
+  "homepage": "https://www.yorku.ca"
+ },
+ {
+  "id": "concordia-university",
+  "country": "ca",
+  "name": "Concordia University",
+  "homepage": "https://www.concordia.ca"
+ },
+ {
+  "id": "carleton-university",
+  "country": "ca",
+  "name": "Carleton University",
+  "homepage": "https://carleton.ca"
+ },
+ {
+  "id": "guelph",
+  "country": "ca",
+  "name": "University of Guelph",
+  "homepage": "https://www.uoguelph.ca"
+ },
+ {
+  "id": "toronto-metropolitan-university",
+  "country": "ca",
+  "name": "Toronto Metropolitan University",
+  "homepage": "https://www.torontomu.ca"
+ },
+ {
+  "id": "technical-university-of-munich",
+  "country": "de",
+  "name": "Technical University of Munich",
+  "homepage": "https://www.tum.de"
+ },
+ {
+  "id": "ludwig-maximilian-university-of-munich",
+  "country": "de",
+  "name": "Ludwig Maximilian University of Munich",
+  "homepage": "https://www.lmu.de"
+ },
+ {
+  "id": "heidelberg-university",
+  "country": "de",
+  "name": "Heidelberg University",
+  "homepage": "https://www.uni-heidelberg.de"
+ },
+ {
+  "id": "technical-university-of-berlin",
+  "country": "de",
+  "name": "Technical University of Berlin",
+  "homepage": "https://www.tu.berlin"
+ },
+ {
+  "id": "rwth-aachen-university",
+  "country": "de",
+  "name": "RWTH Aachen University",
+  "homepage": "https://www.rwth-aachen.de"
+ },
+ {
+  "id": "karlsruhe-institute-of-technology",
+  "country": "de",
+  "name": "Karlsruhe Institute of Technology",
+  "homepage": "https://www.kit.edu"
+ },
+ {
+  "id": "stuttgart",
+  "country": "de",
+  "name": "University of Stuttgart",
+  "homepage": "https://www.uni-stuttgart.de"
+ },
+ {
+  "id": "freiburg",
+  "country": "de",
+  "name": "University of Freiburg",
+  "homepage": "https://uni-freiburg.de"
+ },
+ {
+  "id": "g-ttingen",
+  "country": "de",
+  "name": "University of Göttingen",
+  "homepage": "https://www.uni-goettingen.de"
+ },
+ {
+  "id": "bonn",
+  "country": "de",
+  "name": "University of Bonn",
+  "homepage": "https://www.uni-bonn.de"
+ },
+ {
+  "id": "hamburg",
+  "country": "de",
+  "name": "University of Hamburg",
+  "homepage": "https://www.uni-hamburg.de"
+ },
+ {
+  "id": "utrecht-university",
+  "country": "nl",
+  "name": "Utrecht University",
+  "homepage": "https://www.uu.nl"
+ },
+ {
+  "id": "amsterdam",
+  "country": "nl",
+  "name": "University of Amsterdam",
+  "homepage": "https://www.uva.nl"
+ },
+ {
+  "id": "vrije-universiteit-amsterdam",
+  "country": "nl",
+  "name": "Vrije Universiteit Amsterdam",
+  "homepage": "https://vu.nl"
+ },
+ {
+  "id": "leiden-university",
+  "country": "nl",
+  "name": "Leiden University",
+  "homepage": "https://www.universiteitleiden.nl"
+ },
+ {
+  "id": "delft-university-of-technology",
+  "country": "nl",
+  "name": "Delft University of Technology",
+  "homepage": "https://www.tudelft.nl"
+ },
+ {
+  "id": "erasmus-university-rotterdam",
+  "country": "nl",
+  "name": "Erasmus University Rotterdam",
+  "homepage": "https://www.eur.nl"
+ },
+ {
+  "id": "groningen",
+  "country": "nl",
+  "name": "University of Groningen",
+  "homepage": "https://www.rug.nl"
+ },
+ {
+  "id": "wageningen-university-research",
+  "country": "nl",
+  "name": "Wageningen University & Research",
+  "homepage": "https://www.wur.nl"
+ },
+ {
+  "id": "maastricht-university",
+  "country": "nl",
+  "name": "Maastricht University",
+  "homepage": "https://www.maastrichtuniversity.nl"
+ },
+ {
+  "id": "tilburg-university",
+  "country": "nl",
+  "name": "Tilburg University",
+  "homepage": "https://www.tilburguniversity.edu"
+ },
+ {
+  "id": "twente",
+  "country": "nl",
+  "name": "University of Twente",
+  "homepage": "https://www.utwente.nl"
+ },
+ {
+  "id": "radboud-university",
+  "country": "nl",
+  "name": "Radboud University",
+  "homepage": "https://www.ru.nl"
+ },
+ {
+  "id": "sciences-po",
+  "country": "fr",
+  "name": "Sciences Po",
+  "homepage": "https://www.sciencespo.fr"
+ },
+ {
+  "id": "hec-paris",
+  "country": "fr",
+  "name": "HEC Paris",
+  "homepage": "https://www.hec.edu"
+ },
+ {
+  "id": "essec-business-school",
+  "country": "fr",
+  "name": "ESSEC Business School",
+  "homepage": "https://www.essec.edu"
+ },
+ {
+  "id": "edhec-business-school",
+  "country": "fr",
+  "name": "EDHEC Business School",
+  "homepage": "https://www.edhec.edu"
+ },
+ {
+  "id": "sorbonne-university",
+  "country": "fr",
+  "name": "Sorbonne University",
+  "homepage": "https://www.sorbonne-universite.fr"
+ },
+ {
+  "id": "psl-university",
+  "country": "fr",
+  "name": "PSL University",
+  "homepage": "https://psl.eu"
+ },
+ {
+  "id": "grenoble-ecole-de-management",
+  "country": "fr",
+  "name": "Grenoble Ecole de Management",
+  "homepage": "https://grenoble-em.com"
+ },
+ {
+  "id": "bocconi-university",
+  "country": "it",
+  "name": "Bocconi University",
+  "homepage": "https://www.unibocconi.it"
+ },
+ {
+  "id": "politecnico-di-milano",
+  "country": "it",
+  "name": "Politecnico di Milano",
+  "homepage": "https://www.polimi.it"
+ },
+ {
+  "id": "sapienza-university-of-rome",
+  "country": "it",
+  "name": "Sapienza University of Rome",
+  "homepage": "https://www.uniroma1.it"
+ },
+ {
+  "id": "bologna",
+  "country": "it",
+  "name": "University of Bologna",
+  "homepage": "https://www.unibo.it"
+ },
+ {
+  "id": "padua",
+  "country": "it",
+  "name": "University of Padua",
+  "homepage": "https://www.unipd.it"
+ },
+ {
+  "id": "ie-university",
+  "country": "es",
+  "name": "IE University",
+  "homepage": "https://www.ie.edu"
+ },
+ {
+  "id": "esade-business-school",
+  "country": "es",
+  "name": "ESADE Business School",
+  "homepage": "https://www.esade.edu"
+ },
+ {
+  "id": "universitat-polit-cnica-de-catalunya",
+  "country": "es",
+  "name": "Universitat Politècnica de Catalunya",
+  "homepage": "https://www.upc.edu"
+ },
+ {
+  "id": "universidad-polit-cnica-de-madrid",
+  "country": "es",
+  "name": "Universidad Politécnica de Madrid",
+  "homepage": "https://www.upm.es"
+ },
+ {
+  "id": "eth-zurich",
+  "country": "ch",
+  "name": "ETH Zurich",
+  "homepage": "https://ethz.ch"
+ },
+ {
+  "id": "epfl",
+  "country": "ch",
+  "name": "EPFL",
+  "homepage": "https://www.epfl.ch"
+ },
+ {
+  "id": "st-gallen",
+  "country": "ch",
+  "name": "University of St Gallen",
+  "homepage": "https://www.unisg.ch"
+ },
+ {
+  "id": "zurich",
+  "country": "ch",
+  "name": "University of Zurich",
+  "homepage": "https://www.uzh.ch"
+ },
+ {
+  "id": "geneva",
+  "country": "ch",
+  "name": "University of Geneva",
+  "homepage": "https://www.unige.ch"
+ },
+ {
+  "id": "ku-leuven",
+  "country": "be",
+  "name": "KU Leuven",
+  "homepage": "https://www.kuleuven.be"
+ },
+ {
+  "id": "ghent-university",
+  "country": "be",
+  "name": "Ghent University",
+  "homepage": "https://www.ugent.be"
+ },
+ {
+  "id": "uclouvain",
+  "country": "be",
+  "name": "UCLouvain",
+  "homepage": "https://uclouvain.be"
+ },
+ {
+  "id": "trinity-college-dublin",
+  "country": "ie",
+  "name": "Trinity College Dublin",
+  "homepage": "https://www.tcd.ie"
+ },
+ {
+  "id": "university-college-dublin",
+  "country": "ie",
+  "name": "University College Dublin",
+  "homepage": "https://www.ucd.ie"
+ },
+ {
+  "id": "galway",
+  "country": "ie",
+  "name": "University of Galway",
+  "homepage": "https://www.universityofgalway.ie"
+ },
+ {
+  "id": "copenhagen",
+  "country": "dk",
+  "name": "University of Copenhagen",
+  "homepage": "https://www.ku.dk"
+ },
+ {
+  "id": "aarhus-university",
+  "country": "dk",
+  "name": "Aarhus University",
+  "homepage": "https://www.au.dk"
+ },
+ {
+  "id": "technical-university-of-denmark",
+  "country": "dk",
+  "name": "Technical University of Denmark",
+  "homepage": "https://www.dtu.dk"
+ },
+ {
+  "id": "stockholm-university",
+  "country": "se",
+  "name": "Stockholm University",
+  "homepage": "https://www.su.se"
+ },
+ {
+  "id": "kth-royal-institute-of-technology",
+  "country": "se",
+  "name": "KTH Royal Institute of Technology",
+  "homepage": "https://www.kth.se"
+ },
+ {
+  "id": "lund-university",
+  "country": "se",
+  "name": "Lund University",
+  "homepage": "https://www.lunduniversity.lu.se"
+ },
+ {
+  "id": "uppsala-university",
+  "country": "se",
+  "name": "Uppsala University",
+  "homepage": "https://www.uu.se"
+ },
+ {
+  "id": "gothenburg",
+  "country": "se",
+  "name": "University of Gothenburg",
+  "homepage": "https://www.gu.se"
+ },
+ {
+  "id": "oslo",
+  "country": "no",
+  "name": "University of Oslo",
+  "homepage": "https://www.uio.no"
+ },
+ {
+  "id": "norwegian-university-of-science-and-technology",
+  "country": "no",
+  "name": "Norwegian University of Science and Technology",
+  "homepage": "https://www.ntnu.edu"
+ },
+ {
+  "id": "helsinki",
+  "country": "fi",
+  "name": "University of Helsinki",
+  "homepage": "https://www.helsinki.fi"
+ },
+ {
+  "id": "aalto-university",
+  "country": "fi",
+  "name": "Aalto University",
+  "homepage": "https://www.aalto.fi"
+ }
+]

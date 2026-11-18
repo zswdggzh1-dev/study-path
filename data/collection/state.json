@@ -1,0 +1,646 @@
+{
+ "done": {
+  "oxford": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "university-college-london": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "durham-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "leicester": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "imperial-college-london": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 202
+  },
+  "glasgow": {
+   "at": "2026-11-17",
+   "links": 232,
+   "blocked": false,
+   "status": 200
+  },
+  "cardiff-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "queen-s-university-belfast": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "leeds": {
+   "at": "2026-11-18",
+   "links": 386,
+   "blocked": false,
+   "status": 200
+  },
+  "edinburgh": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "sussex": {
+   "at": "2026-11-17",
+   "links": 135,
+   "blocked": false,
+   "status": 200
+  },
+  "dundee": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "exeter": {
+   "at": "2026-11-17",
+   "links": 174,
+   "blocked": false,
+   "status": 200
+  },
+  "bath": {
+   "at": "2026-11-18",
+   "links": 109,
+   "blocked": false,
+   "status": 200
+  },
+  "york": {
+   "at": "2026-11-17",
+   "links": 5,
+   "blocked": false,
+   "status": 200
+  },
+  "nottingham": {
+   "at": "2026-11-18",
+   "links": 101,
+   "blocked": false,
+   "status": null
+  },
+  "swansea-university": {
+   "at": "2026-11-17",
+   "links": 187,
+   "blocked": false,
+   "status": 200
+  },
+  "city-university-of-london": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "lancaster-university": {
+   "at": "2026-11-17",
+   "links": 10,
+   "blocked": false,
+   "status": 200
+  },
+  "birmingham": {
+   "at": "2026-11-17",
+   "links": 3,
+   "blocked": false,
+   "status": 200
+  },
+  "southampton": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "loughborough-university": {
+   "at": "2026-11-17",
+   "links": 17,
+   "blocked": false,
+   "status": 200
+  },
+  "st-andrews": {
+   "at": "2026-11-18",
+   "links": 400,
+   "blocked": false,
+   "status": 200
+  },
+  "strathclyde": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "queen-mary-university-of-london": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 202
+  },
+  "manchester": {
+   "at": "2026-11-17",
+   "links": 10,
+   "blocked": false,
+   "status": 200
+  },
+  "warwick": {
+   "at": "2026-11-18",
+   "links": 47,
+   "blocked": false,
+   "status": 200
+  },
+  "nottingham-trent-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "manchester-metropolitan-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "sheffield": {
+   "at": "2026-11-17",
+   "links": 4,
+   "blocked": false,
+   "status": 200
+  },
+  "cambridge": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "aston-university": {
+   "at": "2026-11-17",
+   "links": 138,
+   "blocked": false,
+   "status": 200
+  },
+  "heriot-watt-university": {
+   "at": "2026-11-18",
+   "links": 400,
+   "blocked": false,
+   "status": 200
+  },
+  "hull": {
+   "at": "2026-11-18",
+   "links": 400,
+   "blocked": false,
+   "status": 200
+  },
+  "liverpool-john-moores-university": {
+   "at": "2026-11-17",
+   "links": 0,
+   "blocked": true,
+   "status": null
+  },
+  "london-school-of-economics": {
+   "at": "2026-11-18",
+   "links": 8,
+   "blocked": false,
+   "status": 200
+  },
+  "surrey": {
+   "at": "2026-11-18",
+   "links": 94,
+   "blocked": false,
+   "status": null
+  },
+  "newcastle-university": {
+   "at": "2026-11-18",
+   "links": 185,
+   "blocked": false,
+   "status": 200
+  },
+  "royal-holloway-university-of-london": {
+   "at": "2026-11-18",
+   "links": 9,
+   "blocked": false,
+   "status": 200
+  },
+  "aberdeen": {
+   "at": "2026-11-18",
+   "links": 126,
+   "blocked": false,
+   "status": 200
+  },
+  "bristol": {
+   "at": "2026-11-18",
+   "links": 9,
+   "blocked": false,
+   "status": 200
+  },
+  "reading": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "king-s-college-london": {
+   "at": "2026-11-18",
+   "links": 400,
+   "blocked": false,
+   "status": 200
+  },
+  "brunel-university-london": {
+   "at": "2026-11-18",
+   "links": 15,
+   "blocked": false,
+   "status": null
+  },
+  "soas-university-of-london": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "birkbeck-university-of-london": {
+   "at": "2026-11-18",
+   "links": 131,
+   "blocked": false,
+   "status": null
+  },
+  "brighton": {
+   "at": "2026-11-18",
+   "links": 32,
+   "blocked": false,
+   "status": 200
+  },
+  "essex": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "coventry-university": {
+   "at": "2026-11-18",
+   "links": 355,
+   "blocked": false,
+   "status": 200
+  },
+  "plymouth": {
+   "at": "2026-11-18",
+   "links": 418,
+   "blocked": false,
+   "status": 200
+  },
+  "portsmouth": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "oxford-brookes-university": {
+   "at": "2026-11-18",
+   "links": 3,
+   "blocked": false,
+   "status": 200
+  },
+  "de-montfort-university": {
+   "at": "2026-11-18",
+   "links": 66,
+   "blocked": false,
+   "status": 200
+  },
+  "kent": {
+   "at": "2026-11-18",
+   "links": 100,
+   "blocked": false,
+   "status": null
+  },
+  "leeds-beckett-university": {
+   "at": "2026-11-18",
+   "links": 142,
+   "blocked": false,
+   "status": null
+  },
+  "chinese-university-of-hong-kong": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "national-university-of-singapore": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "hong-kong-university-of-science-and-technology": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "hong-kong": {
+   "at": "2026-11-18",
+   "links": 6,
+   "blocked": false,
+   "status": 200
+  },
+  "singapore-management-university": {
+   "at": "2026-11-18",
+   "links": 2,
+   "blocked": false,
+   "status": 200
+  },
+  "city-university-of-hong-kong": {
+   "at": "2026-11-18",
+   "links": 6,
+   "blocked": false,
+   "status": 200
+  },
+  "adelaide": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "curtin-university": {
+   "at": "2026-11-18",
+   "links": 20,
+   "blocked": false,
+   "status": 200
+  },
+  "rmit-university": {
+   "at": "2026-11-18",
+   "links": 22,
+   "blocked": false,
+   "status": 200
+  },
+  "wollongong": {
+   "at": "2026-11-18",
+   "links": 38,
+   "blocked": false,
+   "status": 200
+  },
+  "hong-kong-polytechnic-university": {
+   "at": "2026-11-18",
+   "links": 9,
+   "blocked": false,
+   "status": 200
+  },
+  "nanyang-technological-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "unsw-sydney": {
+   "at": "2026-11-18",
+   "links": 209,
+   "blocked": false,
+   "status": 200
+  },
+  "swinburne-university-of-technology": {
+   "at": "2026-11-18",
+   "links": 404,
+   "blocked": false,
+   "status": 200
+  },
+  "sydney": {
+   "at": "2026-11-18",
+   "links": 174,
+   "blocked": false,
+   "status": 200
+  },
+  "hong-kong-baptist-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "lingnan-university": {
+   "at": "2026-11-18",
+   "links": 44,
+   "blocked": false,
+   "status": 200
+  },
+  "technology-sydney": {
+   "at": "2026-11-18",
+   "links": 100,
+   "blocked": false,
+   "status": 200
+  },
+  "education-university-of-hong-kong": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "victoria-university": {
+   "at": "2026-11-18",
+   "links": 15,
+   "blocked": false,
+   "status": 200
+  },
+  "western-australia": {
+   "at": "2026-11-18",
+   "links": 1,
+   "blocked": false,
+   "status": 200
+  },
+  "singapore-university-of-technology-and-design": {
+   "at": "2026-11-18",
+   "links": 54,
+   "blocked": false,
+   "status": 200
+  },
+  "singapore-institute-of-technology": {
+   "at": "2026-11-18",
+   "links": 185,
+   "blocked": false,
+   "status": 200
+  },
+  "flinders-university": {
+   "at": "2026-11-18",
+   "links": 227,
+   "blocked": false,
+   "status": 200
+  },
+  "bond-university": {
+   "at": "2026-11-18",
+   "links": 11,
+   "blocked": false,
+   "status": 200
+  },
+  "queensland": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "toronto": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "concordia-university": {
+   "at": "2026-11-18",
+   "links": 115,
+   "blocked": false,
+   "status": 200
+  },
+  "alberta": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 202
+  },
+  "western-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "british-columbia": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "guelph": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "utrecht-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "carleton-university": {
+   "at": "2026-11-18",
+   "links": 4,
+   "blocked": false,
+   "status": 200
+  },
+  "leiden-university": {
+   "at": "2026-11-18",
+   "links": 23,
+   "blocked": false,
+   "status": null
+  },
+  "mcmaster-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "waterloo": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "twente": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "vrije-universiteit-amsterdam": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "groningen": {
+   "at": "2026-11-18",
+   "links": 9,
+   "blocked": false,
+   "status": 200
+  },
+  "york-university": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "victoria": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "delft-university-of-technology": {
+   "at": "2026-11-18",
+   "links": 1,
+   "blocked": false,
+   "status": 200
+  },
+  "mcgill-university": {
+   "at": "2026-11-18",
+   "links": 1,
+   "blocked": false,
+   "status": 200
+  },
+  "queen-s-university": {
+   "at": "2026-11-18",
+   "links": 16,
+   "blocked": false,
+   "status": 200
+  },
+  "maastricht-university": {
+   "at": "2026-11-18",
+   "links": 8,
+   "blocked": false,
+   "status": 200
+  },
+  "amsterdam": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "radboud-university": {
+   "at": "2026-11-18",
+   "links": 8,
+   "blocked": false,
+   "status": 200
+  },
+  "erasmus-university-rotterdam": {
+   "at": "2026-11-18",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "simon-fraser-university": {
+   "at": "2026-11-18",
+   "links": 3,
+   "blocked": false,
+   "status": 200
+  },
+  "wageningen-university-research": {
+   "at": "2026-11-18",
+   "links": 48,
+   "blocked": false,
+   "status": 200
+  },
+  "calgary": {
+   "at": "2026-11-18",
+   "links": 7,
+   "blocked": false,
+   "status": 200
+  }
+ }
+}

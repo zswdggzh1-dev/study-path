@@ -21,7 +21,7 @@
   }
   const safeUrl=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
   function validateCatalog(data){
-    if(!data||data.schemaVersion!==2||!Array.isArray(data.programs)||data.programs.length>1000)throw Error('catalogFormat');
+    if(!data||data.schemaVersion!==2||!Array.isArray(data.programs)||data.programs.length>6000)throw Error('catalogFormat');
     const ids=new Set();
     for(const p of data.programs){
       if(!p||typeof p.id!=='string'||!/^[a-z0-9-]{2,80}$/.test(p.id)||ids.has(p.id)||typeof p.institution!=='string'||typeof p.name!=='string'||p.institution.length>300||p.name.length>300||p.degree!=='master'||!root.CatalogData.countries.some(c=>c.id===p.country)||!Array.isArray(p.directions)||!p.directions.every(x=>typeof x==='string')||!Array.isArray(p.sources)||!p.sources.length||!p.sources.every(s=>typeof s.id==='string'&&safeUrl(s.url)&&Array.isArray(s.fields))||!p.requirements||typeof p.requirements!=='object')throw Error('catalogFormat');
