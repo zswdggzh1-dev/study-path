@@ -1330,5 +1330,125 @@
   "country": "fi",
   "name": "Aalto University",
   "homepage": "https://www.aalto.fi"
+ },
+ {
+  "id": "bournemouth",
+  "country": "uk",
+  "name": "Bournemouth University",
+  "homepage": "https://www.bournemouth.ac.uk"
+ },
+ {
+  "id": "derby",
+  "country": "uk",
+  "name": "University of Derby",
+  "homepage": "https://www.derby.ac.uk"
+ },
+ {
+  "id": "lincoln",
+  "country": "uk",
+  "name": "University of Lincoln",
+  "homepage": "https://www.lincoln.ac.uk"
+ },
+ {
+  "id": "keele",
+  "country": "uk",
+  "name": "Keele University",
+  "homepage": "https://www.keele.ac.uk"
+ },
+ {
+  "id": "bradford",
+  "country": "uk",
+  "name": "University of Bradford",
+  "homepage": "https://www.bradford.ac.uk"
+ },
+ {
+  "id": "huddersfield",
+  "country": "uk",
+  "name": "University of Huddersfield",
+  "homepage": "https://www.hud.ac.uk"
+ },
+ {
+  "id": "teesside",
+  "country": "uk",
+  "name": "Teesside University",
+  "homepage": "https://www.tees.ac.uk"
+ },
+ {
+  "id": "sunderland",
+  "country": "uk",
+  "name": "University of Sunderland",
+  "homepage": "https://www.sunderland.ac.uk"
+ },
+ {
+  "id": "wolverhampton",
+  "country": "uk",
+  "name": "University of Wolverhampton",
+  "homepage": "https://www.wlv.ac.uk"
+ },
+ {
+  "id": "staffordshire",
+  "country": "uk",
+  "name": "Staffordshire University",
+  "homepage": "https://www.staffs.ac.uk"
+ },
+ {
+  "id": "anglia-ruskin",
+  "country": "uk",
+  "name": "Anglia Ruskin University",
+  "homepage": "https://www.aru.ac.uk"
+ },
+ {
+  "id": "bedfordshire",
+  "country": "uk",
+  "name": "University of Bedfordshire",
+  "homepage": "https://www.beds.ac.uk"
+ },
+ {
+  "id": "northampton",
+  "country": "uk",
+  "name": "University of Northampton",
+  "homepage": "https://www.northampton.ac.uk"
+ },
+ {
+  "id": "cardiff-metropolitan",
+  "country": "uk",
+  "name": "Cardiff Metropolitan University",
+  "homepage": "https://www.cardiffmet.ac.uk"
+ },
+ {
+  "id": "queen-margaret-university",
+  "country": "uk",
+  "name": "Queen Margaret University",
+  "homepage": "https://www.qmu.ac.uk"
+ },
+ {
+  "id": "abertay-university",
+  "country": "uk",
+  "name": "Abertay University",
+  "homepage": "https://www.abertay.ac.uk"
+ },
+ {
+  "id": "west-of-scotland",
+  "country": "uk",
+  "name": "University of the West of Scotland",
+  "homepage": "https://www.uws.ac.uk"
+ },
+ {
+  "id": "gloucestershire",
+  "country": "uk",
+  "name": "University of Gloucestershire",
+  "homepage": "https://www.glos.ac.uk"
+ },
+ {
+  "id": "chichester",
+  "country": "uk",
+  "name": "University of Chichester",
+  "homepage": "https://www.chi.ac.uk"
+ },
+ {
+  "id": "winchester",
+  "country": "uk",
+  "name": "University of Winchester",
+  "homepage": "https://www.winchester.ac.uk"
  }
 ]

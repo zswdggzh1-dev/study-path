@@ -641,6 +641,216 @@
    "links": 7,
    "blocked": false,
    "status": 200
+  },
+  "ulster-university": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "hertfordshire": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "middlesex-university": {
+   "at": "2026-11-29",
+   "links": 51,
+   "blocked": false,
+   "status": 200
+  },
+  "goldsmiths-university-of-london": {
+   "at": "2026-11-29",
+   "links": 400,
+   "blocked": false,
+   "status": 200
+  },
+  "westminster": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "liverpool": {
+   "at": "2026-11-29",
+   "links": 25,
+   "blocked": false,
+   "status": 200
+  },
+  "central-lancashire": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "birmingham-city-university": {
+   "at": "2026-11-29",
+   "links": 33,
+   "blocked": false,
+   "status": 200
+  },
+  "salford": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "northumbria-university": {
+   "at": "2026-11-29",
+   "links": 44,
+   "blocked": false,
+   "status": null
+  },
+  "edinburgh-napier-university": {
+   "at": "2026-11-29",
+   "links": 338,
+   "blocked": false,
+   "status": 200
+  },
+  "stirling": {
+   "at": "2026-11-29",
+   "links": 270,
+   "blocked": false,
+   "status": 200
+  },
+  "bangor-university": {
+   "at": "2026-11-29",
+   "links": 67,
+   "blocked": false,
+   "status": 200
+  },
+  "greenwich": {
+   "at": "2026-11-29",
+   "links": 384,
+   "blocked": false,
+   "status": 200
+  },
+  "sheffield-hallam-university": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": null
+  },
+  "bournemouth": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "bedfordshire": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "gloucestershire": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "chichester": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": true,
+   "status": 403
+  },
+  "keele": {
+   "at": "2026-11-29",
+   "links": 40,
+   "blocked": false,
+   "status": 200
+  },
+  "wolverhampton": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": 202
+  },
+  "anglia-ruskin": {
+   "at": "2026-11-29",
+   "links": 88,
+   "blocked": false,
+   "status": 200
+  },
+  "huddersfield": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "queen-margaret-university": {
+   "at": "2026-11-29",
+   "links": 357,
+   "blocked": false,
+   "status": 200
+  },
+  "west-of-scotland": {
+   "at": "2026-11-29",
+   "links": 250,
+   "blocked": false,
+   "status": 200
+  },
+  "bradford": {
+   "at": "2026-11-29",
+   "links": 13,
+   "blocked": false,
+   "status": 200
+  },
+  "derby": {
+   "at": "2026-11-29",
+   "links": 56,
+   "blocked": false,
+   "status": 200
+  },
+  "abertay-university": {
+   "at": "2026-11-29",
+   "links": 30,
+   "blocked": false,
+   "status": 200
+  },
+  "sunderland": {
+   "at": "2026-11-29",
+   "links": 22,
+   "blocked": false,
+   "status": 200
+  },
+  "cardiff-metropolitan": {
+   "at": "2026-11-29",
+   "links": 32,
+   "blocked": false,
+   "status": 200
+  },
+  "staffordshire": {
+   "at": "2026-11-29",
+   "links": 69,
+   "blocked": false,
+   "status": 200
+  },
+  "northampton": {
+   "at": "2026-11-29",
+   "links": 29,
+   "blocked": false,
+   "status": 200
+  },
+  "winchester": {
+   "at": "2026-11-29",
+   "links": 0,
+   "blocked": false,
+   "status": 200
+  },
+  "teesside": {
+   "at": "2026-11-29",
+   "links": 22,
+   "blocked": false,
+   "status": 200
+  },
+  "lincoln": {
+   "at": "2026-11-29",
+   "links": 64,
+   "blocked": false,
+   "status": 200
   }
  }
 }

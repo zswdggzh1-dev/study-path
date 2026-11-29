@@ -1,542 +1,602 @@
 {
- "_note": "Official postgraduate course-catalog entry pages, one per institution. Used as the first discovery candidates so that sites whose homepage does not link the catalog (or whose catalog lives on a subdomain) are still reached. Every URL here is a university-owned catalog index, not a third-party aggregator.",
- "seeds": {
-  "leeds": [
-   "https://courses.leeds.ac.uk/"
-  ],
-  "edinburgh": [
-   "https://www.ed.ac.uk/studying/postgraduate/degrees"
-  ],
-  "king-s-college-london": [
-   "https://www.kcl.ac.uk/study/postgraduate-taught/courses"
-  ],
-  "warwick": [
-   "https://warwick.ac.uk/study/postgraduate/courses/"
-  ],
-  "southampton": [
-   "https://www.southampton.ac.uk/courses/postgraduate"
-  ],
-  "newcastle-university": [
-   "https://www.ncl.ac.uk/postgraduate/degrees/"
-  ],
-  "cambridge": [
-   "https://www.postgraduate.study.cam.ac.uk/courses"
-  ],
-  "nottingham": [
-   "https://www.nottingham.ac.uk/pgstudy/courses/"
-  ],
-  "manchester": [
-   "https://www.manchester.ac.uk/study/masters/courses/list/"
-  ],
-  "birmingham": [
-   "https://www.birmingham.ac.uk/study/postgraduate/taught"
-  ],
-  "sheffield": [
-   "https://www.sheffield.ac.uk/postgrad/taught/courses"
-  ],
-  "bristol": [
-   "https://www.bristol.ac.uk/study/postgraduate/taught/"
-  ],
-  "york": [
-   "https://www.york.ac.uk/study/postgraduate-taught/courses/"
-  ],
-  "liverpool": [
-   "https://www.liverpool.ac.uk/study/postgraduate-taught/courses/"
-  ],
-  "queen-mary-university-of-london": [
-   "https://www.qmul.ac.uk/postgraduate/taught/courses/"
-  ],
-  "durham-university": [
-   "https://www.durham.ac.uk/study/postgraduate/"
-  ],
-  "st-andrews": [
-   "https://www.st-andrews.ac.uk/subjects/"
-  ],
-  "aberdeen": [
-   "https://www.abdn.ac.uk/study/postgraduate-taught/"
-  ],
-  "reading": [
-   "https://www.reading.ac.uk/ready-to-study/study/postgraduate"
-  ],
-  "essex": [
-   "https://www.essex.ac.uk/postgraduate"
-  ],
-  "kent": [
-   "https://www.kent.ac.uk/courses/postgraduate"
-  ],
-  "heriot-watt-university": [
-   "https://www.hw.ac.uk/study/postgraduate"
-  ],
-  "strathclyde": [
-   "https://www.strath.ac.uk/courses/postgraduatetaught/"
-  ],
-  "surrey": [
-   "https://www.surrey.ac.uk/postgraduate"
-  ],
-  "lancaster-university": [
-   "https://www.lancaster.ac.uk/study/postgraduate/"
-  ],
-  "royal-holloway-university-of-london": [
-   "https://www.royalholloway.ac.uk/studying-here/postgraduate/"
-  ],
-  "brunel-university-london": [
-   "https://www.brunel.ac.uk/study/postgraduate"
-  ],
-  "soas-university-of-london": [
-   "https://www.soas.ac.uk/study/postgraduate"
-  ],
-  "birkbeck-university-of-london": [
-   "https://www.bbk.ac.uk/study/postgraduate"
-  ],
-  "hull": [
-   "https://www.hull.ac.uk/study/postgraduate"
-  ],
-  "portsmouth": [
-   "https://www.port.ac.uk/study/postgraduate"
-  ],
-  "plymouth": [
-   "https://www.plymouth.ac.uk/postgraduate"
-  ],
-  "coventry-university": [
-   "https://www.coventry.ac.uk/study-at-coventry/postgraduate-study/"
-  ],
-  "salford": [
-   "https://www.salford.ac.uk/study/postgraduate"
-  ],
-  "bangor-university": [
-   "https://www.bangor.ac.uk/postgraduate"
-  ],
-  "stirling": [
-   "https://www.stir.ac.uk/postgraduate/"
-  ],
-  "robert-gordon-university": [
-   "https://www.rgu.ac.uk/study/postgraduate"
-  ],
-  "edinburgh-napier-university": [
-   "https://www.napier.ac.uk/study-with-us/postgraduate"
-  ],
-  "goldsmiths-university-of-london": [
-   "https://www.gold.ac.uk/postgraduate/"
-  ],
-  "westminster": [
-   "https://www.westminster.ac.uk/postgraduate"
-  ],
-  "hertfordshire": [
-   "https://www.herts.ac.uk/study/postgraduate"
-  ],
-  "central-lancashire": [
-   "https://www.uclan.ac.uk/postgraduate"
-  ],
-  "northumbria-university": [
-   "https://www.northumbria.ac.uk/study-at-northumbria/postgraduate-study/"
-  ],
-  "liverpool-john-moores-university": [
-   "https://www.ljmu.ac.uk/study/postgraduate"
-  ],
-  "leeds-beckett-university": [
-   "https://www.leedsbeckett.ac.uk/postgraduate/"
-  ],
-  "sheffield-hallam-university": [
-   "https://www.shu.ac.uk/study-here/postgraduate"
-  ],
-  "birmingham-city-university": [
-   "https://www.bcu.ac.uk/postgraduate"
-  ],
-  "middlesex-university": [
-   "https://www.mdx.ac.uk/study-with-us/postgraduate"
-  ],
-  "greenwich": [
-   "https://www.gre.ac.uk/postgraduate"
-  ],
-  "ulster-university": [
-   "https://www.ulster.ac.uk/study/postgraduate"
-  ],
-  "de-montfort-university": [
-   "https://www.dmu.ac.uk/study/postgraduate-study/postgraduate-study.aspx"
-  ],
-  "oxford-brookes-university": [
-   "https://www.brookes.ac.uk/studies/postgraduate/"
-  ],
-  "brighton": [
-   "https://www.brighton.ac.uk/studying-here/postgraduate/index.aspx"
-  ],
-  "hong-kong": [
-   "https://gradsch.hku.hk/prospective_students/programmes/taught_postgraduate_programmes",
-   "https://www.gs.cuhk.edu.hk/admissions/programme",
-   "https://prog-crs.hkust.edu.hk/pgprog",
-   "https://www.polyu.edu.hk/study/pg/tpg",
-   "https://www.eduhk.hk/gradsch/"
-  ],
-  "city-university-of-hong-kong": [
-   "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes"
-  ],
-  "hong-kong-baptist-university": [
-   "https://gs.hkbu.edu.hk/programmes"
-  ],
-  "lingnan-university": [
-   "https://www.ln.edu.hk/sgs/"
-  ],
-  "sydney": [
-   "https://www.sydney.edu.au/courses/search.html?course-type=postgraduate",
-   "https://www.uts.edu.au/study/find-a-course"
-  ],
-  "unsw-sydney": [
-   "https://www.unsw.edu.au/study/postgraduate"
-  ],
-  "queensland": [
-   "https://study.uq.edu.au/study-options/programs"
-  ],
-  "adelaide": [
-   "https://www.adelaide.edu.au/degree-finder/"
-  ],
-  "western-australia": [
-   "https://www.uwa.edu.au/study/courses"
-  ],
-  "rmit-university": [
-   "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study"
-  ],
-  "wollongong": [
-   "https://coursefinder.uow.edu.au/"
-  ],
-  "curtin-university": [
-   "https://study.curtin.edu.au/"
-  ],
-  "swinburne-university-of-technology": [
-   "https://www.swinburne.edu.au/study/courses/"
-  ],
-  "flinders-university": [
-   "https://www.flinders.edu.au/study/courses"
-  ],
-  "victoria-university": [
-   "https://www.vu.edu.au/courses",
-   "https://www.uvic.ca/graduate/programs/"
-  ],
-  "bond-university": [
-   "https://bond.edu.au/programs"
-  ],
-  "national-university-of-singapore": [
-   "https://www.nus.edu.sg/education/graduate"
-  ],
-  "nanyang-technological-university": [
-   "https://www.ntu.edu.sg/education/graduate-programme"
-  ],
-  "singapore-management-university": [
-   "https://www.smu.edu.sg/programmes"
-  ],
-  "singapore-university-of-technology-and-design": [
-   "https://www.sutd.edu.sg/Education/Graduate"
-  ],
-  "singapore-institute-of-technology": [
-   "https://www.singaporetech.edu.sg/graduate-programmes"
-  ],
-  "toronto": [
-   "https://www.sgs.utoronto.ca/programs/"
-  ],
-  "columbia-university": [
-   "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs"
-  ],
-  "mcgill-university": [
-   "https://www.mcgill.ca/gradstudies/programs"
-  ],
-  "mcmaster-university": [
-   "https://www.mcmaster.ca/graduate"
-  ],
-  "waterloo": [
-   "https://uwaterloo.ca/graduate-studies-academic-calendar/"
-  ],
-  "alberta": [
-   "https://www.ualberta.ca/graduate-studies/programs"
-  ],
-  "queen-s-university": [
-   "https://www.queensu.ca/sgs/programs"
-  ],
-  "western-university": [
-   "https://www.uwo.ca/sgs/programs/"
-  ],
-  "simon-fraser-university": [
-   "https://www.sfu.ca/students/calendar/2027/spring/programs.html"
-  ],
-  "ottawa": [
-   "https://www.uottawa.ca/graduate-studies/programs-admission"
-  ],
-  "calgary": [
-   "https://grad.ucalgary.ca/future-students/explore-programs"
-  ],
-  "dalhousie-university": [
-   "https://www.dal.ca/faculty/gradstudies/programs.html"
-  ],
-  "york-university": [
-   "https://www.yorku.ca/gradstudies/programs/"
-  ],
-  "concordia-university": [
-   "https://www.concordia.ca/academics/graduate.html"
-  ],
-  "carleton-university": [
-   "https://graduate.carleton.ca/programs/"
-  ],
-  "guelph": [
-   "https://www.uoguelph.ca/graduatestudies/programs"
-  ],
-  "toronto-metropolitan-university": [
-   "https://www.torontomu.ca/graduate/programs/"
-  ],
-  "technical-university-of-munich": [
-   "https://www.tum.de/en/studies/degree-programs"
-  ],
-  "utrecht-university": [
-   "https://www.uu.nl/en/masters/masters-programmes"
-  ],
-  "amsterdam": [
-   "https://www.uva.nl/en/programmes/masters/masters.html"
-  ],
-  "vrije-universiteit-amsterdam": [
-   "https://vu.nl/en/education/master"
-  ],
-  "leiden-university": [
-   "https://www.universiteitleiden.nl/en/education/study-programmes"
-  ],
-  "delft-university-of-technology": [
-   "https://www.tudelft.nl/en/education/programmes/masters"
-  ],
-  "erasmus-university-rotterdam": [
-   "https://www.eur.nl/en/master"
-  ],
-  "groningen": [
-   "https://www.rug.nl/masters/"
-  ],
-  "wageningen-university-research": [
-   "https://www.wur.nl/en/education-programmes/master.htm"
-  ],
-  "maastricht-university": [
-   "https://www.maastrichtuniversity.nl/education/master"
-  ],
-  "twente": [
-   "https://www.utwente.nl/en/education/master/"
-  ],
-  "radboud-university": [
-   "https://www.ru.nl/en/education/masters"
-  ],
-  "ludwig-maximilian-university-of-munich": [
-   "https://www.lmu.de/en/workspace-for-students/degree-programmes/"
-  ],
-  "heidelberg-university": [
-   "https://www.uni-heidelberg.de/en/study/all-subjects"
-  ],
-  "technical-university-of-berlin": [
-   "https://www.tu.berlin/en/studying/study-programs/"
-  ],
-  "rwth-aachen-university": [
-   "https://www.rwth-aachen.de/go/id/bdz/"
-  ],
-  "karlsruhe-institute-of-technology": [
-   "https://www.kit.edu/study/degree-programmes.php"
-  ],
-  "stuttgart": [
-   "https://www.uni-stuttgart.de/en/study/programs/"
-  ],
-  "freiburg": [
-   "https://uni-freiburg.de/en/study/degree-programmes/"
-  ],
-  "bonn": [
-   "https://www.uni-bonn.de/en/studying/degree-programs"
-  ],
-  "hamburg": [
-   "https://www.uni-hamburg.de/en/studium/studiengaenge.html"
-  ],
-  "eth-zurich": [
-   "https://ethz.ch/en/studies/master.html"
-  ],
-  "epfl": [
-   "https://www.epfl.ch/education/master/programs/"
-  ],
-  "st-gallen": [
-   "https://www.unisg.ch/en/studium/master/"
-  ],
-  "zurich": [
-   "https://www.uzh.ch/en/studies/programs.html"
-  ],
-  "geneva": [
-   "https://www.unige.ch/en/studies/programs/"
-  ],
-  "ku-leuven": [
-   "https://www.kuleuven.be/programmes/master-programmes"
-  ],
-  "ghent-university": [
-   "https://www.ugent.be/en/education/degree-programmes/master"
-  ],
-  "uclouvain": [
-   "https://uclouvain.be/en/faculties/programmes"
-  ],
-  "trinity-college-dublin": [
-   "https://www.tcd.ie/courses/postgraduate/"
-  ],
-  "university-college-dublin": [
-   "https://www.ucd.ie/graduatestudies/coursefinder/"
-  ],
-  "galway": [
-   "https://www.universityofgalway.ie/courses/postgraduate/"
-  ],
-  "copenhagen": [
-   "https://www.ku.dk/english/education/graduate/"
-  ],
-  "aarhus-university": [
-   "https://www.au.dk/en/education/degree-programmes/"
-  ],
-  "technical-university-of-denmark": [
-   "https://www.dtu.dk/english/education/graduate"
-  ],
-  "stockholm-university": [
-   "https://www.su.se/english/education/study-programmes"
-  ],
-  "kth-royal-institute-of-technology": [
-   "https://www.kth.se/en/studies/master"
-  ],
-  "lund-university": [
-   "https://www.lunduniversity.lu.se/masters"
-  ],
-  "uppsala-university": [
-   "https://www.uu.se/en/study/programmes-and-courses/masters"
-  ],
-  "gothenburg": [
-   "https://www.gu.se/en/study-at-gu/our-programmes"
-  ],
-  "oslo": [
-   "https://www.uio.no/english/studies/programmes/"
-  ],
-  "norwegian-university-of-science-and-technology": [
-   "https://www.ntnu.edu/studies/allprogrammes"
-  ],
-  "helsinki": [
-   "https://www.helsinki.fi/en/admissions-and-education/masters-programmes"
-  ],
-  "aalto-university": [
-   "https://www.aalto.fi/en/study-at-aalto/masters-programmes"
-  ],
-  "bocconi-university": [
-   "https://www.unibocconi.it/en/programs/master-science"
-  ],
-  "politecnico-di-milano": [
-   "https://www.polimi.it/en/programmes/laurea-magistrale"
-  ],
-  "sapienza-university-of-rome": [
-   "https://www.uniroma1.it/en/pagina-strutturale/courses"
-  ],
-  "bologna": [
-   "https://www.unibo.it/en/study/second-cycle-degree"
-  ],
-  "padua": [
-   "https://www.unipd.it/en/masters-degrees"
-  ],
-  "ie-university": [
-   "https://www.ie.edu/graduate-studies/"
-  ],
-  "esade-business-school": [
-   "https://www.esade.edu/en/msc"
-  ],
-  "sciences-po": [
-   "https://www.sciencespo.fr/psia/academics/masters/"
-  ],
-  "hec-paris": [
-   "https://www.hec.edu/en/master-s-programs"
-  ],
-  "essec-business-school": [
-   "https://www.essec.edu/en/program/"
-  ],
-  "edhec-business-school": [
-   "https://www.edhec.edu/en/programmes"
-  ],
-  "sorbonne-university": [
-   "https://www.sorbonne-universite.fr/en/study-at-sorbonne-university/masters"
-  ],
-  "psl-university": [
-   "https://psl.eu/en/education/master"
-  ],
-  "grenoble-ecole-de-management": [
-   "https://grenoble-em.com/en/programmes"
-  ],
-  "new-york-university": [
-   "https://www.nyu.edu/admissions/graduate-admissions.html"
-  ],
-  "southern-california": [
-   "https://www.usc.edu/admission-aid/graduate/"
-  ],
-  "california-los-angeles": [
-   "https://grad.ucla.edu/programs/"
-  ],
-  "california-san-diego": [
-   "https://grad.ucsd.edu/programs/"
-  ],
-  "cornell-university": [
-   "https://gradschool.cornell.edu/academics/fields-of-study/"
-  ],
-  "pennsylvania": [
-   "https://www.upenn.edu/programs/graduate"
-  ],
-  "duke-university": [
-   "https://gradschool.duke.edu/academics/programs-degrees/"
-  ],
-  "northwestern-university": [
-   "https://www.northwestern.edu/graduate-students/"
-  ],
-  "carnegie-mellon-university": [
-   "https://www.cmu.edu/graduate/programs/"
-  ],
-  "texas-at-austin": [
-   "https://gradschool.utexas.edu/degrees-programs"
-  ],
-  "wisconsin-madison": [
-   "https://grad.wisc.edu/academics/"
-  ],
-  "illinois-urbana-champaign": [
-   "https://grad.illinois.edu/programs"
-  ],
-  "washington": [
-   "https://grad.uw.edu/programs/"
-  ],
-  "boston-university": [
-   "https://www.bu.edu/graduate/programs/"
-  ],
-  "northeastern-university": [
-   "https://www.northeastern.edu/graduate/programs/"
-  ],
-  "georgetown-university": [
-   "https://grad.georgetown.edu/programs/"
-  ],
-  "tufts-university": [
-   "https://tufts.edu/graduate-programs/"
-  ],
-  "rochester": [
-   "https://www.grad.rochester.edu/programs/"
-  ],
-  "case-western-reserve-university": [
-   "https://case.edu/gradstudies/programs/"
-  ],
-  "arizona-state-university": [
-   "https://graduate.asu.edu/programs"
-  ],
-  "pennsylvania-state-university": [
-   "https://gradschool.psu.edu/prospective-students/programs/"
-  ],
-  "purdue-university": [
-   "https://www.purdue.edu/gradschool/programs/"
-  ],
-  "maryland": [
-   "https://www.gradschool.umd.edu/programs"
-  ],
-  "rutgers-university": [
-   "https://grad.rutgers.edu/programs"
-  ],
-  "syracuse-university": [
-   "https://www.syracuse.edu/academics/graduate-programs/"
-  ],
-  "fordham-university": [
-   "https://www.fordham.edu/graduate-and-professional-study/"
-  ],
-  "illinois-institute-of-technology": [
-   "https://www.iit.edu/graduate-admissions/programs"
-  ],
-  "stevens-institute-of-technology": [
-   "https://www.stevens.edu/graduate-programs"
-  ]
- }
+  "_note": "Official postgraduate course-catalog entry pages, one per institution. Used as the first discovery candidates so that sites whose homepage does not link the catalog (or whose catalog lives on a subdomain) are still reached. Every URL here is a university-owned catalog index, not a third-party aggregator.",
+  "seeds": {
+    "leeds": [
+      "https://courses.leeds.ac.uk/"
+    ],
+    "edinburgh": [
+      "https://www.ed.ac.uk/studying/postgraduate/degrees"
+    ],
+    "king-s-college-london": [
+      "https://www.kcl.ac.uk/study/postgraduate-taught/courses"
+    ],
+    "warwick": [
+      "https://warwick.ac.uk/study/postgraduate/courses/"
+    ],
+    "southampton": [
+      "https://www.southampton.ac.uk/courses/postgraduate"
+    ],
+    "newcastle-university": [
+      "https://www.ncl.ac.uk/postgraduate/degrees/"
+    ],
+    "cambridge": [
+      "https://www.postgraduate.study.cam.ac.uk/courses"
+    ],
+    "nottingham": [
+      "https://www.nottingham.ac.uk/pgstudy/courses/"
+    ],
+    "manchester": [
+      "https://www.manchester.ac.uk/study/masters/courses/list/"
+    ],
+    "birmingham": [
+      "https://www.birmingham.ac.uk/study/postgraduate/taught"
+    ],
+    "sheffield": [
+      "https://www.sheffield.ac.uk/postgrad/taught/courses"
+    ],
+    "bristol": [
+      "https://www.bristol.ac.uk/study/postgraduate/taught/"
+    ],
+    "york": [
+      "https://www.york.ac.uk/study/postgraduate-taught/courses/"
+    ],
+    "liverpool": [
+      "https://www.liverpool.ac.uk/study/postgraduate-taught/courses/"
+    ],
+    "queen-mary-university-of-london": [
+      "https://www.qmul.ac.uk/postgraduate/taught/courses/"
+    ],
+    "durham-university": [
+      "https://www.durham.ac.uk/study/postgraduate/"
+    ],
+    "st-andrews": [
+      "https://www.st-andrews.ac.uk/subjects/"
+    ],
+    "aberdeen": [
+      "https://www.abdn.ac.uk/study/postgraduate-taught/"
+    ],
+    "reading": [
+      "https://www.reading.ac.uk/ready-to-study/study/postgraduate"
+    ],
+    "essex": [
+      "https://www.essex.ac.uk/postgraduate"
+    ],
+    "kent": [
+      "https://www.kent.ac.uk/courses/postgraduate"
+    ],
+    "heriot-watt-university": [
+      "https://www.hw.ac.uk/study/postgraduate"
+    ],
+    "strathclyde": [
+      "https://www.strath.ac.uk/courses/postgraduatetaught/"
+    ],
+    "surrey": [
+      "https://www.surrey.ac.uk/postgraduate"
+    ],
+    "lancaster-university": [
+      "https://www.lancaster.ac.uk/study/postgraduate/"
+    ],
+    "royal-holloway-university-of-london": [
+      "https://www.royalholloway.ac.uk/studying-here/postgraduate/"
+    ],
+    "brunel-university-london": [
+      "https://www.brunel.ac.uk/study/postgraduate"
+    ],
+    "soas-university-of-london": [
+      "https://www.soas.ac.uk/study/postgraduate"
+    ],
+    "birkbeck-university-of-london": [
+      "https://www.bbk.ac.uk/study/postgraduate"
+    ],
+    "hull": [
+      "https://www.hull.ac.uk/study/postgraduate"
+    ],
+    "portsmouth": [
+      "https://www.port.ac.uk/study/postgraduate"
+    ],
+    "plymouth": [
+      "https://www.plymouth.ac.uk/postgraduate"
+    ],
+    "coventry-university": [
+      "https://www.coventry.ac.uk/study-at-coventry/postgraduate-study/"
+    ],
+    "salford": [
+      "https://www.salford.ac.uk/study/postgraduate"
+    ],
+    "bangor-university": [
+      "https://www.bangor.ac.uk/postgraduate"
+    ],
+    "stirling": [
+      "https://www.stir.ac.uk/postgraduate/"
+    ],
+    "robert-gordon-university": [
+      "https://www.rgu.ac.uk/study/postgraduate"
+    ],
+    "edinburgh-napier-university": [
+      "https://www.napier.ac.uk/study-with-us/postgraduate"
+    ],
+    "goldsmiths-university-of-london": [
+      "https://www.gold.ac.uk/postgraduate/"
+    ],
+    "westminster": [
+      "https://www.westminster.ac.uk/postgraduate"
+    ],
+    "hertfordshire": [
+      "https://www.herts.ac.uk/study/postgraduate"
+    ],
+    "central-lancashire": [
+      "https://www.uclan.ac.uk/postgraduate"
+    ],
+    "northumbria-university": [
+      "https://www.northumbria.ac.uk/study-at-northumbria/postgraduate-study/"
+    ],
+    "liverpool-john-moores-university": [
+      "https://www.ljmu.ac.uk/study/postgraduate"
+    ],
+    "leeds-beckett-university": [
+      "https://www.leedsbeckett.ac.uk/postgraduate/"
+    ],
+    "sheffield-hallam-university": [
+      "https://www.shu.ac.uk/study-here/postgraduate"
+    ],
+    "birmingham-city-university": [
+      "https://www.bcu.ac.uk/postgraduate"
+    ],
+    "middlesex-university": [
+      "https://www.mdx.ac.uk/study-with-us/postgraduate"
+    ],
+    "greenwich": [
+      "https://www.gre.ac.uk/postgraduate"
+    ],
+    "ulster-university": [
+      "https://www.ulster.ac.uk/study/postgraduate"
+    ],
+    "de-montfort-university": [
+      "https://www.dmu.ac.uk/study/postgraduate-study/postgraduate-study.aspx"
+    ],
+    "oxford-brookes-university": [
+      "https://www.brookes.ac.uk/studies/postgraduate/"
+    ],
+    "brighton": [
+      "https://www.brighton.ac.uk/studying-here/postgraduate/index.aspx"
+    ],
+    "hong-kong": [
+      "https://gradsch.hku.hk/prospective_students/programmes/taught_postgraduate_programmes",
+      "https://www.gs.cuhk.edu.hk/admissions/programme",
+      "https://prog-crs.hkust.edu.hk/pgprog",
+      "https://www.polyu.edu.hk/study/pg/tpg",
+      "https://www.eduhk.hk/gradsch/"
+    ],
+    "city-university-of-hong-kong": [
+      "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes"
+    ],
+    "hong-kong-baptist-university": [
+      "https://gs.hkbu.edu.hk/programmes"
+    ],
+    "lingnan-university": [
+      "https://www.ln.edu.hk/sgs/"
+    ],
+    "sydney": [
+      "https://www.sydney.edu.au/courses/search.html?course-type=postgraduate",
+      "https://www.uts.edu.au/study/find-a-course"
+    ],
+    "unsw-sydney": [
+      "https://www.unsw.edu.au/study/postgraduate"
+    ],
+    "queensland": [
+      "https://study.uq.edu.au/study-options/programs"
+    ],
+    "adelaide": [
+      "https://www.adelaide.edu.au/degree-finder/"
+    ],
+    "western-australia": [
+      "https://www.uwa.edu.au/study/courses"
+    ],
+    "rmit-university": [
+      "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study"
+    ],
+    "wollongong": [
+      "https://coursefinder.uow.edu.au/"
+    ],
+    "curtin-university": [
+      "https://study.curtin.edu.au/"
+    ],
+    "swinburne-university-of-technology": [
+      "https://www.swinburne.edu.au/study/courses/"
+    ],
+    "flinders-university": [
+      "https://www.flinders.edu.au/study/courses"
+    ],
+    "victoria-university": [
+      "https://www.vu.edu.au/courses",
+      "https://www.uvic.ca/graduate/programs/"
+    ],
+    "bond-university": [
+      "https://bond.edu.au/programs"
+    ],
+    "national-university-of-singapore": [
+      "https://www.nus.edu.sg/education/graduate"
+    ],
+    "nanyang-technological-university": [
+      "https://www.ntu.edu.sg/education/graduate-programme"
+    ],
+    "singapore-management-university": [
+      "https://www.smu.edu.sg/programmes"
+    ],
+    "singapore-university-of-technology-and-design": [
+      "https://www.sutd.edu.sg/Education/Graduate"
+    ],
+    "singapore-institute-of-technology": [
+      "https://www.singaporetech.edu.sg/graduate-programmes"
+    ],
+    "toronto": [
+      "https://www.sgs.utoronto.ca/programs/"
+    ],
+    "columbia-university": [
+      "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs"
+    ],
+    "mcgill-university": [
+      "https://www.mcgill.ca/gradstudies/programs"
+    ],
+    "mcmaster-university": [
+      "https://www.mcmaster.ca/graduate"
+    ],
+    "waterloo": [
+      "https://uwaterloo.ca/graduate-studies-academic-calendar/"
+    ],
+    "alberta": [
+      "https://www.ualberta.ca/graduate-studies/programs"
+    ],
+    "queen-s-university": [
+      "https://www.queensu.ca/sgs/programs"
+    ],
+    "western-university": [
+      "https://www.uwo.ca/sgs/programs/"
+    ],
+    "simon-fraser-university": [
+      "https://www.sfu.ca/students/calendar/2027/spring/programs.html"
+    ],
+    "ottawa": [
+      "https://www.uottawa.ca/graduate-studies/programs-admission"
+    ],
+    "calgary": [
+      "https://grad.ucalgary.ca/future-students/explore-programs"
+    ],
+    "dalhousie-university": [
+      "https://www.dal.ca/faculty/gradstudies/programs.html"
+    ],
+    "york-university": [
+      "https://www.yorku.ca/gradstudies/programs/"
+    ],
+    "concordia-university": [
+      "https://www.concordia.ca/academics/graduate.html"
+    ],
+    "carleton-university": [
+      "https://graduate.carleton.ca/programs/"
+    ],
+    "guelph": [
+      "https://www.uoguelph.ca/graduatestudies/programs"
+    ],
+    "toronto-metropolitan-university": [
+      "https://www.torontomu.ca/graduate/programs/"
+    ],
+    "technical-university-of-munich": [
+      "https://www.tum.de/en/studies/degree-programs"
+    ],
+    "utrecht-university": [
+      "https://www.uu.nl/en/masters/masters-programmes"
+    ],
+    "amsterdam": [
+      "https://www.uva.nl/en/programmes/masters/masters.html"
+    ],
+    "vrije-universiteit-amsterdam": [
+      "https://vu.nl/en/education/master"
+    ],
+    "leiden-university": [
+      "https://www.universiteitleiden.nl/en/education/study-programmes"
+    ],
+    "delft-university-of-technology": [
+      "https://www.tudelft.nl/en/education/programmes/masters"
+    ],
+    "erasmus-university-rotterdam": [
+      "https://www.eur.nl/en/master"
+    ],
+    "groningen": [
+      "https://www.rug.nl/masters/"
+    ],
+    "wageningen-university-research": [
+      "https://www.wur.nl/en/education-programmes/master.htm"
+    ],
+    "maastricht-university": [
+      "https://www.maastrichtuniversity.nl/education/master"
+    ],
+    "twente": [
+      "https://www.utwente.nl/en/education/master/"
+    ],
+    "radboud-university": [
+      "https://www.ru.nl/en/education/masters"
+    ],
+    "ludwig-maximilian-university-of-munich": [
+      "https://www.lmu.de/en/workspace-for-students/degree-programmes/"
+    ],
+    "heidelberg-university": [
+      "https://www.uni-heidelberg.de/en/study/all-subjects"
+    ],
+    "technical-university-of-berlin": [
+      "https://www.tu.berlin/en/studying/study-programs/"
+    ],
+    "rwth-aachen-university": [
+      "https://www.rwth-aachen.de/go/id/bdz/"
+    ],
+    "karlsruhe-institute-of-technology": [
+      "https://www.kit.edu/study/degree-programmes.php"
+    ],
+    "stuttgart": [
+      "https://www.uni-stuttgart.de/en/study/programs/"
+    ],
+    "freiburg": [
+      "https://uni-freiburg.de/en/study/degree-programmes/"
+    ],
+    "bonn": [
+      "https://www.uni-bonn.de/en/studying/degree-programs"
+    ],
+    "hamburg": [
+      "https://www.uni-hamburg.de/en/studium/studiengaenge.html"
+    ],
+    "eth-zurich": [
+      "https://ethz.ch/en/studies/master.html"
+    ],
+    "epfl": [
+      "https://www.epfl.ch/education/master/programs/"
+    ],
+    "st-gallen": [
+      "https://www.unisg.ch/en/studium/master/"
+    ],
+    "zurich": [
+      "https://www.uzh.ch/en/studies/programs.html"
+    ],
+    "geneva": [
+      "https://www.unige.ch/en/studies/programs/"
+    ],
+    "ku-leuven": [
+      "https://www.kuleuven.be/programmes/master-programmes"
+    ],
+    "ghent-university": [
+      "https://www.ugent.be/en/education/degree-programmes/master"
+    ],
+    "uclouvain": [
+      "https://uclouvain.be/en/faculties/programmes"
+    ],
+    "trinity-college-dublin": [
+      "https://www.tcd.ie/courses/postgraduate/"
+    ],
+    "university-college-dublin": [
+      "https://www.ucd.ie/graduatestudies/coursefinder/"
+    ],
+    "galway": [
+      "https://www.universityofgalway.ie/courses/postgraduate/"
+    ],
+    "copenhagen": [
+      "https://www.ku.dk/english/education/graduate/"
+    ],
+    "aarhus-university": [
+      "https://www.au.dk/en/education/degree-programmes/"
+    ],
+    "technical-university-of-denmark": [
+      "https://www.dtu.dk/english/education/graduate"
+    ],
+    "stockholm-university": [
+      "https://www.su.se/english/education/study-programmes"
+    ],
+    "kth-royal-institute-of-technology": [
+      "https://www.kth.se/en/studies/master"
+    ],
+    "lund-university": [
+      "https://www.lunduniversity.lu.se/masters"
+    ],
+    "uppsala-university": [
+      "https://www.uu.se/en/study/programmes-and-courses/masters"
+    ],
+    "gothenburg": [
+      "https://www.gu.se/en/study-at-gu/our-programmes"
+    ],
+    "oslo": [
+      "https://www.uio.no/english/studies/programmes/"
+    ],
+    "norwegian-university-of-science-and-technology": [
+      "https://www.ntnu.edu/studies/allprogrammes"
+    ],
+    "helsinki": [
+      "https://www.helsinki.fi/en/admissions-and-education/masters-programmes"
+    ],
+    "aalto-university": [
+      "https://www.aalto.fi/en/study-at-aalto/masters-programmes"
+    ],
+    "bocconi-university": [
+      "https://www.unibocconi.it/en/programs/master-science"
+    ],
+    "politecnico-di-milano": [
+      "https://www.polimi.it/en/programmes/laurea-magistrale"
+    ],
+    "sapienza-university-of-rome": [
+      "https://www.uniroma1.it/en/pagina-strutturale/courses"
+    ],
+    "bologna": [
+      "https://www.unibo.it/en/study/second-cycle-degree"
+    ],
+    "padua": [
+      "https://www.unipd.it/en/masters-degrees"
+    ],
+    "ie-university": [
+      "https://www.ie.edu/graduate-studies/"
+    ],
+    "esade-business-school": [
+      "https://www.esade.edu/en/msc"
+    ],
+    "sciences-po": [
+      "https://www.sciencespo.fr/psia/academics/masters/"
+    ],
+    "hec-paris": [
+      "https://www.hec.edu/en/master-s-programs"
+    ],
+    "essec-business-school": [
+      "https://www.essec.edu/en/program/"
+    ],
+    "edhec-business-school": [
+      "https://www.edhec.edu/en/programmes"
+    ],
+    "sorbonne-university": [
+      "https://www.sorbonne-universite.fr/en/study-at-sorbonne-university/masters"
+    ],
+    "psl-university": [
+      "https://psl.eu/en/education/master"
+    ],
+    "grenoble-ecole-de-management": [
+      "https://grenoble-em.com/en/programmes"
+    ],
+    "new-york-university": [
+      "https://www.nyu.edu/admissions/graduate-admissions.html"
+    ],
+    "southern-california": [
+      "https://www.usc.edu/admission-aid/graduate/"
+    ],
+    "california-los-angeles": [
+      "https://grad.ucla.edu/programs/"
+    ],
+    "california-san-diego": [
+      "https://grad.ucsd.edu/programs/"
+    ],
+    "cornell-university": [
+      "https://gradschool.cornell.edu/academics/fields-of-study/"
+    ],
+    "pennsylvania": [
+      "https://www.upenn.edu/programs/graduate"
+    ],
+    "duke-university": [
+      "https://gradschool.duke.edu/academics/programs-degrees/"
+    ],
+    "northwestern-university": [
+      "https://www.northwestern.edu/graduate-students/"
+    ],
+    "carnegie-mellon-university": [
+      "https://www.cmu.edu/graduate/programs/"
+    ],
+    "texas-at-austin": [
+      "https://gradschool.utexas.edu/degrees-programs"
+    ],
+    "wisconsin-madison": [
+      "https://grad.wisc.edu/academics/"
+    ],
+    "illinois-urbana-champaign": [
+      "https://grad.illinois.edu/programs"
+    ],
+    "washington": [
+      "https://grad.uw.edu/programs/"
+    ],
+    "boston-university": [
+      "https://www.bu.edu/graduate/programs/"
+    ],
+    "northeastern-university": [
+      "https://www.northeastern.edu/graduate/programs/"
+    ],
+    "georgetown-university": [
+      "https://grad.georgetown.edu/programs/"
+    ],
+    "tufts-university": [
+      "https://tufts.edu/graduate-programs/"
+    ],
+    "rochester": [
+      "https://www.grad.rochester.edu/programs/"
+    ],
+    "case-western-reserve-university": [
+      "https://case.edu/gradstudies/programs/"
+    ],
+    "arizona-state-university": [
+      "https://graduate.asu.edu/programs"
+    ],
+    "pennsylvania-state-university": [
+      "https://gradschool.psu.edu/prospective-students/programs/"
+    ],
+    "purdue-university": [
+      "https://www.purdue.edu/gradschool/programs/"
+    ],
+    "maryland": [
+      "https://www.gradschool.umd.edu/programs"
+    ],
+    "rutgers-university": [
+      "https://grad.rutgers.edu/programs"
+    ],
+    "syracuse-university": [
+      "https://www.syracuse.edu/academics/graduate-programs/"
+    ],
+    "fordham-university": [
+      "https://www.fordham.edu/graduate-and-professional-study/"
+    ],
+    "illinois-institute-of-technology": [
+      "https://www.iit.edu/graduate-admissions/programs"
+    ],
+    "stevens-institute-of-technology": [
+      "https://www.stevens.edu/graduate-programs"
+    ],
+    "bournemouth": [
+      "https://www.bournemouth.ac.uk/study/courses/postgraduate"
+    ],
+    "derby": [
+      "https://www.derby.ac.uk/postgraduate/"
+    ],
+    "lincoln": [
+      "https://www.lincoln.ac.uk/courses/postgraduate/"
+    ],
+    "keele": [
+      "https://www.keele.ac.uk/study/postgraduate/"
+    ],
+    "bradford": [
+      "https://www.bradford.ac.uk/postgraduate/"
+    ],
+    "huddersfield": [
+      "https://www.hud.ac.uk/postgraduate/"
+    ],
+    "teesside": [
+      "https://www.tees.ac.uk/postgraduate/"
+    ],
+    "sunderland": [
+      "https://www.sunderland.ac.uk/study/postgraduate/"
+    ],
+    "wolverhampton": [
+      "https://www.wlv.ac.uk/study/postgraduate/"
+    ],
+    "staffordshire": [
+      "https://www.staffs.ac.uk/study/postgraduate"
+    ],
+    "anglia-ruskin": [
+      "https://www.aru.ac.uk/study/postgraduate"
+    ],
+    "bedfordshire": [
+      "https://www.beds.ac.uk/postgraduate/"
+    ],
+    "northampton": [
+      "https://www.northampton.ac.uk/study/postgraduate/"
+    ],
+    "cardiff-metropolitan": [
+      "https://www.cardiffmet.ac.uk/postgraduate/"
+    ],
+    "queen-margaret-university": [
+      "https://www.qmu.ac.uk/study-here/postgraduate/"
+    ],
+    "abertay-university": [
+      "https://www.abertay.ac.uk/study/postgraduate/"
+    ],
+    "west-of-scotland": [
+      "https://www.uws.ac.uk/postgraduate/"
+    ],
+    "gloucestershire": [
+      "https://www.glos.ac.uk/study/postgraduate/"
+    ],
+    "chichester": [
+      "https://www.chi.ac.uk/postgraduate/"
+    ],
+    "winchester": [
+      "https://www.winchester.ac.uk/study/postgraduate/"
+    ]
+  }
 }
