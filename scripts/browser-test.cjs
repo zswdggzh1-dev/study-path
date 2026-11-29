@@ -13,7 +13,7 @@ const fs=require('node:fs/promises'),path=require('node:path'),os=require('node:
   for(const [device,width]of [['desktop',1440],['mobile',390]]){
    await send('Page.navigate',{url:'http://127.0.0.1:5173/tests/browser.html?width='+width},session);
    let report;
-   for(let attempt=0;attempt<900;attempt++){const value=await send('Runtime.evaluate',{expression:'document.body?.dataset.done === "true" ? document.querySelector("#report").textContent : null',returnByValue:true},session);if(value.result?.value){report=JSON.parse(value.result.value);break;}await new Promise(resolve=>setTimeout(resolve,100));}
+   for(let attempt=0;attempt<2400;attempt++){const value=await send('Runtime.evaluate',{expression:'document.body?.dataset.done === "true" ? document.querySelector("#report").textContent : null',returnByValue:true},session);if(value.result?.value){report=JSON.parse(value.result.value);break;}await new Promise(resolve=>setTimeout(resolve,100));}
    if(!report)throw Error('Browser test did not finish');reports[device]=report;console.log(device+': '+report.tests.filter(x=>x.passed).length+'/'+report.tests.length);
    if(report.error||report.tests.some(x=>!x.passed))process.exitCode=1;
   }

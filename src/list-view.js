@@ -7,7 +7,7 @@ function render(mode='mine'){
  const I=root.I18n,t=(k,p)=>escape(I.t(k,p)),L=root.InstitutionLists,policies=L.policies;
  const name=p=>I.locale==='en'?p.nameEn:p.nameZh;
  const link=p=>'<a class="button secondary" target="_blank" rel="noopener noreferrer" href="'+escape(p.url)+'">'+t('list.official')+' ↗</a>';
- const policyCard=p=>'<article class="panel"><h2>'+escape(name(p))+'</h2><p>'+escape(I.locale==='en'?p.scopeEn:p.scopeZh)+'</p><p class="hint">'+t('list.checked',{date:p.checkedAt})+'</p><div class="actions">'+link(p)+(p.policyUrl?'<a class="text-link" target="_blank" rel="noopener noreferrer" href="'+escape(p.policyUrl)+'">'+t('list.policy')+' ↗</a>':'')+'</div></article>';
+ const policyCard=p=>'<article class="panel"><h2>'+escape(name(p))+'</h2>'+(p.rows.length?'':'<p class="hint">'+t('list.pending')+'</p>')+'<p>'+escape(I.locale==='en'?p.scopeEn:p.scopeZh)+'</p><p class="hint">'+t('list.checked',{date:p.checkedAt})+'</p><div class="actions">'+link(p)+(p.policyUrl?'<a class="text-link" target="_blank" rel="noopener noreferrer" href="'+escape(p.policyUrl)+'">'+t('list.policy')+' ↗</a>':'')+'</div></article>';
  const tabs='<div class="list-tabs">'+['mine','target','sources'].map(id=>'<a class="button '+(mode===id?'primary':'secondary')+'" href="#/list/'+id+'" '+(mode===id?'aria-current="page"':'')+'>'+t('list.tab.'+id)+'</a>').join('')+'</div>';
  let content='';
  if(mode==='sources')content=policies.map(policyCard).join('');
@@ -20,7 +20,7 @@ function render(mode='mine'){
   content+='<section aria-live="polite">'+(results.length?results.map(({policy:p,row})=>'<article class="panel"><h2>'+escape(name(p))+'</h2><strong>'+t(row?'list.listed':'list.notJudged')+'</strong>'+(row?'<p>'+escape(row.nameZh)+' / '+escape(row.nameEn)+'</p><p>'+t('list.grades',{a:row.grade21,b:row.grade22})+'</p>':'')+'<p>'+escape(I.locale==='en'?p.scopeEn:p.scopeZh)+'</p><p class="hint">'+t('list.partial')+'</p><p class="hint">'+t('list.checked',{date:p.checkedAt})+'</p>'+link(p)+'</article>').join(''):'<div class="panel"><p>'+t('list.notCovered')+'</p></div>')+'</section>';
  }
  }
- return '<section class="page-head"><div><h1>'+t('list.title')+'</h1><p>'+t('list.intro')+'</p></div></section>'+tabs+'<p class="hint">'+t('list.coverage',{policies:policies.length,rows:policies.reduce((n,p)=>n+p.rows.length,0)})+'</p>'+content;
+ return '<section class="page-head"><div><h1>'+t('list.title')+'</h1><p>'+t('list.intro')+'</p></div></section>'+tabs+'<p class="hint">'+t('list.coverage',{policies:policies.filter(p=>p.rows.length).length,rows:policies.reduce((n,p)=>n+p.rows.length,0)})+(policies.length>policies.filter(p=>p.rows.length).length?' '+t('list.entryOnly',{count:policies.filter(p=>!p.rows.length).length}):'')+'</p>'+content;
 }
 document.addEventListener('submit',event=>{if(event.target.id!=='list-query')return;event.preventDefault();const data=new FormData(event.target);query={school:String(data.get('school')||'').trim(),target:String(data.get('target')||'').trim()};try{sessionStorage.setItem('study-path.list-query',JSON.stringify(query));}catch{}document.querySelector('#main').innerHTML=render(location.hash.split('/')[2]||'mine');root.I18n.apply();});
 root.InstitutionListView={render};

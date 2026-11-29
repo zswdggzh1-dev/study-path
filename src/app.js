@@ -301,12 +301,41 @@ const INSTITUTION_ZH = {
   'University of British Columbia':'不列颠哥伦比亚大学',
   'Technical University of Munich':'慕尼黑工业大学',
   'Utrecht University':'乌得勒支大学',
-  'Sciences Po':'巴黎政治学院'
+  'Sciences Po':'巴黎政治学院',
+  'University of Sussex':'萨塞克斯大学',
+  'University of Exeter':'埃克塞特大学',
+  'University of York':'约克大学',
+  'Swansea University':'斯旺西大学',
+  'Lancaster University':'兰卡斯特大学',
+  'University of Birmingham':'伯明翰大学',
+  'Loughborough University':'拉夫堡大学',
+  'University of Manchester':'曼彻斯特大学',
+  'University of Sheffield':'谢菲尔德大学',
+  'Aston University':'阿斯顿大学',
+  'London School of Economics':'伦敦政治经济学院',
+  'University of Surrey':'萨里大学',
+  'Royal Holloway, University of London':'伦敦大学皇家霍洛威学院',
+  'University of Bristol':'布里斯托大学',
+  'Brunel University London':'布鲁内尔大学',
+  'Newcastle University':'纽卡斯尔大学',
+  'Heriot-Watt University':'赫瑞-瓦特大学',
+  'University of Warwick':'华威大学',
+  'University of Leeds':'利兹大学',
+  'Birkbeck, University of London':'伦敦大学伯贝克学院',
+  'University of St Andrews':'圣安德鲁斯大学',
+  'University of Aberdeen':'阿伯丁大学',
+  'Swinburne University of Technology':'斯威本科技大学',
+  'Lingnan University':'岭南大学',
+  'The University of Sydney':'悉尼大学',
+  'University of Sydney':'悉尼大学',
+  'University of Nottingham':'诺丁汉大学',
+  'King\'s College London':'伦敦国王学院',
+  'University of Hull':'赫尔大学'
 };
 
 /* ADAPTATION: the current catalog has no institutionZh field; the mapping above
-   covers all 13 institutions. Chinese names are hidden in English locale so the
-   bilingual regression scan stays clean. */
+   covers every institution in the catalog. Chinese names are hidden in English
+   locale so the bilingual regression scan stays clean. */
 function displayInstitution(p) {
   const translated = p.institutionZh || INSTITUTION_ZH[p.institution];
   const zh = I18n.locale === 'zh-CN' && translated
