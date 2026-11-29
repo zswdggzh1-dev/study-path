@@ -22,3 +22,8 @@ private/
 *.zip
 
 .local-patch-backups/
+
+# Collection: raw HTTP cache is a local speed-up, not source
+data/collection/cache/
+# Derived intermediate (regenerated from details.jsonl by build-catalog.cjs)
+data/collection/catalog-additions.json

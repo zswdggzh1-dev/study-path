@@ -77,6 +77,21 @@ function evaluate(p,u){
  const hardStatus=hard.some(c=>c.status==='unmet')?'unmet':hard.some(c=>c.status==='unknown')?'unknown':'met';
  return {program:p,checks,status,hard,hardStatus,preferences,preferenceScore:preferences.filter(c=>c.status==='met').length,budget};
 }
-function recommend(programs,u){const states={met:0,unknown:1,na:2,unmet:3};return programs.filter(p=>p.degree===u.degree&&(!u.countries?.length||u.countries.includes(p.country))&&(!u.directions?.length||p.directions.some(d=>u.directions.includes(d)))&&(u.entryYear==='any'||!u.entryYear||p.entryYear===null||String(p.entryYear)===u.entryYear)).map(p=>evaluate(p,u)).sort((a,b)=>states[a.hardStatus]-states[b.hardStatus]||states[a.status]-states[b.status]||b.preferenceScore-a.preferenceScore||a.program.id.localeCompare(b.program.id));}
+/* Ties keep their rank but rotate across institutions, otherwise alphabetical IDs
+   (prefixed by institution slug) fill whole pages with a single university. */
+function interleave(ranked){
+ const out=[],key=r=>r.hardStatus+'|'+r.status+'|'+r.preferenceScore;
+ let i=0;
+ while(i<ranked.length){
+  let j=i+1;while(j<ranked.length&&key(ranked[j])===key(ranked[i]))j++;
+  const buckets=new Map();
+  for(let k=i;k<j;k++){const name=ranked[k].program.institution;if(!buckets.has(name))buckets.set(name,[]);buckets.get(name).push(ranked[k]);}
+  const queues=[...buckets.values()];
+  let moved=true;while(moved){moved=false;for(const q of queues)if(q.length){out.push(q.shift());moved=true;}}
+  i=j;
+ }
+ return out;
+}
+function recommend(programs,u){const states={met:0,unknown:1,na:2,unmet:3};const ranked=programs.filter(p=>p.degree===u.degree&&(!u.countries?.length||u.countries.includes(p.country))&&(!u.directions?.length||p.directions.some(d=>u.directions.includes(d)))&&(u.entryYear==='any'||!u.entryYear||p.entryYear===null||String(p.entryYear)===u.entryYear)).map(p=>evaluate(p,u)).sort((a,b)=>states[a.hardStatus]-states[b.hardStatus]||states[a.status]-states[b.status]||b.preferenceScore-a.preferenceScore||a.program.id.localeCompare(b.program.id));return interleave(ranked);}
 root.MatchEngine={evaluate,recommend,knownNumber:known};
 })(globalThis);
