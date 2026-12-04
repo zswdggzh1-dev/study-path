@@ -241,15 +241,11 @@ const verified=p=>'<span class="badge '+(p.verification==='reviewed'?'source':'u
 function officialLink(p){const url=p.sources?.[0]?.url;return R.safeUrl(url)?'<a class="button secondary" href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+txt('common.official')+' ↗</a>':'';}
 function actions(p){return '<div class="actions card-actions">'+link('common.detail','#/project/'+p.id,'button secondary')+btn(state.saved.includes(p.id)?'common.unsave':'common.save','save',p.id,'aria-pressed="'+state.saved.includes(p.id)+'"')+btn(state.compare.includes(p.id)?'common.uncompare':'common.compare','compare',p.id,'aria-pressed="'+state.compare.includes(p.id)+'"')+'</div>';}
 function home() {
-  return '<section class="simple-home" aria-label="' +
-    txt('nav.home') + '"><div class="actions">' +
+  return '<section class="minimal-home"><div class="home-content"><p class="home-tagline">' + txt('home.tagline') + '</p><div class="actions">' +
     link('home.start','#/wizard','button primary') +
-    link('home.browse','#/results','button secondary') +
-    '</div></section>';
+    link('glass.browse','#/results','button secondary') +
+    '</div></div></section>';
 }
-
-
-
 function kv(label,value){return '<div class="kv"><dt>'+txt(label)+'</dt><dd>'+value+'</dd></div>';}
 
 function wizard() {
@@ -284,24 +280,191 @@ function wizard() {
 }
 function explain(check){const params={...check.params};if(check.key.startsWith('course:')){params.course=t('course.'+params.course);params.state=t('course.'+params.state);}return txt(check.message,params);}
 function checkList(list){return '<ul class="check-list">'+list.map(check=>'<li><div class="check-heading"><strong>'+txt(check.key.startsWith('course:')?'check.courses':'check.'+check.key)+'</strong>'+badge(check.status)+'</div><p>'+explain(check)+'</p></li>').join('')+'</ul>';}
-function programCard(r){const p=r.program;return '<article class="panel program-card"><div class="program-top"><div><div class="badge-row">'+verified(p)+badge(r.status)+'</div><p class="institution" lang="en">'+e(p.institution)+'</p><h2><a href="#/project/'+e(p.id)+'" lang="en">'+e(p.name)+'</a></h2><div class="program-facts"><span>'+e(countryName(p.country))+' / '+e(p.city||t('common.unknown'))+'</span><span>'+duration(p)+'</span><span>'+money(p)+'</span></div></div><div class="program-score"><strong>'+r.preferenceScore+'</strong><span>'+txt('results.preferences',{count:r.preferenceScore})+'</span></div></div><p class="program-summary">'+c(p.summary)+'</p><p class="hint">'+txt('results.reason')+'</p><div class="status-summary">'+['met','unmet','unknown','na'].map(status=>'<span class="status-cell '+status+'"><strong>'+r.checks.filter(x=>x.status===status).length+'</strong>'+txt(statusKey(status))+'</span>').join('')+'</div>'+(r.hard.length?'<div class="constraint-line">'+txt('check.hard')+' '+badge(r.hardStatus)+'</div>':'')+'<details class="reasons"><summary>'+txt('detail.checks')+'</summary>'+checkList(r.checks)+(r.hard.length?'<h3>'+txt('check.hard')+'</h3>'+checkList(r.hard):'')+(r.preferences.length?'<h3>'+txt('check.preferences')+'</h3>'+checkList(r.preferences):'')+'</details><p class="risk">'+txt('results.risk')+'</p>'+actions(p)+'</article>';}
-function results(){
- const list=matches().filter(r=>(countryFilter==='all'||r.program.country===countryFilter)&&(subjectFilter==='all'||R.taxonomy.find(g=>g.id===subjectFilter)?.directions.some(id=>r.program.directions.includes(id))));
- const shown=list.filter(r=>(filter==='all'||filter==='candidate'&&r.status!=='unmet'&&r.hardStatus!=='unmet'||filter==='unmet'&&r.status==='unmet'||filter==='hard'&&r.hardStatus==='unmet')&&(!search||(r.program.institution+' '+r.program.name+' '+r.program.city+' '+countryName(r.program.country)+' '+r.program.directions.map(id=>t('dir.'+id)).join(' ')).toLowerCase().includes(search.toLowerCase())));
- const pages=Math.max(1,Math.ceil(shown.length/12));resultPage=Math.max(1,Math.min(resultPage,pages));const visible=shown.slice((resultPage-1)*12,resultPage*12);
- return head('results.title','results.intro',link('common.edit','#/wizard','button secondary'))+'<div class="stats-grid">'+[['results.scope',list.length],['results.unmet',list.filter(r=>r.status==='unmet').length],['results.pending',list.filter(r=>r.status==='unknown').length],['results.hard',list.filter(r=>r.hardStatus==='unmet').length]].map(([key,n])=>'<div class="stat"><span>'+txt(key)+'</span><strong>'+n+'</strong></div>').join('')+'</div><div class="quick-filters"><label class="field">'+txt('filter.country')+'<select id="result-country">'+option('all',t('common.any'),countryFilter)+R.countries.map(c=>option(c.id,I.content(c.name),countryFilter)).join('')+'</select></label><label class="field">'+txt('filter.subject')+'<select id="result-subject">'+option('all',t('common.any'),subjectFilter)+R.taxonomy.map(g=>option(g.id,t('group.'+g.id),subjectFilter)).join('')+'</select></label>'+btn('filter.reset','reset-filters')+'</div><div class="toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="result-search" value="'+e(search)+'" placeholder="'+txt('results.search')+'" aria-label="'+txt('results.search')+'"></label><select id="result-filter" aria-label="'+txt('results.filter')+'">'+['all','candidate','unmet','hard'].map(key=>option(key,t('filter.'+key),filter)).join('')+'</select></div><div class="result-caption"><span>'+txt('results.count',{shown:shown.length,total:list.length})+'</span><span>'+txt('results.sort')+'</span></div>'+(shown.length?visible.map(programCard).join('')+'<div class="pagination">'+btn('common.previous','page-previous',null,resultPage<=1?'disabled':'')+'<span>'+txt('results.page',{page:resultPage,pages,total:shown.length})+'</span>'+btn('common.next','page-next',null,resultPage>=pages?'disabled':'')+'</div>':empty('results.empty',state.profile.degree==='master'?'results.emptyText':'results.future','common.edit','#/wizard')+'<div class="actions">'+btn('filter.reset','reset-filters')+'</div>');
+
+// GLASS_RESULTS_V1
+
+const INSTITUTION_ZH = {
+  'University of Bath':'巴斯大学',
+  'University of Glasgow':'格拉斯哥大学',
+  'University of Southampton':'南安普顿大学',
+  'The University of Hong Kong':'香港大学',
+  'University of Hong Kong':'香港大学',
+  'The Hong Kong University of Science and Technology':'香港科技大学',
+  'Hong Kong University of Science and Technology':'香港科技大学',
+  'The University of Melbourne':'墨尔本大学',
+  'University of Melbourne':'墨尔本大学',
+  'UNSW Sydney':'新南威尔士大学',
+  'UNSW':'新南威尔士大学',
+  'University of New South Wales':'新南威尔士大学',
+  'Nanyang Technological University':'南洋理工大学',
+  'Columbia University':'哥伦比亚大学',
+  'The University of British Columbia':'不列颠哥伦比亚大学',
+  'University of British Columbia':'不列颠哥伦比亚大学',
+  'Technical University of Munich':'慕尼黑工业大学',
+  'Utrecht University':'乌得勒支大学',
+  'Sciences Po':'巴黎政治学院'
+};
+
+/* ADAPTATION: the current catalog has no institutionZh field; the mapping above
+   covers all 13 institutions. Chinese names are hidden in English locale so the
+   bilingual regression scan stays clean. */
+function displayInstitution(p) {
+  const translated = p.institutionZh || INSTITUTION_ZH[p.institution];
+  const zh = I18n.locale === 'zh-CN' && translated
+    ? '<strong class="school-zh">' + e(translated) + '</strong>' : '';
+  return zh + '<span class="school-en" lang="en">' + e(p.institution) + '</span>';
+}
+
+/* Only show a sourced QS world-university overall ranking.
+   ADAPTATION: the current catalog has no qs field, so this yields '' today. */
+function displayQs(p) {
+  const q = p.qs;
+  if (!q || q.verified !== true ||
+      q.type !== 'world-university-overall' ||
+      !Number.isInteger(q.year) ||
+      typeof q.rank !== 'string' ||
+      !q.checkedAt || !R.safeUrl(q.sourceUrl)) return '';
+  let host;
+  try { host = new URL(q.sourceUrl).hostname; } catch { return ''; }
+  if (!(host === 'topuniversities.com' ||
+        host.endsWith('.topuniversities.com'))) return '';
+  return '<a class="qs-note" href="' + e(q.sourceUrl) +
+    '" target="_blank" rel="noopener noreferrer">' +
+    txt('glass.qs',{year:q.year,rank:q.rank}) + '</a>';
+}
+
+/* ADAPTATION: officialUrl is absent in the current catalog; fall back to the
+   first reviewed official source, which every record has. */
+function directProgramLink(p) {
+  const url = p.officialUrl || p.sources?.[0]?.url;
+  if (!R.safeUrl(url)) return '';
+  return '<a class="button primary" href="' + e(url) +
+    '" target="_blank" rel="noopener noreferrer">' +
+    txt('glass.official') + ' ↗</a>';
+}
+
+function simpleActions(p) {
+  return '<div class="actions card-actions">' +
+    directProgramLink(p) +
+    btn(state.saved.includes(p.id) ? 'common.unsave' :
+      'common.save','save',p.id,
+      'aria-pressed="' + state.saved.includes(p.id) + '"') +
+    btn(state.compare.includes(p.id) ? 'common.uncompare' :
+      'common.compare','compare',p.id,
+      'aria-pressed="' + state.compare.includes(p.id) + '"') +
+    '</div>';
+}
+
+function readableMatch(r) {
+  const gaps = r.checks.filter(x => x.status === 'unmet');
+  const unknown = r.checks.some(x => x.status === 'unknown');
+  const languageKeys = ['language','subscores','testMode','validity'];
+
+  const label = key => key.startsWith('course:') ?
+    t('check.courses') : t('check.' + key);
+
+  let html = '<div class="readable-match">';
+  if (gaps.length) {
+    const languageOnly = gaps.every(x => languageKeys.includes(x.key));
+    html += '<strong>' + txt(languageOnly ?
+      'glass.languageGap' : 'glass.requirementGap') + '</strong>';
+
+    html += '<ul>' + gaps.map(check => {
+      const params = check.params || {};
+      if (check.key === 'language' &&
+          ['rule.ieltsTotal','rule.toeflTotal'].includes(check.message)) {
+        const test = check.message === 'rule.ieltsTotal' ?
+          t('test.ielts') : t('glass.toefl');
+        return '<li>' + txt('glass.scoreGap',{
+          test,score:params.score,min:params.min
+        }) + '</li>';
+      }
+      return '<li><span>' + e(label(check.key)) + '：</span>' +
+        explain(check) + '</li>';
+    }).join('') + '</ul>';
+
+    if (unknown) html += '<p class="hint">' +
+      txt('glass.checkOfficial') + '</p>';
+    else html += '<p>' + txt('glass.otherMet') + '</p>';
+  } else {
+    html += '<p>' + txt(unknown ?
+      'glass.noKnownGap' : 'glass.recordedMet') + '</p>';
+    if (unknown) html += '<p class="hint">' +
+      txt('glass.checkOfficial') + '</p>';
+  }
+  return html + '</div>';
+}
+
+function programCard(r) {
+  const p = r.program;
+  const titleZh = p.nameZh ?
+    '<p class="program-zh">' + e(p.nameZh) + '</p>' : '';
+  /* ADAPTATION: keep the detail entry point from the previous card. */
+  return '<article class="panel glass-program">' +
+    '<div class="school-heading"><div>' + displayInstitution(p) +
+    '</div>' + displayQs(p) + '</div>' +
+    '<h2 lang="en"><a class="text-link" href="#/project/' + e(p.id) + '">' +
+    e(p.name) + '</a></h2>' + titleZh +
+    '<p class="destination-label">' +
+    e(countryName(p.country)) + '</p>' +
+    '<div class="essential-facts"><div><span>' +
+    txt('detail.tuition') + '</span><strong>' +
+    (p.tuition ? money(p) : txt('glass.feeOfficial')) +
+    '</strong></div><div><span>' + txt('detail.duration') +
+    '</span><strong>' +
+    (p.duration ? duration(p) : txt('glass.durationOfficial')) +
+    '</strong></div></div>' +
+    readableMatch(r) + simpleActions(p) + '</article>';
+}
+function results() {
+  const query = search.trim().toLowerCase();
+  const list = matches();
+  const shown = list.filter(r => {
+    const p = r.program;
+    const text = [
+      p.institution,p.institutionZh,INSTITUTION_ZH[p.institution],
+      p.name,p.nameZh,p.city,countryName(p.country),
+      ...p.directions.map(id => t('dir.' + id))
+    ].filter(Boolean).join(' ').toLowerCase();
+    return !query || text.includes(query);
+  });
+  const pages = Math.max(1,Math.ceil(shown.length / 12));
+  resultPage = Math.max(1,Math.min(resultPage,pages));
+  const visible = shown.slice((resultPage - 1) * 12,resultPage * 12);
+
+  return '<section class="simple-result-head"><h1>' +
+    txt('glass.programs') + '</h1>' +
+    link('common.edit','#/wizard','button secondary') +
+    '</section><label class="search-box simple-search">' +
+    '<input id="result-search" value="' + e(search) +
+    '" placeholder="' + txt('glass.search') +
+    '" aria-label="' + txt('glass.search') + '"></label>' +
+    (shown.length ?
+      '<div class="glass-result-list">' +
+      visible.map(programCard).join('') + '</div>' +
+      '<div class="pagination">' +
+      btn('common.previous','page-previous',null,
+        resultPage <= 1 ? 'disabled' : '') +
+      '<span>' + txt('results.page',{
+        page:resultPage,pages,total:shown.length
+      }) + '</span>' +
+      btn('common.next','page-next',null,
+        resultPage >= pages ? 'disabled' : '') +
+      '</div>' :
+      empty('results.empty','results.emptyText',
+        'common.edit','#/wizard'));
 }
 function sourceList(p){return '<div class="source-list">'+(p.sources||[]).map(s=>'<article><a href="'+e(R.safeUrl(s.url)?s.url:'#/data')+'" target="_blank" rel="noopener noreferrer">'+e(new URL(s.url).hostname)+' ↗</a><p class="hint">'+txt('detail.sourceFields',{fields:(s.fields||[]).map(key=>t('field.'+key)).join(', ')})+'</p><small>'+txt('common.checked',{date:s.checkedAt?I.date(s.checkedAt):t('common.unknown')})+'</small>'+(s.directHttpStatus===403?'<p class="hint warning">'+txt('source.blocked')+'</p>':'')+'</article>').join('')+'</div>';}
 function requirementSummary(p){const q=p.requirements||{};let grade=txt('common.unknown'),subject=txt('common.unknown'),language=txt('common.unknown');if(q.grade?.kind==='china-range')grade=txt('requirements.gradeRange',{min:q.grade.minimum,max:q.grade.upper});if(q.grade?.kind==='uk-class')grade=txt('requirements.gradeUK',{required:q.grade.minimum});if(q.subject?.kind==='any')subject=txt('requirements.subjectAny');if(q.subject?.kind==='computing-share-below')subject=txt('requirements.subjectShare',{max:q.subject.maxExclusive});if(q.subject?.kind==='computing-share-at-least')subject=txt('requirements.subjectMinimumShare',{min:q.subject.minimum});if(q.subject?.kind==='related')subject=txt('requirements.subjectRelated',{subjects:q.subject.accepted.map(id=>t('dir.'+id)).join(', ')});if(q.ielts)language=txt('requirements.ielts',{score:q.ielts.overall})+'<ul>'+q.ielts.alternatives.map(combo=>'<li>'+Object.entries(combo).map(([key,value])=>txt('sub.'+key)+' '+e(value)).join(' / ')+'</li>').join('<li class="hint">'+txt('requirements.or')+'</li>')+'</ul>'+(q.toeflNew?'<p>'+txt('requirements.toeflNew')+'</p>':'');return '<dl>'+kv('check.degree',q.degree?txt('requirements.degree'):txt('common.unknown'))+kv('check.grade',grade)+kv('check.subject',subject)+kv('check.language',language)+kv('check.courses',q.courses?.length?q.courses.map(x=>txt('course.'+x.id)).join(', '):txt('requirements.coursesNone'))+(q.work?kv('check.work',txt('rule.workYears',{min:q.work.minimumYears})):'')+'</dl>';}
 function detail(id){const p=R.find(id);if(!p)return notFound();const r=E.evaluate(p,effectiveProfile());const q=p.requirements||{};return '<section class="page-head detail-head"><div><div class="badge-row">'+verified(p)+'</div><p class="institution" lang="en">'+e(p.institution)+'</p><h1 lang="en">'+e(p.name)+'</h1><p>'+e(countryName(p.country))+' · '+e(p.city)+'</p></div><div class="actions">'+link('nav.results','#/results','button secondary')+officialLink(p)+'</div></section><div class="detail-layout"><section><div class="panel"><p class="editorial-label">'+txt('common.nonofficial')+'</p><p class="program-summary">'+c(p.summary)+'</p><dl>'+kv('detail.duration',duration(p))+kv('detail.entry',p.entryYear?e(p.entryYear):txt('detail.current'))+kv('detail.tuition',money(p)+(p.tuition?'<small>'+e(p.tuition.year)+' · '+e(p.tuition.feeStatus)+'</small>':'')+(p.tuition?.provisional?'<small>'+txt('detail.provisional')+'</small>':''))+kv('detail.living',txt('common.unknown'))+kv('budget.teaching',p.teachingLanguage?e(p.teachingLanguage):txt('common.unknown'))+kv('detail.scholarship',txt('detail.scholarshipUnknown'))+kv('detail.curriculum',c(p.curriculum))+'</dl><h3>'+txt('detail.requirements')+'</h3>'+requirementSummary(p)+'<h3>'+txt('detail.notes')+'</h3><p>'+c(p.notes)+'</p><h3>'+txt('detail.deadlines')+'</h3>'+(p.deadlines?.length?'<ul class="deadline-list">'+p.deadlines.map(d=>'<li><strong>'+e(I.date(d.date))+'</strong> '+c(d.label)+(d.date.includes('T')?'<small> Asia/Hong_Kong</small>':'')+'</li>').join('')+'</ul>':'<p>'+txt('common.unknown')+'</p>')+'<p class="hint">'+txt('detail.deadlineNote')+'</p></div><div class="panel"><h2>'+txt('detail.checks')+'</h2>'+checkList(r.checks)+'<h3>'+txt('check.hard')+'</h3>'+(r.hard.length?checkList(r.hard):'<p>'+txt('common.na')+'</p>')+'<h3>'+txt('check.preferences')+'</h3>'+(r.preferences.length?checkList(r.preferences):'<p>'+txt('common.na')+'</p>')+(r.budget.tuitionCny!==null?'<div class="notice">'+txt('detail.budgetValue',{amount:I.number(r.budget.tuitionCny)})+'</div>':'')+'</div><div class="panel"><h2>'+txt('common.sources')+'</h2>'+sourceList(p)+'</div></section><aside><div class="panel sticky"><h3>'+txt('nav.saved')+'</h3>'+actions(p)+'<label class="field note-field">'+txt('common.note')+'<textarea data-note="'+e(p.id)+'" placeholder="'+txt('common.notePlaceholder')+'">'+e(state.notes[p.id]||'')+'</textarea></label><label class="choice exemption"><input type="checkbox" data-exemption="'+e(p.id)+'" '+((state.profile.exemptions||[]).includes(p.id)?'checked':'')+'><span>'+txt('form.exemptionApproved')+'</span></label><p class="hint">'+txt('form.exemptionNote')+'</p><p class="hint">'+txt('results.risk')+'</p>'+link('nav.compare','#/compare','button secondary')+'</div></aside></div>';}
 function empty(title,description,button,href){return '<div class="empty panel"><span class="empty-icon">⌕</span><h2>'+txt(title)+'</h2><p>'+txt(description)+'</p>'+link(button,href,'button primary')+'</div>';}
-function saved(){return head('saved.title','saved.intro',btn('saved.export','export-user'))+(state.saved.length?'<div class="saved-grid">'+state.saved.map(id=>{const p=R.find(id);return '<article class="panel saved-card">'+(p?verified(p)+'<p class="institution" lang="en">'+e(p.institution)+'</p><h2 lang="en">'+e(p.name)+'</h2><p>'+duration(p)+' · '+money(p)+'</p>':'<h2>'+txt('saved.missing',{id})+'</h2><p>'+txt('saved.missingText')+'</p>')+'<label class="field">'+txt('common.note')+'<textarea data-note="'+e(id)+'">'+e(state.notes[id]||'')+'</textarea></label>'+(p?actions(p):btn('common.unsave','save',id))+'</article>';}).join('')+'</div>':empty('saved.empty','saved.emptyText','home.browse','#/results'))+'<section class="panel settings-panel"><p class="hint">'+txt('saved.exportNotice')+'</p><div class="actions"><label class="button secondary">'+txt('saved.import')+'<input type="file" id="import-user" accept="application/json,.json" hidden></label>'+btn('saved.clear','clear-user')+'</div></section>';}
+function saved(){return '<div class="shortlist-tools">'+link('nav.compare','#/compare','button secondary')+'</div>'+head('saved.title','saved.intro',btn('saved.export','export-user'))+(state.saved.length?'<div class="saved-grid">'+state.saved.map(id=>{const p=R.find(id);return '<article class="panel saved-card">'+(p?verified(p)+'<p class="institution" lang="en">'+e(p.institution)+'</p><h2 lang="en">'+e(p.name)+'</h2><p>'+duration(p)+' · '+money(p)+'</p>':'<h2>'+txt('saved.missing',{id})+'</h2><p>'+txt('saved.missingText')+'</p>')+'<label class="field">'+txt('common.note')+'<textarea data-note="'+e(id)+'">'+e(state.notes[id]||'')+'</textarea></label>'+(p?actions(p):btn('common.unsave','save',id))+'</article>';}).join('')+'</div>':empty('saved.empty','saved.emptyText','home.browse','#/results'))+'<section class="panel settings-panel"><p class="hint">'+txt('saved.exportNotice')+'</p><div class="actions"><label class="button secondary">'+txt('saved.import')+'<input type="file" id="import-user" accept="application/json,.json" hidden></label>'+btn('saved.clear','clear-user')+'</div></section>';}
 function compare(){const ps=state.compare.map(id=>R.find(id)).filter(Boolean);const rows=[['wizard.country',p=>e(countryName(p.country))+' / '+e(p.city)],['detail.entry',p=>p.entryYear||txt('detail.current')],['detail.duration',duration],['detail.tuition',money],['detail.living',()=>txt('common.unknown')],['budget.teaching',()=>txt('common.unknown')],['check.grade',p=>explain(E.evaluate(p,effectiveProfile()).checks.find(x=>x.key==='grade'))],['check.language',p=>explain(E.evaluate(p,effectiveProfile()).checks.find(x=>x.key==='language'))],['detail.checks',p=>badge(E.evaluate(p,effectiveProfile()).status)],['check.hard',p=>badge(E.evaluate(p,effectiveProfile()).hardStatus)],['detail.deadlines',p=>p.deadlines?.map(d=>e(I.date(d.date))).join('<br>')||txt('common.unknown')],['common.checked',p=>p.checkedAt?e(I.date(p.checkedAt)):txt('common.unknown')],['common.source',officialLink],['common.note',p=>e(state.notes[p.id]||'')]];return head('compare.title','compare.intro',link('home.browse','#/results','button secondary'))+(ps.length?'<div class="table-wrap" tabindex="0" aria-label="'+txt('nav.compare')+'"><table><thead><tr><th scope="col">'+txt('compare.criteria')+'</th>'+ps.map(p=>'<th scope="col"><p class="institution" lang="en">'+e(p.institution)+'</p><a class="text-link" href="#/project/'+e(p.id)+'" lang="en">'+e(p.name)+'</a><div>'+btn('common.uncompare','compare',p.id)+'</div></th>').join('')+'</tr></thead><tbody>'+rows.map(([label,fn])=>'<tr><th scope="row">'+txt(label,label==='common.checked'?{date:''}:undefined)+'</th>'+ps.map(p=>'<td '+(label==='common.note'?'data-user-content':'')+'>'+fn(p)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="hint">'+txt('compare.scroll')+'</p>':empty('compare.empty','compare.emptyText','home.browse','#/results'))+(state.compare.some(id=>!R.find(id))?'<div class="notice">'+txt('saved.missingText')+' '+state.compare.filter(id=>!R.find(id)).map(id=>'<span>'+e(id)+' '+btn('common.uncompare','compare',id)+'</span>').join('')+'</div>':'');}
 function explore(id){const list=R.countries.filter(x=>(!id||x.id===id)&&(region==='all'||id||x.region===region));return head('explore.title','explore.intro')+'<div class="toolbar"><select id="region" aria-label="'+txt('explore.region')+'">'+[['all','common.any'],...[...new Set(R.countries.map(c=>c.region))].map(id=>[id,'region.'+id])].map(([v,key])=>option(v,t(key),region)).join('')+'</select></div><div class="destination-grid">'+list.map(x=>'<article class="panel destination"><div class="destination-art '+x.id+'"><span>'+e(x.id.toUpperCase())+'</span><small>'+txt('region.'+x.region)+'</small></div><div class="destination-body"><h2>'+c(x.name)+'</h2><p>'+c(x.summary)+'</p><p class="hint">'+txt('explore.count',{count:all().filter(p=>p.country===x.id&&p.verification==='reviewed').length})+' · '+e(I.date(x.checkedAt))+'</p><a class="text-link" href="'+e(x.source)+'" target="_blank" rel="noopener noreferrer">'+txt('explore.source')+' ↗</a><div class="actions">'+btn('explore.start','country',x.id)+link('explore.view','#/country/'+x.id,'button secondary')+'</div></div></article>').join('')+'</div><p class="hint">'+txt('explore.disclaimer')+'</p>'+(id?'<section class="country-programs">'+all().filter(p=>p.country===id).map(p=>programCard(E.evaluate(p,effectiveProfile()))).join('')+'</section>':'');}
 function coverageTable(){const records=all().filter(p=>p.verification==='reviewed');const rows=[['stats.programs',records.length],['detail.duration',records.filter(p=>p.duration).length],['detail.tuition',records.filter(p=>p.tuition).length],['check.language',records.filter(p=>p.requirements.ielts).length],['detail.deadlines',records.filter(p=>p.deadlines?.length).length],['detail.entry',records.filter(p=>p.entryYear!==null).length]];return '<div class="coverage-fields">'+rows.map(([key,n])=>'<div><span>'+txt(key)+'</span><strong>'+n+' / '+records.length+'</strong></div>').join('')+'</div><p class="hint">'+txt('data.fieldCoverageNote')+'</p>';}
 function dataPage(){return head('data.title','data.intro')+'<div class="detail-layout"><section><div class="panel"><h2>'+txt('data.coverage')+'</h2><p>'+txt('data.coverageText',{count:R.stats().count,countries:R.stats().countries,groups:R.taxonomy.length})+'</p><p>'+txt('home.coverage')+'</p>'+coverageTable()+'<p class="hint">'+e(R.version)+' · '+txt('common.checked',{date:I.date(R.checkedAt)})+'</p></div><div class="panel"><h2>'+txt('data.ruleTitle')+'</h2><ol class="rule-list">'+[1,2,3,4].map(n=>'<li>'+txt('data.rule'+n)+'</li>').join('')+'</ol></div><div class="panel"><h2>'+txt('data.sourceLog')+'</h2>'+all().map(p=>'<details class="source-details"><summary lang="en">'+e(p.institution)+' / '+e(p.name)+'</summary>'+sourceList(p)+'</details>').join('')+'</div></section><aside><div class="panel"><h2>'+txt('data.privacyTitle')+'</h2><p>'+txt('data.privacy')+'</p>'+link('nav.saved','#/saved','button secondary')+'</div><div class="panel"><h2>'+txt('data.catalogTitle')+'</h2><p class="hint">'+txt('data.catalogNote')+'</p><div class="actions vertical">'+btn('data.export','export-catalog')+'<label class="button secondary">'+txt('data.import')+'<input type="file" id="import-catalog" accept="application/json,.json" hidden></label>'+btn('data.clear','clear-catalog')+'</div></div></aside></div>';}
 function notFound(){return empty('error.page','error.pageText','nav.home','#/');}
-function render(focus=true){try{prepareSimpleProfile();document.body.classList.toggle('is-simple-home',!location.hash||location.hash==='#/'||location.hash==='#');const route=(location.hash.slice(1)||'/').split('/'),page=route[1],id=route[2];const views={'':home,wizard,results,project:()=>detail(id),saved,compare,explore:()=>explore(),country:()=>country(id)?explore(id):notFound(),data:dataPage,rules:dataPage};$('#main').innerHTML=(views[page]||notFound)();$('#saved-count').textContent=state.saved.length;$('#compare-count').textContent=state.compare.length;$('#coverage-banner').textContent=t('banner',{count:R.stats().count,countries:R.stats().countries});I.apply();document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#/'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(!R.storageOK)$('#main').insertAdjacentHTML('afterbegin','<p class="notice warning">'+txt('save.fail')+'</p>');if(focus){$('#main').focus({preventScroll:true});window.scrollTo(0,0);}root.AppDebug={get state(){return state;},results:matches,validate};}catch(error){console.error(error);$('#main').innerHTML='<div class="empty panel"><h1>'+txt('error.app')+'</h1>'+link('nav.home','#/','button primary')+'</div>';}}
+function render(focus=true){try{filter='all';countryFilter='all';subjectFilter='all';prepareSimpleProfile();document.body.classList.toggle('is-simple-home',!location.hash||location.hash==='#/'||location.hash==='#');const route=(location.hash.slice(1)||'/').split('/'),page=route[1],id=route[2];const views={'':home,wizard,results,project:()=>detail(id),saved,compare,explore:()=>explore(),country:()=>country(id)?explore(id):notFound(),data:dataPage,rules:dataPage};$('#main').innerHTML=(views[page]||notFound)();$('#saved-count').textContent=state.saved.length;$('#compare-count').textContent=state.compare.length;$('#coverage-banner').textContent=t('banner',{count:R.stats().count,countries:R.stats().countries});I.apply();document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#/'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});if(!R.storageOK)$('#main').insertAdjacentHTML('afterbegin','<p class="notice warning">'+txt('save.fail')+'</p>');if(focus){$('#main').focus({preventScroll:true});window.scrollTo(0,0);}root.AppDebug={get state(){return state;},results:matches,validate};}catch(error){console.error(error);$('#main').innerHTML='<div class="empty panel"><h1>'+txt('error.app')+'</h1>'+link('nav.home','#/','button primary')+'</div>';}}
 function validate() {
   const u = state.profile;
   const valid = (value,min,max,step) =>

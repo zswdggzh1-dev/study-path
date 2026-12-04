@@ -938,6 +938,10 @@
         "passed": true
       },
       {
+        "name": "Shortlist exposes the compare entry",
+        "passed": true
+      },
+      {
         "name": "Comparison has three programs",
         "passed": true
       },
@@ -1002,67 +1006,27 @@
         "passed": true
       },
       {
-        "name": "Quick destination filter uk",
+        "name": "Every result card has one safe official link",
         "passed": true
       },
       {
-        "name": "Quick destination filter hk",
+        "name": "Official link uses the reviewed source URL",
         "passed": true
       },
       {
-        "name": "Quick destination filter au",
+        "name": "Cards keep save and compare controls",
         "passed": true
       },
       {
-        "name": "Quick destination filter sg",
+        "name": "Cards keep a detail entry point",
         "passed": true
       },
       {
-        "name": "Quick destination filter us",
+        "name": "Chinese institution alias is searchable",
         "passed": true
       },
       {
-        "name": "Quick destination filter ca",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter de",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter nl",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter fr",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter computing",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter business",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter engineering",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter media",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter arts",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter social",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter science",
+        "name": "English results hide Chinese school names",
         "passed": true
       },
       {
@@ -1663,67 +1627,7 @@
         "passed": true
       },
       {
-        "page": "filter-uk",
-        "passed": true
-      },
-      {
-        "page": "filter-hk",
-        "passed": true
-      },
-      {
-        "page": "filter-au",
-        "passed": true
-      },
-      {
-        "page": "filter-sg",
-        "passed": true
-      },
-      {
-        "page": "filter-us",
-        "passed": true
-      },
-      {
-        "page": "filter-ca",
-        "passed": true
-      },
-      {
-        "page": "filter-de",
-        "passed": true
-      },
-      {
-        "page": "filter-nl",
-        "passed": true
-      },
-      {
-        "page": "filter-fr",
-        "passed": true
-      },
-      {
-        "page": "subject-computing",
-        "passed": true
-      },
-      {
-        "page": "subject-business",
-        "passed": true
-      },
-      {
-        "page": "subject-engineering",
-        "passed": true
-      },
-      {
-        "page": "subject-media",
-        "passed": true
-      },
-      {
-        "page": "subject-arts",
-        "passed": true
-      },
-      {
-        "page": "subject-social",
-        "passed": true
-      },
-      {
-        "page": "subject-science",
+        "page": "english-results",
         "passed": true
       },
       {
@@ -2676,6 +2580,10 @@
         "passed": true
       },
       {
+        "name": "Shortlist exposes the compare entry",
+        "passed": true
+      },
+      {
         "name": "Comparison has three programs",
         "passed": true
       },
@@ -2740,67 +2648,27 @@
         "passed": true
       },
       {
-        "name": "Quick destination filter uk",
+        "name": "Every result card has one safe official link",
         "passed": true
       },
       {
-        "name": "Quick destination filter hk",
+        "name": "Official link uses the reviewed source URL",
         "passed": true
       },
       {
-        "name": "Quick destination filter au",
+        "name": "Cards keep save and compare controls",
         "passed": true
       },
       {
-        "name": "Quick destination filter sg",
+        "name": "Cards keep a detail entry point",
         "passed": true
       },
       {
-        "name": "Quick destination filter us",
+        "name": "Chinese institution alias is searchable",
         "passed": true
       },
       {
-        "name": "Quick destination filter ca",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter de",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter nl",
-        "passed": true
-      },
-      {
-        "name": "Quick destination filter fr",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter computing",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter business",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter engineering",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter media",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter arts",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter social",
-        "passed": true
-      },
-      {
-        "name": "Quick subject filter science",
+        "name": "English results hide Chinese school names",
         "passed": true
       },
       {
@@ -3401,67 +3269,7 @@
         "passed": true
       },
       {
-        "page": "filter-uk",
-        "passed": true
-      },
-      {
-        "page": "filter-hk",
-        "passed": true
-      },
-      {
-        "page": "filter-au",
-        "passed": true
-      },
-      {
-        "page": "filter-sg",
-        "passed": true
-      },
-      {
-        "page": "filter-us",
-        "passed": true
-      },
-      {
-        "page": "filter-ca",
-        "passed": true
-      },
-      {
-        "page": "filter-de",
-        "passed": true
-      },
-      {
-        "page": "filter-nl",
-        "passed": true
-      },
-      {
-        "page": "filter-fr",
-        "passed": true
-      },
-      {
-        "page": "subject-computing",
-        "passed": true
-      },
-      {
-        "page": "subject-business",
-        "passed": true
-      },
-      {
-        "page": "subject-engineering",
-        "passed": true
-      },
-      {
-        "page": "subject-media",
-        "passed": true
-      },
-      {
-        "page": "subject-arts",
-        "passed": true
-      },
-      {
-        "page": "subject-social",
-        "passed": true
-      },
-      {
-        "page": "subject-science",
+        "page": "english-results",
         "passed": true
       },
       {

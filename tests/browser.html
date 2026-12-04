@@ -45,16 +45,16 @@ try{
  click('[data-action="step"][data-step="5"]');scan('budget');
  input('budget','40');input('duration','1');
  click('[data-action="step"][data-step="6"]');scan('review');d().querySelector('form').dispatchEvent(new (w().Event)('submit',{bubbles:true,cancelable:true}));await wait();scan('results');
- test('Wizard reaches real recommendations',w().location.hash==='#/results'&&w().AppDebug.results().length>0&&d().querySelectorAll('.program-card').length<=12);
+ test('Wizard reaches real recommendations',w().location.hash==='#/results'&&w().AppDebug.results().length>0&&d().querySelectorAll('.glass-program').length<=12);
  const beforeIds=w().AppDebug.results().map(r=>r.program.id).join(',');
  await route('/wizard');click('[data-action="step"][data-step="2"]');click('[data-action="clear-countries"]');click('[data-action="clear-directions"]');await route('/results');test('Changing scope changes recommendations',w().AppDebug.results().length===109&&beforeIds!==w().AppDebug.results().map(r=>r.program.id).join(','));scan('all-results');
- const search=d().querySelector('#result-search');search.value='Bath';search.dispatchEvent(new (w().Event)('input',{bubbles:true}));test('Search filters real names',d().querySelectorAll('.program-card').length===1);scan('search-results');
+ const search=d().querySelector('#result-search');search.value='Bath';search.dispatchEvent(new (w().Event)('input',{bubbles:true}));test('Search filters real names',d().querySelectorAll('.glass-program').length===1);scan('search-results');
  d().querySelector('#result-search').value='';d().querySelector('#result-search').dispatchEvent(new (w().Event)('input',{bubbles:true}));
  await route('/project/bath-cs-2027');click('[data-action="save"][data-id="bath-cs-2027"]');for(const id of ['bath-cs-2027','glasgow-sd-2027','hkust-it-2027']){await route('/project/'+id);click('[data-action="compare"][data-id="'+id+'"]');}await route('/project/hku-cs-2027');click('[data-action="compare"][data-id="hku-cs-2027"]');test('Comparison cap is three',stored().compare.length===3);
  for(const p of w().Repository.programs()){await route('/project/'+p.id);scan('detail-'+p.id);test('Official name preserved: '+p.id,d().querySelector('h1').textContent===p.name);test('Official source present: '+p.id,!!d().querySelector('a[href="'+p.sources[0].url+'"]'));}
  await route('/project/bath-cs-2027');const note=d().querySelector('[data-note]');note.value='Original note <script>never execute<\/script>';note.dispatchEvent(new (w().Event)('input',{bubbles:true}));
  const exempt=d().querySelector('[data-exemption]');exempt.click();test('Language exemptions are program-specific',w().MatchEngine.evaluate(w().Repository.find('bath-cs-2027'),stored().profile).checks.find(c=>c.key==='language').status==='na'&&w().MatchEngine.evaluate(w().Repository.find('hkust-it-2027'),stored().profile).checks.find(c=>c.key==='language').status!=='na');
- await route('/saved');scan('saved');test('Notes are retained literally',d().querySelector('[data-note]').value.includes('<script>'));
+ await route('/saved');scan('saved');test('Notes are retained literally',d().querySelector('[data-note]').value.includes('<script>'));test('Shortlist exposes the compare entry',!!d().querySelector('.shortlist-tools a[href="#/compare"]'));
  await route('/compare');scan('compare');test('Comparison has three programs',d().querySelectorAll('thead th').length===4);click('[data-action="compare"][data-id="glasgow-sd-2027"]');test('Comparison removal works',stored().compare.length===2);
  await route('/explore');scan('explore');for(const id of w().Repository.countries.map(c=>c.id)){await route('/country/'+id);scan('destination-'+id);}
  await route('/data');scan('data');await route('/missing');scan('not-found');
@@ -74,11 +74,21 @@ try{
  const debug=w().AppDebug;w().AppDebug=null;w().dispatchEvent(new (w().Event)('load'));test('Script failure is reported instead of endless loading',d().querySelector('#load-warning').textContent.startsWith('The page did not load completely'));w().AppDebug=debug;w().dispatchEvent(new (w().Event)('load'));
 
 
- await route('/results');click('[data-action="reset-filters"]');test('Result cards are paginated',d().querySelectorAll('.program-card').length===12);const firstPage=d().querySelector('.program-card h2').textContent;click('[data-action="page-next"]');test('Pagination changes rendered database records',d().querySelector('.program-card h2').textContent!==firstPage);scan('pagination');
- const setFilter=(id,value)=>{const el=d().querySelector('#'+id);el.value=value;el.dispatchEvent(new (w().Event)('change',{bubbles:true}));};
- for(const country of w().Repository.countries){setFilter('result-country',country.id);test('Quick destination filter '+country.id,[...d().querySelectorAll('.program-card')].length>0&&d().querySelector('.stat strong').textContent===String(w().Repository.programs().filter(p=>p.country===country.id).length));scan('filter-'+country.id);}
- setFilter('result-country','all');for(const group of w().Repository.taxonomy){setFilter('result-subject',group.id);test('Quick subject filter '+group.id,d().querySelectorAll('.program-card').length>0);scan('subject-'+group.id);}
- click('[data-action="reset-filters"]');test('Home statistics derive from database',w().Repository.stats().count===109&&w().Repository.stats().countries===9);await route('/');test('Simplified home exposes two entry points',d().querySelectorAll('.simple-home .button').length===2);scan('dynamic-home');
+ const clearScope=async()=>{await route('/wizard');click('[data-action="step"][data-step="2"]');click('[data-action="clear-countries"]');click('[data-action="clear-directions"]');await route('/results');};
+ await route('/results');await clearScope();test('Result cards are paginated',d().querySelectorAll('.glass-program').length===12);const firstPage=d().querySelector('.glass-program h2').textContent;click('[data-action="page-next"]');test('Pagination changes rendered database records',d().querySelector('.glass-program h2').textContent!==firstPage);scan('pagination');
+ await route('/results');click('[data-action="page-previous"]');
+ const glassCards=[...d().querySelectorAll('.glass-program')];
+ test('Every result card has one safe official link',glassCards.length===12&&glassCards.every(c=>{const a=c.querySelector('.card-actions a[target="_blank"]');return a&&a.rel.includes('noopener')&&a.href.startsWith('https:');}));
+ test('Official link uses the reviewed source URL',d().querySelector('.glass-program .card-actions a[target="_blank"]').href===w().AppDebug.results()[0].program.sources[0].url);
+ test('Cards keep save and compare controls',glassCards.every(c=>c.querySelector('[data-action="save"]')&&c.querySelector('[data-action="compare"]')));
+ test('Cards keep a detail entry point',!!d().querySelector('.glass-program h2 a[href^="#/project/"]'));
+ click('[data-locale="zh-CN"]');
+ const zhSearch=d().querySelector('#result-search');zhSearch.value='香港大学';zhSearch.dispatchEvent(new (w().Event)('input',{bubbles:true}));
+ test('Chinese institution alias is searchable',d().querySelectorAll('.glass-program').length>0&&!!d().querySelector('.school-zh'));
+ click('[data-locale="en"]');
+ test('English results hide Chinese school names',!d().querySelector('.school-zh')&&!/[\u3400-\u9fff]/.test(d().querySelector('.simple-result-head').textContent));
+ d().querySelector('#result-search').value='';d().querySelector('#result-search').dispatchEvent(new (w().Event)('input',{bubbles:true}));scan('english-results');
+ test('Home statistics derive from database',w().Repository.stats().count===109&&w().Repository.stats().countries===9);await route('/');test('Simplified home exposes two entry points',d().querySelectorAll('.minimal-home .button').length===2);scan('dynamic-home');
 
  await route('/wizard');click('[data-action="step"][data-step="0"]');scan('unsupported-degree');test('Bachelor and doctoral levels are visibly unavailable',d().querySelectorAll('.degree-options button[aria-disabled="true"]').length===2);test('Master level keeps a populated result set',w().AppDebug.results().length>0);
  test('No missing translation keys',w().I18n.missing.length===0);test('All scanned English text is localized',report.translationGaps.length===0);test('Every route survives Chinese/English roundtrip',report.roundtrips.every(x=>x.passed));test('No page-wide horizontal overflow',report.overflow.length===0);test('No captured page runtime errors',report.runtimeErrors.length===0);
